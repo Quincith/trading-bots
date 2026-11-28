@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T18:29:48+00:00",
+  "last_scan": "2026-11-28T18:56:25+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -5466,15 +5466,6 @@
     "KYN": {
       "buys": [
         {
-          "accession": "0001921778-26-000003",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T13:49:02-05:00",
-          "price": 13.01,
-          "role": "Chief Financial Officer",
-          "usd": 32525.0,
-          "who": "Parker Austin Colby"
-        },
-        {
           "accession": "0001331674-26-000007",
           "date": "2026-11-20",
           "filed": "2026-11-23T15:31:08-05:00",
@@ -5485,7 +5476,7 @@
         }
       ],
       "company": "Kayne Anderson Energy Infrastructure Fund, Inc.",
-      "score": 3.08,
+      "score": 2.31,
       "ticker": "KYN"
     },
     "LCNB": {
@@ -5557,24 +5548,6 @@
     "MED": {
       "buys": [
         {
-          "accession": "0001213900-26-123095",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T13:48:26-05:00",
-          "price": 11.6235,
-          "role": "Director",
-          "usd": 75378.4,
-          "who": "Kiai Parsa"
-        },
-        {
-          "accession": "0001213900-26-123095",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T13:48:26-05:00",
-          "price": 11.6235,
-          "role": "Director",
-          "usd": 2231.71,
-          "who": "Kiai Parsa"
-        },
-        {
           "accession": "0001213900-26-124035",
           "date": "2026-11-23",
           "filed": "2026-11-25T11:21:20-05:00",
@@ -5594,7 +5567,7 @@
         }
       ],
       "company": "MEDIFAST INC",
-      "score": 1.52,
+      "score": 1.41,
       "ticker": "MED"
     },
     "MKL": {
@@ -5919,15 +5892,6 @@
     "PCYO": {
       "buys": [
         {
-          "accession": "0001546628-26-000004",
-          "date": "2026-11-23",
-          "filed": "2026-11-23T13:53:08-05:00",
-          "price": 9.67,
-          "role": "Chief Financial Officer",
-          "usd": 4835.0,
-          "who": "Spezialy Marc Stephen"
-        },
-        {
           "accession": "0001546628-26-000006",
           "date": "2026-11-24",
           "filed": "2026-11-24T14:30:05-05:00",
@@ -5947,7 +5911,7 @@
         }
       ],
       "company": "PURE CYCLE CORP",
-      "score": 1.79,
+      "score": 1.72,
       "ticker": "PCYO"
     },
     "PED": {
@@ -6849,15 +6813,6 @@
     "WMB": {
       "buys": [
         {
-          "accession": "0001405444-26-000008",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T13:45:35-05:00",
-          "price": 64.65,
-          "role": "Director",
-          "usd": 646500.0,
-          "who": "Turner Robb E"
-        },
-        {
           "accession": "0001405444-26-000010",
           "date": "2026-11-24",
           "filed": "2026-11-25T11:39:54-05:00",
@@ -6877,7 +6832,7 @@
         }
       ],
       "company": "WILLIAMS COMPANIES, INC.",
-      "score": 2.21,
+      "score": 1.99,
       "ticker": "WMB"
     }
   }
