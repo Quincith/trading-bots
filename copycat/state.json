@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T16:26:17+00:00",
+  "last_scan": "2026-11-28T16:56:21+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4123,22 +4123,6 @@
       "score": 1.12,
       "ticker": "ALG"
     },
-    "AMRZ": {
-      "buys": [
-        {
-          "accession": "0002035989-26-000092",
-          "date": "2026-11-19",
-          "filed": "2026-11-23T11:50:47-05:00",
-          "price": 40.036,
-          "role": "Director",
-          "usd": 244.58,
-          "who": "Gibson Dwight Audley Konrad"
-        }
-      ],
-      "company": "Amrize Ltd",
-      "score": 0.0,
-      "ticker": "AMRZ"
-    },
     "ANAB": {
       "buys": [
         {
@@ -4222,22 +4206,6 @@
       "company": "AST SpaceMobile, Inc.",
       "score": 1.72,
       "ticker": "ASTS"
-    },
-    "ATLO": {
-      "buys": [
-        {
-          "accession": "0002128910-26-000002",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T11:48:14-05:00",
-          "price": 32.9,
-          "role": "Director",
-          "usd": 6580.0,
-          "who": "Rieck Amy F"
-        }
-      ],
-      "company": "AMES NATIONAL CORP",
-      "score": 0.0,
-      "ticker": "ATLO"
     },
     "AUBN": {
       "buys": [
@@ -4365,24 +4333,6 @@
     "BG": {
       "buys": [
         {
-          "accession": "0001628280-26-075421",
-          "date": "2026-11-19",
-          "filed": "2026-11-23T11:50:48-05:00",
-          "price": 93.36,
-          "role": "Director",
-          "usd": 700200.0,
-          "who": "Mahoney Christopher"
-        },
-        {
-          "accession": "0001628280-26-075421",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T11:50:48-05:00",
-          "price": 92.29,
-          "role": "Director",
-          "usd": 461450.0,
-          "who": "Mahoney Christopher"
-        },
-        {
           "accession": "0001628280-26-076025",
           "date": "2026-11-24",
           "filed": "2026-11-25T17:45:32-05:00",
@@ -4393,7 +4343,7 @@
         }
       ],
       "company": "Bunge Global SA",
-      "score": 2.89,
+      "score": 1.36,
       "ticker": "BG"
     },
     "BH": {
