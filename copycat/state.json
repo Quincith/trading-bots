@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T14:56:07+00:00",
+  "last_scan": "2026-11-28T15:26:11+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -5832,15 +5832,6 @@
     "NONE": {
       "buys": [
         {
-          "accession": "0002071271-26-000023",
-          "date": "2026-11-23",
-          "filed": "2026-11-23T10:24:20-05:00",
-          "price": 85.0,
-          "role": "Director",
-          "usd": 57035.0,
-          "who": "BELL JACK W"
-        },
-        {
           "accession": "0001435109-26-000168",
           "date": "2026-11-20",
           "filed": "2026-11-23T11:07:22-05:00",
@@ -5860,7 +5851,7 @@
         }
       ],
       "company": "WILSON BANK HOLDING CO",
-      "score": 1.51,
+      "score": 0.0,
       "ticker": "NONE"
     },
     "NOVT": {
