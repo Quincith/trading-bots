@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T11:25:50+00:00",
+  "last_scan": "2026-11-28T11:55:53+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -5202,22 +5202,6 @@
       "company": "EnerSys",
       "score": 0.9,
       "ticker": "ENS"
-    },
-    "ESEA": {
-      "buys": [
-        {
-          "accession": "0002127484-26-000027",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T06:30:14-05:00",
-          "price": 58.1728,
-          "role": "Director",
-          "usd": 39266.64,
-          "who": "Pittas Aristeidis P"
-        }
-      ],
-      "company": "EUROSEAS LTD.",
-      "score": 0.59,
-      "ticker": "ESEA"
     },
     "ETN": {
       "buys": [
