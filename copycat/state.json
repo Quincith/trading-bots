@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T13:25:58+00:00",
+  "last_scan": "2026-11-28T13:56:04+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4488,76 +4488,6 @@
       "company": "Black Stone Minerals, L.P.",
       "score": 1.47,
       "ticker": "BSM"
-    },
-    "BWFG": {
-      "buys": [
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 44393.52,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 28102.32,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 35161.84,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 26201.68,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 27016.24,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 67.88,
-          "role": "Director, 10% owner",
-          "usd": 5091.0,
-          "who": "SEIDMAN LAWRENCE B"
-        },
-        {
-          "accession": "0001628280-26-075380",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:46:36-05:00",
-          "price": 69.16,
-          "role": "Director, 10% owner",
-          "usd": 2005.64,
-          "who": "SEIDMAN LAWRENCE B"
-        }
-      ],
-      "company": "Bankwell Financial Group, Inc.",
-      "score": 1.23,
-      "ticker": "BWFG"
     },
     "CBAN": {
       "buys": [
