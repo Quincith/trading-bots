@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T23:26:45+00:00",
+  "last_scan": "2026-11-28T23:56:47+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4098,40 +4098,6 @@
       "score": 1.12,
       "ticker": "ALG"
     },
-    "ANAB": {
-      "buys": [
-        {
-          "accession": "0000935836-26-000658",
-          "date": "2026-11-19",
-          "filed": "2026-11-23T18:48:21-05:00",
-          "price": 47.5683,
-          "role": "Director, 10% owner",
-          "usd": 830590.09,
-          "who": "EcoR1 Capital, LLC & NODELMAN OLEG"
-        },
-        {
-          "accession": "0000935836-26-000658",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T18:48:21-05:00",
-          "price": 46.5589,
-          "role": "Director, 10% owner",
-          "usd": 1014984.02,
-          "who": "EcoR1 Capital, LLC & NODELMAN OLEG"
-        },
-        {
-          "accession": "0000935836-26-000658",
-          "date": "2026-11-23",
-          "filed": "2026-11-23T18:48:21-05:00",
-          "price": 46.4862,
-          "role": "Director, 10% owner",
-          "usd": 331353.63,
-          "who": "EcoR1 Capital, LLC & NODELMAN OLEG"
-        }
-      ],
-      "company": "ANAPTYSBIO, INC",
-      "score": 2.34,
-      "ticker": "ANAB"
-    },
     "ASTS": {
       "buys": [
         {
@@ -4873,22 +4839,6 @@
       "company": "FINANCIAL INSTITUTIONS INC",
       "score": 0.59,
       "ticker": "FISI"
-    },
-    "FMBM": {
-      "buys": [
-        {
-          "accession": "0001491981-26-000006",
-          "date": "2026-11-19",
-          "filed": "2026-11-23T18:42:38-05:00",
-          "price": 45.75,
-          "role": "Director",
-          "usd": 4575.0,
-          "who": "Runion Christopher S."
-        }
-      ],
-      "company": "F&M BANK CORP",
-      "score": 0.0,
-      "ticker": "FMBM"
     },
     "FPS": {
       "buys": [
