@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T19:56:31+00:00",
+  "last_scan": "2026-11-28T20:26:22+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4993,31 +4993,6 @@
       "company": "ELTEK LTD",
       "score": 0.0,
       "ticker": "ELTK"
-    },
-    "EMYB": {
-      "buys": [
-        {
-          "accession": "0001464631-26-000011",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T14:57:55-05:00",
-          "price": 20.55,
-          "role": "Chairman, President and CEO, Director",
-          "usd": 3082.5,
-          "who": "Lobach David M Jr"
-        },
-        {
-          "accession": "0001464631-26-000011",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T14:57:55-05:00",
-          "price": 20.4452,
-          "role": "Chairman, President and CEO, Director",
-          "usd": 4089.04,
-          "who": "Lobach David M Jr"
-        }
-      ],
-      "company": "Embassy Bancorp, Inc.",
-      "score": 0.5,
-      "ticker": "EMYB"
     },
     "ENOV": {
       "buys": [
