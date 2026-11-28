@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T21:56:41+00:00",
+  "last_scan": "2026-11-28T22:26:43+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4082,31 +4082,6 @@
       "score": 1.2,
       "ticker": "ADV"
     },
-    "AEYE": {
-      "buys": [
-        {
-          "accession": "0000898243-26-000031",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T17:02:12-05:00",
-          "price": 10.47,
-          "role": "Director",
-          "usd": 104700.0,
-          "who": "HAWKINS JAMES B"
-        },
-        {
-          "accession": "0000898243-26-000031",
-          "date": "2026-11-23",
-          "filed": "2026-11-23T17:02:12-05:00",
-          "price": 11.5,
-          "role": "Director",
-          "usd": 57500.0,
-          "who": "HAWKINS JAMES B"
-        }
-      ],
-      "company": "AUDIOEYE INC",
-      "score": 1.21,
-      "ticker": "AEYE"
-    },
     "ALG": {
       "buys": [
         {
@@ -4263,22 +4238,6 @@
       "company": "Beacon Financial Corp",
       "score": 1.2,
       "ticker": "BBT"
-    },
-    "BCML": {
-      "buys": [
-        {
-          "accession": "0001437749-26-038092",
-          "date": "2026-11-23",
-          "filed": "2026-11-23T17:03:33-05:00",
-          "price": 29.9,
-          "role": "Director",
-          "usd": 29900.0,
-          "who": "Laverne Robert G."
-        }
-      ],
-      "company": "BayCom Corp",
-      "score": 0.48,
-      "ticker": "BCML"
     },
     "BETA": {
       "buys": [
