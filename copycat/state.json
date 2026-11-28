@@ -15,7 +15,7 @@
   "day": "2026-11-28",
   "day_start_equity": 96.97,
   "halted_reason": null,
-  "last_scan": "2026-11-28T12:55:58+00:00",
+  "last_scan": "2026-11-28T13:25:58+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4488,22 +4488,6 @@
       "company": "Black Stone Minerals, L.P.",
       "score": 1.47,
       "ticker": "BSM"
-    },
-    "BTU": {
-      "buys": [
-        {
-          "accession": "0001570382-26-000015",
-          "date": "2026-11-20",
-          "filed": "2026-11-23T08:01:04-05:00",
-          "price": 15.99,
-          "role": "President and CEO, Director",
-          "usd": 70531.89,
-          "who": "Grech James C."
-        }
-      ],
-      "company": "PEABODY ENERGY CORP",
-      "score": 1.35,
-      "ticker": "BTU"
     },
     "BWFG": {
       "buys": [
