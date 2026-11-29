@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T18:58:22+00:00",
+  "last_scan": "2026-11-29T19:28:16+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4885,22 +4885,6 @@
       "company": "IES Holdings, Inc.",
       "score": 3.09,
       "ticker": "IESC"
-    },
-    "KMT": {
-      "buys": [
-        {
-          "accession": "0001047461-26-000003",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T14:18:58-05:00",
-          "price": 22.85,
-          "role": "Director",
-          "usd": 45700.0,
-          "who": "ALVARADO JOSEPH"
-        }
-      ],
-      "company": "KENNAMETAL INC",
-      "score": 0.66,
-      "ticker": "KMT"
     },
     "LEE": {
       "buys": [
