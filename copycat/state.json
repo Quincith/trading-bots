@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T22:58:33+00:00",
+  "last_scan": "2026-11-29T23:28:33+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4081,22 +4081,6 @@
       "company": "Advantage Solutions Inc.",
       "score": 1.2,
       "ticker": "ADV"
-    },
-    "ALG": {
-      "buys": [
-        {
-          "accession": "0000897077-26-000112",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T18:00:34-05:00",
-          "price": 132.58,
-          "role": "Director",
-          "usd": 132580.0,
-          "who": "Bauer Robert P"
-        }
-      ],
-      "company": "ALAMO GROUP INC",
-      "score": 1.12,
-      "ticker": "ALG"
     },
     "AVEX": {
       "buys": [

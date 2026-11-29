@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-11-29 22:58 UTC
+# Copycat strategy — 2026-11-29 23:28 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 54 stocks on the watchlist.
+Read 0 new SEC filings this run. 53 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 54 stocks on the watchlist.
 | TEAM (Atlassian Corp) | 3.08 | 1 insider bought $3,768,419 at about $140.61: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $3,768,419. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 54 stocks, 32 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 53 stocks, 31 big enough to copy.
 
 _Copycat uses no AI._
