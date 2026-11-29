@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T21:28:27+00:00",
+  "last_scan": "2026-11-29T21:58:26+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4295,78 +4295,6 @@
     "COHR": {
       "buys": [
         {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 183.6973,
-          "role": "Director",
-          "usd": 2229717.83,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 184.4751,
-          "role": "Director",
-          "usd": 2712706.35,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 185.5055,
-          "role": "Director",
-          "usd": 5339404.81,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 186.4701,
-          "role": "Director",
-          "usd": 1939848.45,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 187.2186,
-          "role": "Director",
-          "usd": 2319076.8,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 188.5922,
-          "role": "Director",
-          "usd": 398683.91,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 189.65,
-          "role": "Director",
-          "usd": 60688.0,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0000899140-26-001411",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:31:59-05:00",
-          "price": 190.05,
-          "role": "Director",
-          "usd": 218557.5,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
           "accession": "0000899140-26-001413",
           "date": "2026-11-23",
           "filed": "2026-11-25T16:44:57-05:00",
@@ -4521,7 +4449,7 @@
         }
       ],
       "company": "COHERENT CORP.",
-      "score": 3.7,
+      "score": 3.54,
       "ticker": "COHR"
     },
     "DX": {
@@ -4829,38 +4757,6 @@
       "score": 1.41,
       "ticker": "MED"
     },
-    "MKL": {
-      "buys": [
-        {
-          "accession": "0001857626-26-000006",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:53:02-05:00",
-          "price": 1945.6,
-          "role": "Director",
-          "usd": 184832.0,
-          "who": "Harris Greta J"
-        }
-      ],
-      "company": "MARKEL GROUP INC.",
-      "score": 1.27,
-      "ticker": "MKL"
-    },
-    "MTDR": {
-      "buys": [
-        {
-          "accession": "0001540655-26-000038",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:37:44-05:00",
-          "price": 47.83,
-          "role": "Chairman and CEO, Director",
-          "usd": 143490.0,
-          "who": "Foran Joseph Wm"
-        }
-      ],
-      "company": "Matador Resources Co",
-      "score": 1.66,
-      "ticker": "MTDR"
-    },
     "NGS": {
       "buys": [
         {
@@ -4892,22 +4788,6 @@
       "company": "NOVANTA INC",
       "score": 0.72,
       "ticker": "NOVT"
-    },
-    "NPCE": {
-      "buys": [
-        {
-          "accession": "0001856296-26-000009",
-          "date": "2026-11-24",
-          "filed": "2026-11-24T16:50:23-05:00",
-          "price": 8.5581,
-          "role": "Director",
-          "usd": 97228.57,
-          "who": "Kumar Rakhi"
-        }
-      ],
-      "company": "NeuroPace Inc",
-      "score": 0.99,
-      "ticker": "NPCE"
     },
     "NTES": {
       "buys": [
@@ -5298,31 +5178,6 @@
       "score": 2.7,
       "ticker": "SNDA"
     },
-    "SNEX": {
-      "buys": [
-        {
-          "accession": "0001531352-26-000016",
-          "date": "2026-11-24",
-          "filed": "2026-11-24T16:30:18-05:00",
-          "price": 38.3,
-          "role": "Director",
-          "usd": 95750.0,
-          "who": "Thamodaran Dhamu R."
-        },
-        {
-          "accession": "0001620576-26-000010",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:29:49-05:00",
-          "price": 38.56,
-          "role": "President",
-          "usd": 401718.08,
-          "who": "Lyon Charles M"
-        }
-      ],
-      "company": "StoneX Group Inc.",
-      "score": 2.95,
-      "ticker": "SNEX"
-    },
     "SPCB": {
       "buys": [
         {
@@ -5366,51 +5221,6 @@
     },
     "TEAM": {
       "buys": [
-        {
-          "accession": "0001666120-26-000041",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:43:17-05:00",
-          "price": 140.2003,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 378540.81,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000041",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:43:17-05:00",
-          "price": 141.4459,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 189113.17,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000041",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:43:17-05:00",
-          "price": 138.3358,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 304200.42,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000041",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:43:17-05:00",
-          "price": 139.261,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 933187.96,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000041",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T16:43:17-05:00",
-          "price": 142.1785,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 65828.65,
-          "who": "Cannon-Brookes Michael"
-        },
         {
           "accession": "0001666120-26-000042",
           "date": "2026-11-24",
@@ -5557,7 +5367,7 @@
         }
       ],
       "company": "Atlassian Corp",
-      "score": 3.25,
+      "score": 3.08,
       "ticker": "TEAM"
     },
     "THFF": {
@@ -5579,15 +5389,6 @@
     "TRIN": {
       "buys": [
         {
-          "accession": "0001193125-26-475868",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T16:30:03-05:00",
-          "price": 16.65,
-          "role": "Director",
-          "usd": 3330.0,
-          "who": "Estes Ronald E."
-        },
-        {
           "accession": "0001193125-26-478554",
           "date": "2026-11-23",
           "filed": "2026-11-25T16:30:06-05:00",
@@ -5607,7 +5408,7 @@
         }
       ],
       "company": "Trinity Capital Inc.",
-      "score": 1.68,
+      "score": 0.88,
       "ticker": "TRIN"
     },
     "TRMD": {
