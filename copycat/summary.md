@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-11-29 00:56 UTC
+# Copycat strategy — 2026-11-29 01:26 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 86 stocks on the watchlist.
+Read 0 new SEC filings this run. 85 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 86 stocks on the watchlist.
 | IESC (IES Holdings, Inc.) | 3.09 | 2 insiders bought $694,150 at about $163.44: Gendell David B. (Director) $653,000; Simmes Matthew J (President and CEO) $41,150. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 86 stocks, 51 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 85 stocks, 49 big enough to copy.
 
 _Copycat uses no AI._
