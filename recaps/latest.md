@@ -1,4 +1,4 @@
-# Daily recap: Saturday, November 28, 2026
+# Daily recap: Sunday, November 29, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.36 (-0.37%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.36 (-0.37%) at $96.61. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $96.61. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.97 → $96.61 (-$0.36, -0.37%).
+- Account value: $96.61 → $96.61 (no change).
 - Profit / loss since start: -$3.39 on $100.00 money put in.
-- Spotter read 23 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 87 stocks.
+- Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 87 stocks.
 - Top pick: PLTR (Palantir Technologies Inc.). 1 insider bought $122,253,519 at about $143.81: Thiel Peter (Director) $122,253,519.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
@@ -54,7 +54,7 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - No trades.
 - Open trades: none, all cash.
 
-## Fxcopy: no runs logged on 2026-11-28.
+## Fxcopy: no runs logged on 2026-11-29.
 
 ## Words to know
 
