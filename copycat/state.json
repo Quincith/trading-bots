@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T18:28:09+00:00",
+  "last_scan": "2026-11-29T18:58:22+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4779,31 +4779,6 @@
       "score": 3.34,
       "ticker": "GLXY"
     },
-    "GRF": {
-      "buys": [
-        {
-          "accession": "0001038238-26-000002",
-          "date": "2026-11-19",
-          "filed": "2026-11-24T13:37:47-05:00",
-          "price": 10.2068,
-          "role": "President and CEO",
-          "usd": 3072.25,
-          "who": "SIMS LUKE E"
-        },
-        {
-          "accession": "0001038238-26-000002",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T13:37:47-05:00",
-          "price": 10.2,
-          "role": "President and CEO",
-          "usd": 45900.0,
-          "who": "SIMS LUKE E"
-        }
-      ],
-      "company": "EAGLE CAPITAL GROWTH FUND, INC.",
-      "score": 1.19,
-      "ticker": "GRF"
-    },
     "GRNT": {
       "buys": [
         {
@@ -4860,22 +4835,6 @@
       "company": "HECLA MINING CO/DE/",
       "score": 1.03,
       "ticker": "HL"
-    },
-    "HTGC": {
-      "buys": [
-        {
-          "accession": "0002092805-26-000003",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T13:37:59-05:00",
-          "price": 15.105,
-          "role": "Director",
-          "usd": 30210.0,
-          "who": "Fichera Alfred"
-        }
-      ],
-      "company": "Hercules Capital, Inc.",
-      "score": 0.48,
-      "ticker": "HTGC"
     },
     "HWBK": {
       "buys": [
@@ -4942,22 +4901,6 @@
       "company": "KENNAMETAL INC",
       "score": 0.66,
       "ticker": "KMT"
-    },
-    "LCNB": {
-      "buys": [
-        {
-          "accession": "0001437749-26-038158",
-          "date": "2026-11-24",
-          "filed": "2026-11-24T13:30:03-05:00",
-          "price": 19.0988,
-          "role": "CEO, Director",
-          "usd": 7639.52,
-          "who": "Meilstrup Eric J"
-        }
-      ],
-      "company": "LCNB CORP",
-      "score": 0.5,
-      "ticker": "LCNB"
     },
     "LEE": {
       "buys": [
