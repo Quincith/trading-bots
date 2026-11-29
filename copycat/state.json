@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T14:27:55+00:00",
+  "last_scan": "2026-11-29T14:58:03+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4614,76 +4614,6 @@
       "company": "COHERENT CORP.",
       "score": 3.7,
       "ticker": "COHR"
-    },
-    "CSBA": {
-      "buys": [
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.15,
-          "role": "Director",
-          "usd": 9905.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.36,
-          "role": "Director",
-          "usd": 1436.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.4,
-          "role": "Director",
-          "usd": 1440.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.47,
-          "role": "Director",
-          "usd": 1447.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.49,
-          "role": "Director",
-          "usd": 4347.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 14.85,
-          "role": "Director",
-          "usd": 2970.0,
-          "who": "Dyer Richard E"
-        },
-        {
-          "accession": "0001437749-26-038139",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T09:32:26-05:00",
-          "price": 15.38,
-          "role": "Director",
-          "usd": 13842.0,
-          "who": "Dyer Richard E"
-        }
-      ],
-      "company": "CSB Financial Inc.",
-      "score": 0.55,
-      "ticker": "CSBA"
     },
     "DTM": {
       "buys": [
