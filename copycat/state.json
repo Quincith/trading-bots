@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T10:57:40+00:00",
+  "last_scan": "2026-11-29T11:27:42+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -5005,22 +5005,6 @@
       "company": "HECLA MINING CO/DE/",
       "score": 1.03,
       "ticker": "HL"
-    },
-    "HSHP": {
-      "buys": [
-        {
-          "accession": "0001959455-26-000143",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T06:26:58-05:00",
-          "price": 15.16,
-          "role": "Contracted CEO",
-          "usd": 103088.0,
-          "who": "Svensen Lars-Christian"
-        }
-      ],
-      "company": "Himalaya Shipping Ltd.",
-      "score": 1.51,
-      "ticker": "HSHP"
     },
     "HTGC": {
       "buys": [
