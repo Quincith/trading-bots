@@ -15,7 +15,7 @@
   "day": "2026-11-29",
   "day_start_equity": 96.61,
   "halted_reason": null,
-  "last_scan": "2026-11-29T14:58:03+00:00",
+  "last_scan": "2026-11-29T15:27:59+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -4744,31 +4744,6 @@
       "company": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
       "score": 0.0,
       "ticker": "FRAF"
-    },
-    "FRD": {
-      "buys": [
-        {
-          "accession": "0001437749-26-038140",
-          "date": "2026-11-20",
-          "filed": "2026-11-24T10:20:44-05:00",
-          "price": 33.52,
-          "role": "President / CEO / Director, Director",
-          "usd": 134080.0,
-          "who": "Taylor Mike J"
-        },
-        {
-          "accession": "0001437749-26-038140",
-          "date": "2026-11-23",
-          "filed": "2026-11-24T10:20:44-05:00",
-          "price": 34.65,
-          "role": "President / CEO / Director, Director",
-          "usd": 34650.0,
-          "who": "Taylor Mike J"
-        }
-      ],
-      "company": "FRIEDMAN INDUSTRIES INC",
-      "score": 1.73,
-      "ticker": "FRD"
     },
     "FUSB": {
       "buys": [
