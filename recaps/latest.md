@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 33 times.
+- Scout scanned 0 coins, 34 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 33 times.
+- Scout scanned 0 coins, 34 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.06 (-0.06%)
+## Copycat: up $0.02 (+0.02%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.06 (-0.06%) at $96.55. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.02 (+0.02%) at $96.63. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.61 → $96.55 (-$0.06, -0.06%).
-- Profit / loss since start: -$3.45 on $100.00 money put in.
-- Spotter read 217 insider filings from the SEC and found 53 insider purchases. Watchlist at day end: 48 stocks.
+- Account value: $96.61 → $96.63 (+$0.02, +0.02%).
+- Profit / loss since start: -$3.37 on $100.00 money put in.
+- Spotter read 242 insider filings from the SEC and found 53 insider purchases. Watchlist at day end: 48 stocks.
 - Top pick: COHR (COHERENT CORP.). 1 insider bought $34,652,890 at about $203.95: Pagliuca Stephen G (Director) $34,652,890.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CTSO $19.47 (+$0.24 unrealized); GNL $18.91 (+$1.10 unrealized); LRN $15.97 (-$0.14 unrealized); PAM $19.04 (-$0.19 unrealized); PRE $20.16 (+$1.06 unrealized).
+- Holding: CTSO $19.47 (+$0.24 unrealized); GNL $18.96 (+$1.15 unrealized); LRN $15.94 (-$0.17 unrealized); PAM $19.07 (-$0.16 unrealized); PRE $20.19 (+$1.09 unrealized).
 
 ## Forex: flat
 
