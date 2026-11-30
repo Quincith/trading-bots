@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-11-30 19:59 UTC
+# Copycat strategy — 2026-11-30 20:30 UTC
 
 | | |
 |---|---|
-| Account value | $96.97 |
+| Account value | $97.33 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$3.03 (-3.03%) |
-| Time-weighted return (ignores when deposits happened) | -3.03% |
+| Strategy profit / loss | -$2.67 (-2.67%) |
+| Time-weighted return (ignores when deposits happened) | -2.67% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 37 new SEC filings this run. 41 stocks on the watchlist.
+Read 59 new SEC filings this run. 39 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 37 new SEC filings this run. 41 stocks on the watchlist.
 | CCG (Cheche Group Inc.) | 2.59 | 1 insider bought $1,243,200 at about $10.36: Zhang Lei (Chief Executive Officer, Director, 10% owner) $1,243,200. |
 
 ## Notes
-- Spotter read 37 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 41 stocks, 23 big enough to copy.
+- Spotter read 59 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 39 stocks, 22 big enough to copy.
 
 _Copycat uses no AI._
