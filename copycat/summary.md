@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-11-30 23:00 UTC
+# Copycat strategy — 2026-11-30 23:30 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 17 new SEC filings this run. 41 stocks on the watchlist.
+Read 32 new SEC filings this run. 42 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
+| LOOP (Loop Industries, Inc.) | 5.51 | 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505. |
 | KYMR (Kymera Therapeutics, Inc.) | 4.8 | 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973. |
 | ET (Energy Transfer LP) | 3.27 | 1 insider bought $18,816,000 at about $18.82: Warren Kelcy L (Director) $18,816,000. |
 | HOOD (Robinhood Markets, Inc.) | 3.18 | 1 insider bought $14,996,970 at about $62.36: Malka Meyer (Director) $14,996,970. |
 | IESC (IES Holdings, Inc.) | 3.09 | 2 insiders bought $694,150 at about $163.44: Gendell David B. (Director) $653,000; Simmes Matthew J (President and CEO) $41,150. |
-| TEAM (Atlassian Corp) | 3.09 | 1 insider bought $3,860,747 at about $144.06: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $3,860,747. |
 
 ## Notes
-- Spotter read 17 new insider filings and found 6 purchases (6 by officers or directors). Watchlist: 41 stocks, 26 big enough to copy.
+- Spotter read 32 new insider filings and found 7 purchases (1 by officers or directors). Watchlist: 42 stocks, 27 big enough to copy.
 
 _Copycat uses no AI._
