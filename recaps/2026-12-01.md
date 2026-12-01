@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 32 times.
+- Scout scanned 0 coins, 33 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 32 times.
+- Scout scanned 0 coins, 33 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.26 (+0.27%)
+## Copycat: down $0.61 (-0.63%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.26 (+0.27%) at $97.24. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.61 (-0.63%) at $96.37. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.98 → $97.24 (+$0.26, +0.27%).
-- Profit / loss since start: -$2.76 on $100.00 money put in.
-- Spotter read 275 insider filings from the SEC and found 41 insider purchases. Watchlist at day end: 45 stocks.
+- Account value: $96.98 → $96.37 (-$0.61, -0.63%).
+- Profit / loss since start: -$3.63 on $100.00 money put in.
+- Spotter read 336 insider filings from the SEC and found 44 insider purchases. Watchlist at day end: 45 stocks.
 - Top pick: LOOP (Loop Industries, Inc.). 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CTSO $19.63 (+$0.40 unrealized); GNL $18.49 (+$0.68 unrealized); LRN $15.91 (-$0.20 unrealized); PAM $19.52 (+$0.29 unrealized); PRE $20.69 (+$1.59 unrealized).
+- Holding: CTSO $19.23 (+$0.00 unrealized); GNL $18.60 (+$0.79 unrealized); LRN $16.14 (+$0.03 unrealized); PAM $19.50 (+$0.27 unrealized); PRE $19.90 (+$0.80 unrealized).
 
 ## Forex: flat
 
