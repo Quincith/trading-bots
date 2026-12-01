@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-01 18:01 UTC
+# Copycat strategy — 2026-12-01 18:31 UTC
 
 | | |
 |---|---|
-| Account value | $95.91 |
+| Account value | $95.47 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$4.09 (-4.09%) |
-| Time-weighted return (ignores when deposits happened) | -4.09% |
+| Strategy profit / loss | -$4.53 (-4.53%) |
+| Time-weighted return (ignores when deposits happened) | -4.53% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 66 new SEC filings this run. 50 stocks on the watchlist.
+Read 34 new SEC filings this run. 50 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 66 new SEC filings this run. 50 stocks on the watchlist.
 | BH (Biglari Holdings Inc.) | 3.13 | 1 insider bought $4,289,274 at about $370.72: Biglari, Sardar & Biglari Capital Corp. & Lion Fund, L.P. (Chairman and CEO, Director, 10% owner) $4,289,274. |
 
 ## Notes
-- Spotter read 66 new insider filings and found 2 purchases (1 by officers or directors). Watchlist: 50 stocks, 31 big enough to copy.
+- Spotter read 34 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 50 stocks, 31 big enough to copy.
 
 _Copycat uses no AI._
