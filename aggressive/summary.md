@@ -1,4 +1,4 @@
-# Aggressive strategy — 2026-12-01 03:00 UTC
+# Aggressive strategy — 2026-12-01 03:30 UTC
 
 | | |
 |---|---|
