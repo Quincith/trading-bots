@@ -1,4 +1,4 @@
-# Medium strategy — 2026-12-01 06:00 UTC
+# Medium strategy — 2026-12-01 06:30 UTC
 
 | | |
 |---|---|
