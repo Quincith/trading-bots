@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-01 00:00 UTC
+# Copycat strategy — 2026-12-01 00:30 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 19 new SEC filings this run. 42 stocks on the watchlist.
+Read 25 new SEC filings this run. 44 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -19,9 +19,9 @@ Read 19 new SEC filings this run. 42 stocks on the watchlist.
 | KYMR (Kymera Therapeutics, Inc.) | 4.8 | 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973. |
 | ET (Energy Transfer LP) | 3.27 | 1 insider bought $18,816,000 at about $18.82: Warren Kelcy L (Director) $18,816,000. |
 | HOOD (Robinhood Markets, Inc.) | 3.18 | 1 insider bought $14,996,970 at about $62.36: Malka Meyer (Director) $14,996,970. |
-| IESC (IES Holdings, Inc.) | 3.09 | 2 insiders bought $694,150 at about $163.44: Gendell David B. (Director) $653,000; Simmes Matthew J (President and CEO) $41,150. |
+| BH (Biglari Holdings Inc.) | 3.13 | 1 insider bought $4,289,274 at about $370.72: Biglari, Sardar & Biglari Capital Corp. & Lion Fund, L.P. (Chairman and CEO, Director, 10% owner) $4,289,274. |
 
 ## Notes
-- Spotter read 19 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 42 stocks, 27 big enough to copy.
+- Spotter read 25 new insider filings and found 13 purchases (6 by officers or directors). Watchlist: 44 stocks, 29 big enough to copy.
 
 _Copycat uses no AI._
