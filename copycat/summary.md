@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-01 22:02 UTC
+# Copycat strategy — 2026-12-01 22:32 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 146 new SEC filings this run. 59 stocks on the watchlist.
+Read 77 new SEC filings this run. 60 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
 | LOOP (Loop Industries, Inc.) | 5.51 | 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505. |
 | KYMR (Kymera Therapeutics, Inc.) | 4.8 | 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973. |
+| APLD (Applied Digital Corp.) | 3.34 | 2 insiders bought $1,244,050 at about $13.10: Zhang Jason Gechen (President) $968,250; Miller Douglas S (Director) $275,800. |
 | ET (Energy Transfer LP) | 3.27 | 1 insider bought $18,816,000 at about $18.82: Warren Kelcy L (Director) $18,816,000. |
 | HOOD (Robinhood Markets, Inc.) | 3.18 | 1 insider bought $14,996,970 at about $62.36: Malka Meyer (Director) $14,996,970. |
-| BH (Biglari Holdings Inc.) | 3.13 | 1 insider bought $4,289,274 at about $370.72: Biglari, Sardar & Biglari Capital Corp. & Lion Fund, L.P. (Chairman and CEO, Director, 10% owner) $4,289,274. |
 
 ## Notes
-- Spotter read 146 new insider filings and found 16 purchases (7 by officers or directors). Watchlist: 59 stocks, 40 big enough to copy.
+- Spotter read 77 new insider filings and found 7 purchases (4 by officers or directors). Watchlist: 60 stocks, 40 big enough to copy.
 
 _Copycat uses no AI._
