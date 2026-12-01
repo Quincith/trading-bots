@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-01 03:30 UTC
+# Copycat strategy — 2026-12-01 04:00 UTC
 
 | | |
 |---|---|
