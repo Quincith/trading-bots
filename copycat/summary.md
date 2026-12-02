@@ -1,11 +1,11 @@
-# Copycat strategy — 2026-12-02 17:03 UTC
+# Copycat strategy — 2026-12-02 17:33 UTC
 
 | | |
 |---|---|
-| Account value | $96.12 |
+| Account value | $96.00 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$3.88 (-3.88%) |
-| Time-weighted return (ignores when deposits happened) | -3.88% |
+| Strategy profit / loss | -$4.00 (-4.00%) |
+| Time-weighted return (ignores when deposits happened) | -4.00% |
 
 **Risk:** Max open positions reached; only managing exits.
 
@@ -22,6 +22,6 @@ Read 45 new SEC filings this run. 62 stocks on the watchlist.
 | HOOD (Robinhood Markets, Inc.) | 3.18 | 1 insider bought $14,996,970 at about $62.36: Malka Meyer (Director) $14,996,970. |
 
 ## Notes
-- Spotter read 45 new insider filings and found 1 purchases (0 by officers or directors). Watchlist: 62 stocks, 44 big enough to copy.
+- Spotter read 45 new insider filings and found 2 purchases (0 by officers or directors). Watchlist: 62 stocks, 44 big enough to copy.
 
 _Copycat uses no AI._
