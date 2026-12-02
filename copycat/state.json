@@ -15,7 +15,7 @@
   "day": "2026-12-02",
   "day_start_equity": 95.55,
   "halted_reason": null,
-  "last_scan": "2026-12-02T10:33:18+00:00",
+  "last_scan": "2026-12-02T11:03:12+00:00",
   "plans": {
     "CTSO": {
       "asset_class": "stocks",
@@ -5375,31 +5375,6 @@
       "company": "Seneca Bancorp, Inc.",
       "score": 0.91,
       "ticker": "SNNF"
-    },
-    "SPCB": {
-      "buys": [
-        {
-          "accession": "0001178913-26-005389",
-          "date": "2026-11-24",
-          "filed": "2026-11-27T06:02:51-05:00",
-          "price": 6.67,
-          "role": "Director",
-          "usd": 62824.73,
-          "who": "Trabelsi Arie"
-        },
-        {
-          "accession": "0001178913-26-005389",
-          "date": "2026-11-25",
-          "filed": "2026-11-27T06:02:51-05:00",
-          "price": 6.38,
-          "role": "Director",
-          "usd": 7018.0,
-          "who": "Trabelsi Arie"
-        }
-      ],
-      "company": "SuperCom Ltd",
-      "score": 0.84,
-      "ticker": "SPCB"
     },
     "TEAM": {
       "buys": [
