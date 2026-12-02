@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 38 times.
+- Scout scanned 0 coins, 39 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,28 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 38 times.
+- Scout scanned 0 coins, 39 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.94 (+2.03%)
+## Copycat: up $1.19 (+1.25%)
 
-Active day. The bots closed 1 trade (1 win, 0 losses). The account ended up $1.94 (+2.03%) at $97.49. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $1.19 (+1.25%) at $96.74. Paper money only.
 
 **Key takeaways**
 
-- Account value: $95.55 → $97.49 (+$1.94, +2.03%).
-- Profit / loss since start: -$2.51 on $100.00 money put in.
-- Spotter read 522 insider filings from the SEC and found 45 insider purchases. Watchlist at day end: 61 stocks.
+- Account value: $95.55 → $96.74 (+$1.19, +1.25%).
+- Profit / loss since start: -$3.26 on $100.00 money put in.
+- Spotter read 567 insider filings from the SEC and found 46 insider purchases. Watchlist at day end: 62 stocks.
 - Top pick: LOOP (Loop Industries, Inc.). 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
-- Nothing was ready to copy, so no trade was considered.
+- Sent for review: LOOP (1x), KYMR (1x), APLD (1x), ET (1x), HOOD (1x), BH (1x).
+- Decisions: 1 buy, 0 wait, 5 skip.
+- Passed on KYMR (SKIP, 0% confident): Price already up 17% since the insiders bought (limit 10%). Too late to copy.
+- Passed on APLD (SKIP, 0% confident): Price already up 18% since the insiders bought (limit 10%). Too late to copy.
+- Bought $3.00 of LOOP at 0.1995. Reason: Copying Loop Industries, Inc. insiders. 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
 - Sold CTSO for $21.63: the price reached the profit goal, so the bots sold and kept the gain. Gain: $2.39.
-- Holding: CTSO $21.63 (+$2.40 unrealized); GNL $18.28 (+$0.47 unrealized); LRN $16.34 (+$0.23 unrealized); PAM $18.69 (-$0.54 unrealized); PRE $19.56 (+$0.46 unrealized).
+- Holding: GNL $18.26 (+$0.45 unrealized); LRN $16.29 (+$0.18 unrealized); PAM $18.79 (-$0.44 unrealized); PRE $19.44 (+$0.34 unrealized).
 
 ## Forex: flat
 
@@ -61,7 +65,9 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 
 - **account value**: What everything in the account is worth right now: cash plus coins, at today's prices.
 - **breakout**: When a price moves past its highest (or lowest) point of recent weeks. Trend followers trade in that direction.
+- **confidence**: How sure the Decision bot is, from 0% to 100%. Each strategy only buys above its own minimum.
 - **currency pair**: Two currencies priced against each other. EUR/USD at 1.10 means 1 euro costs 1.10 US dollars.
+- **entry**: The price we buy at.
 - **forex**: Trading one country's money for another's, like euros for dollars. The biggest market in the world.
 - **Form 4**: The form insiders must send the SEC within 2 business days of trading their company's stock. It's public.
 - **insider**: A company's own bosses (CEO, CFO and so on) and board members. They know the company best.
@@ -70,6 +76,7 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **stop-loss**: A safety exit. If the price falls to this level, the bots sell to keep the loss small.
 - **target**: The profit goal. If the price rises to this level, the bots sell and keep the gain.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
