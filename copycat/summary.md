@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-02 00:02 UTC
+# Copycat strategy — 2026-12-02 00:32 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 15 new SEC filings this run. 64 stocks on the watchlist.
+Read 20 new SEC filings this run. 65 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 15 new SEC filings this run. 64 stocks on the watchlist.
 | HOOD (Robinhood Markets, Inc.) | 3.18 | 1 insider bought $14,996,970 at about $62.36: Malka Meyer (Director) $14,996,970. |
 
 ## Notes
-- Spotter read 15 new insider filings and found 4 purchases (0 by officers or directors). Watchlist: 64 stocks, 44 big enough to copy.
+- Spotter read 20 new insider filings and found 14 purchases (7 by officers or directors). Watchlist: 65 stocks, 45 big enough to copy.
 
 _Copycat uses no AI._
