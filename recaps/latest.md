@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 39 times.
+- Scout scanned 0 coins, 40 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,28 +23,28 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 39 times.
+- Scout scanned 0 coins, 40 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.19 (+1.25%)
+## Copycat: up $1.18 (+1.23%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $1.19 (+1.25%) at $96.74. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $1.18 (+1.23%) at $96.73. Paper money only.
 
 **Key takeaways**
 
-- Account value: $95.55 → $96.74 (+$1.19, +1.25%).
-- Profit / loss since start: -$3.26 on $100.00 money put in.
-- Spotter read 567 insider filings from the SEC and found 46 insider purchases. Watchlist at day end: 62 stocks.
-- Top pick: LOOP (Loop Industries, Inc.). 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
+- Account value: $95.55 → $96.73 (+$1.18, +1.23%).
+- Profit / loss since start: -$3.27 on $100.00 money put in.
+- Spotter read 636 insider filings from the SEC and found 48 insider purchases. Watchlist at day end: 61 stocks.
+- Top pick: KYMR (Kymera Therapeutics, Inc.). 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973.
 - Sent for review: LOOP (1x), KYMR (1x), APLD (1x), ET (1x), HOOD (1x), BH (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
 - Passed on KYMR (SKIP, 0% confident): Price already up 17% since the insiders bought (limit 10%). Too late to copy.
 - Passed on APLD (SKIP, 0% confident): Price already up 18% since the insiders bought (limit 10%). Too late to copy.
 - Bought $3.00 of LOOP at 0.1995. Reason: Copying Loop Industries, Inc. insiders. 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
 - Sold CTSO for $21.63: the price reached the profit goal, so the bots sold and kept the gain. Gain: $2.39.
-- Holding: GNL $18.26 (+$0.45 unrealized); LRN $16.29 (+$0.18 unrealized); PAM $18.79 (-$0.44 unrealized); PRE $19.44 (+$0.34 unrealized).
+- Holding: GNL $18.32 (+$0.51 unrealized); LOOP $2.92 (-$0.07 unrealized); LRN $16.26 (+$0.15 unrealized); PAM $18.84 (-$0.39 unrealized); PRE $19.43 (+$0.33 unrealized).
 
 ## Forex: flat
 
