@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.45 (+0.47%)
+## Copycat: up $1.94 (+2.03%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.45 (+0.47%) at $96.00. Paper money only.
+Active day. The bots closed 1 trade (1 win, 0 losses). The account ended up $1.94 (+2.03%) at $97.49. Paper money only.
 
 **Key takeaways**
 
-- Account value: $95.55 → $96.00 (+$0.45, +0.47%).
-- Profit / loss since start: -$4.00 on $100.00 money put in.
-- Spotter read 481 insider filings from the SEC and found 45 insider purchases. Watchlist at day end: 62 stocks.
+- Account value: $95.55 → $97.49 (+$1.94, +2.03%).
+- Profit / loss since start: -$2.51 on $100.00 money put in.
+- Spotter read 522 insider filings from the SEC and found 45 insider purchases. Watchlist at day end: 61 stocks.
 - Top pick: LOOP (Loop Industries, Inc.). 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505.
 - Nothing was ready to copy, so no trade was considered.
-- No trades.
-- Holding: CTSO $20.03 (+$0.80 unrealized); GNL $18.25 (+$0.44 unrealized); LRN $16.36 (+$0.25 unrealized); PAM $18.76 (-$0.47 unrealized); PRE $19.59 (+$0.49 unrealized).
+- Sold CTSO for $21.63: the price reached the profit goal, so the bots sold and kept the gain. Gain: $2.39.
+- Holding: CTSO $21.63 (+$2.40 unrealized); GNL $18.28 (+$0.47 unrealized); LRN $16.34 (+$0.23 unrealized); PAM $18.69 (-$0.54 unrealized); PRE $19.56 (+$0.46 unrealized).
 
 ## Forex: flat
 
@@ -70,5 +70,6 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **target**: The profit goal. If the price rises to this level, the bots sell and keep the gain.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
