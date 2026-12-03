@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-03 23:06 UTC
+# Copycat strategy — 2026-12-03 23:36 UTC
 
 | | |
 |---|---|
-| Account value | $100.45 |
+| Account value | $100.35 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $0.45 (+0.45%) |
-| Time-weighted return (ignores when deposits happened) | +0.45% |
+| Strategy profit / loss | $0.35 (+0.35%) |
+| Time-weighted return (ignores when deposits happened) | +0.35% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 94 new SEC filings this run. 82 stocks on the watchlist.
+Read 48 new SEC filings this run. 82 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -19,9 +19,9 @@ Read 94 new SEC filings this run. 82 stocks on the watchlist.
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 4.69 | 5 insiders bought $154,927 at about $14.54: Ladd Robert T. (CEO and President, Trustee) $72,390; Harper Robert G Iv (Head of Asset Management) $43,500; Kolodziej Paul (CFO and Treasurer) $27,814 and 2 more. |
 | CWBC (Community West Bancshares) | 4.12 | 4 insiders bought $232,786 at about $23.88: Gill Jagroop (Director) $155,675; Bartlein Robert (Director) $71,700; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more. |
 | FIVN (Five9, Inc.) | 3.5 | 2 insiders bought $1,783,772 at about $24.45: Mathradas Amit (Chief Executive Officer) $1,495,022; Ramakrishna Sudhakar (Director) $288,750. |
-| APLD (Applied Digital Corp.) | 3.34 | 2 insiders bought $1,244,050 at about $13.10: Zhang Jason Gechen (President) $968,250; Miller Douglas S (Director) $275,800. |
+| TEAM (Atlassian Corp) | 3.4 | 1 insider bought $7,884,313 at about $147.10: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $7,884,313. |
 
 ## Notes
-- Spotter read 94 new insider filings and found 3 purchases (3 by officers or directors). Watchlist: 82 stocks, 51 big enough to copy.
+- Spotter read 48 new insider filings and found 13 purchases (6 by officers or directors). Watchlist: 82 stocks, 51 big enough to copy.
 
 _Copycat uses no AI._
