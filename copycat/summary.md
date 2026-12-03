@@ -1,17 +1,20 @@
-# Copycat strategy — 2026-12-03 14:05 UTC
+# Copycat strategy — 2026-12-03 14:35 UTC
 
 | | |
 |---|---|
-| Account value | $99.74 |
+| Account value | $99.54 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$0.26 (-0.26%) |
-| Time-weighted return (ignores when deposits happened) | -0.26% |
+| Strategy profit / loss | -$0.46 (-0.46%) |
+| Time-weighted return (ignores when deposits happened) | -0.46% |
 
 **Risk:** Max open positions reached; only managing exits.
 
+## Open trades managed
+- SOLD LOOP: target hit (0.307 >= 0.2394)
+
 ## Insider buys on the watchlist
 
-Read 13 new SEC filings this run. 70 stocks on the watchlist.
+Read 41 new SEC filings this run. 70 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +25,6 @@ Read 13 new SEC filings this run. 70 stocks on the watchlist.
 | ET (Energy Transfer LP) | 3.27 | 1 insider bought $18,816,000 at about $18.82: Warren Kelcy L (Director) $18,816,000. |
 
 ## Notes
-- Spotter read 13 new insider filings and found 4 purchases (3 by officers or directors). Watchlist: 70 stocks, 45 big enough to copy.
+- Spotter read 41 new insider filings and found 22 purchases (0 by officers or directors). Watchlist: 70 stocks, 45 big enough to copy.
 
 _Copycat uses no AI._

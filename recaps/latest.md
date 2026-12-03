@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.57 (-0.57%)
+## Copycat: down $0.77 (-0.77%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.57 (-0.57%) at $99.74. Paper money only.
+Active day. The bots closed 1 trade (1 win, 0 losses). The account ended down $0.77 (-0.77%) at $99.54. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.31 → $99.74 (-$0.57, -0.57%).
-- Profit / loss since start: -$0.26 on $100.00 money put in.
-- Spotter read 233 insider filings from the SEC and found 32 insider purchases. Watchlist at day end: 70 stocks.
+- Account value: $100.31 → $99.54 (-$0.77, -0.77%).
+- Profit / loss since start: -$0.46 on $100.00 money put in.
+- Spotter read 274 insider filings from the SEC and found 54 insider purchases. Watchlist at day end: 70 stocks.
 - Top pick: GPRE (Green Plains Inc.). 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more.
 - Nothing was ready to copy, so no trade was considered.
-- No trades.
-- Holding: GNL $18.48 (+$0.67 unrealized); LOOP $4.38 (+$1.40 unrealized); LRN $16.79 (+$0.68 unrealized); PAM $18.88 (-$0.35 unrealized); PRE $20.26 (+$1.16 unrealized).
+- Sold LOOP for $4.64: the price reached the profit goal, so the bots sold and kept the gain. Gain: $1.64.
+- Holding: GNL $18.29 (+$0.48 unrealized); LOOP $4.65 (+$1.66 unrealized); LRN $16.35 (+$0.24 unrealized); PAM $18.63 (-$0.60 unrealized); PRE $20.68 (+$1.58 unrealized).
 
 ## Forex: flat
 
@@ -70,5 +70,6 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **target**: The profit goal. If the price rises to this level, the bots sell and keep the gain.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
