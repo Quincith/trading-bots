@@ -1,4 +1,4 @@
-# Aggressive strategy — 2026-12-03 04:59 UTC
+# Aggressive strategy — 2026-12-03 05:04 UTC
 
 | | |
 |---|---|
@@ -8,6 +8,6 @@
 | Time-weighted return (ignores when deposits happened) | -28.65% |
 
 ## Notes
-- QQQ closed at $670.01 on 2026-12-01, below its 200-day average of $683.39 (-2.0%). No uptrend, so the rule holds cash.
+- QQQ closed at $666.26 on 2026-12-02, below its 200-day average of $683.73 (-2.6%). No uptrend, so the rule holds cash.
 
 _Claude calls this run: 0_
