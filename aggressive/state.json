@@ -1,10 +1,10 @@
 {
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "day_start_equity": 71.35,
   "halted_reason": null,
   "hunt": {
     "average": 683.39,
-    "checked": "2026-12-02T23:34:21+00:00",
+    "checked": "2026-12-03T00:04:32+00:00",
     "close": 670.01,
     "close_day": "2026-12-01",
     "hold": "TQQQ",
