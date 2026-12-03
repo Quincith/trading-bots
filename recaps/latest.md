@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 33 times.
+- Scout scanned 0 coins, 34 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 33 times.
+- Scout scanned 0 coins, 34 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $1.32 (-1.32%)
+## Copycat: down $0.84 (-0.84%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $1.32 (-1.32%) at $98.99. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $0.84 (-0.84%) at $99.47. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.31 → $98.99 (-$1.32, -1.32%).
-- Profit / loss since start: -$1.01 on $100.00 money put in.
-- Spotter read 366 insider filings from the SEC and found 55 insider purchases. Watchlist at day end: 69 stocks.
+- Account value: $100.31 → $99.47 (-$0.84, -0.84%).
+- Profit / loss since start: -$0.53 on $100.00 money put in.
+- Spotter read 394 insider filings from the SEC and found 55 insider purchases. Watchlist at day end: 69 stocks.
 - Top pick: KYMR (Kymera Therapeutics, Inc.). 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973.
 - Sent for review: GPRE (1x), KYMR (1x), CWBC (1x), APLD (1x), ET (1x), TEAM (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 - Passed on CWBC (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $19.73 of GPRE at 12.12. Reason: Copying Green Plains Inc. insiders. 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more.
 - Sold LOOP for $4.64: the price reached the profit goal, so the bots sold and kept the gain. Gain: $1.64.
-- Holding: GNL $18.12 (+$0.31 unrealized); GPRE $19.99 (+$0.27 unrealized); LRN $16.35 (+$0.24 unrealized); PAM $18.43 (-$0.80 unrealized); PRE $20.18 (+$1.08 unrealized).
+- Holding: GNL $18.13 (+$0.32 unrealized); GPRE $19.95 (+$0.23 unrealized); LRN $16.55 (+$0.44 unrealized); PAM $18.48 (-$0.75 unrealized); PRE $20.44 (+$1.34 unrealized).
 
 ## Forex: flat
 
