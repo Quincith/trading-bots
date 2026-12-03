@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-03 22:06 UTC
+# Copycat strategy — 2026-12-03 22:36 UTC
 
 | | |
 |---|---|
-| Account value | $100.42 |
+| Account value | $100.45 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $0.42 (+0.42%) |
-| Time-weighted return (ignores when deposits happened) | +0.42% |
+| Strategy profit / loss | $0.45 (+0.45%) |
+| Time-weighted return (ignores when deposits happened) | +0.45% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 226 new SEC filings this run. 80 stocks on the watchlist.
+Read 152 new SEC filings this run. 82 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 226 new SEC filings this run. 80 stocks on the watchlist.
 | APLD (Applied Digital Corp.) | 3.34 | 2 insiders bought $1,244,050 at about $13.10: Zhang Jason Gechen (President) $968,250; Miller Douglas S (Director) $275,800. |
 
 ## Notes
-- Spotter read 226 new insider filings and found 6 purchases (6 by officers or directors). Watchlist: 80 stocks, 50 big enough to copy.
+- Spotter read 152 new insider filings and found 9 purchases (7 by officers or directors). Watchlist: 82 stocks, 51 big enough to copy.
 
 _Copycat uses no AI._
