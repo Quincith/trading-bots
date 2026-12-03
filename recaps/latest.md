@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,28 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.77 (-0.77%)
+## Copycat: down $1.67 (-1.66%)
 
-Active day. The bots closed 1 trade (1 win, 0 losses). The account ended down $0.77 (-0.77%) at $99.54. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $1.67 (-1.66%) at $98.64. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.31 → $99.54 (-$0.77, -0.77%).
-- Profit / loss since start: -$0.46 on $100.00 money put in.
-- Spotter read 274 insider filings from the SEC and found 54 insider purchases. Watchlist at day end: 70 stocks.
+- Account value: $100.31 → $98.64 (-$1.67, -1.66%).
+- Profit / loss since start: -$1.36 on $100.00 money put in.
+- Spotter read 312 insider filings from the SEC and found 55 insider purchases. Watchlist at day end: 70 stocks.
 - Top pick: GPRE (Green Plains Inc.). 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more.
-- Nothing was ready to copy, so no trade was considered.
+- Sent for review: GPRE (1x), KYMR (1x), CWBC (1x), APLD (1x), ET (1x), TEAM (1x).
+- Decisions: 1 buy, 0 wait, 5 skip.
+- Passed on KYMR (SKIP, 0% confident): Price already up 18% since the insiders bought (limit 10%). Too late to copy.
+- Passed on CWBC (SKIP, 0% confident): Risk said no: Already at 5 open positions.
+- Bought $19.73 of GPRE at 12.12. Reason: Copying Green Plains Inc. insiders. 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more.
 - Sold LOOP for $4.64: the price reached the profit goal, so the bots sold and kept the gain. Gain: $1.64.
-- Holding: GNL $18.29 (+$0.48 unrealized); LOOP $4.65 (+$1.66 unrealized); LRN $16.35 (+$0.24 unrealized); PAM $18.63 (-$0.60 unrealized); PRE $20.68 (+$1.58 unrealized).
+- Holding: GNL $18.26 (+$0.45 unrealized); LRN $16.38 (+$0.27 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $19.84 (+$0.74 unrealized).
 
 ## Forex: flat
 
@@ -61,7 +65,9 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 
 - **account value**: What everything in the account is worth right now: cash plus coins, at today's prices.
 - **breakout**: When a price moves past its highest (or lowest) point of recent weeks. Trend followers trade in that direction.
+- **confidence**: How sure the Decision bot is, from 0% to 100%. Each strategy only buys above its own minimum.
 - **currency pair**: Two currencies priced against each other. EUR/USD at 1.10 means 1 euro costs 1.10 US dollars.
+- **entry**: The price we buy at.
 - **forex**: Trading one country's money for another's, like euros for dollars. The biggest market in the world.
 - **Form 4**: The form insiders must send the SEC within 2 business days of trading their company's stock. It's public.
 - **insider**: A company's own bosses (CEO, CFO and so on) and board members. They know the company best.
@@ -70,6 +76,7 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **stop-loss**: A safety exit. If the price falls to this level, the bots sell to keep the loss small.
 - **target**: The profit goal. If the price rises to this level, the bots sell and keep the gain.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.

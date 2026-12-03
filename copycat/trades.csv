@@ -19,3 +19,4 @@ time,symbol,side,usd,price,reason
 2026-12-02T18:03:52+00:00,CTSO,sell,21.63,5.4,target hit (5.4 >= 5.088)
 2026-12-02T18:34:12+00:00,LOOP,buy,3.00,0.1995,"Copying Loop Industries, Inc. insiders. 1 insider bought $3,226,448,505 at about $203.00: Geygan Jeffrey Richart (Director) $3,226,448,505."
 2026-12-03T14:35:39+00:00,LOOP,sell,4.64,0.307,target hit (0.307 >= 0.2394)
+2026-12-03T15:05:49+00:00,GPRE,buy,19.73,12.12,"Copying Green Plains Inc. insiders. 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more."

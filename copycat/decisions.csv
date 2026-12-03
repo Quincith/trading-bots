@@ -289,3 +289,9 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-02T18:34:12+00:00,ET,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-02T18:34:12+00:00,HOOD,SKIP,0.00,,0.00,Price already up 21% since the insiders bought (limit 10%). Too late to copy.
 2026-12-02T18:34:12+00:00,BH,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-03T15:05:49+00:00,GPRE,BUY,1.00,APPROVE,19.73,"Copying Green Plains Inc. insiders. 6 insiders bought $452,613 at about $11.74: Grassi Carl J. (Director) $116,900; Sweeney Patrick Francis (Director) $105,840; Havasi Imre (SVP Trading and Commercial Ops) $105,460 and 3 more."
+2026-12-03T15:05:49+00:00,KYMR,SKIP,0.00,,0.00,Price already up 18% since the insiders bought (limit 10%). Too late to copy.
+2026-12-03T15:05:49+00:00,CWBC,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-03T15:05:49+00:00,APLD,SKIP,0.00,,0.00,Price already up 20% since the insiders bought (limit 10%). Too late to copy.
+2026-12-03T15:05:49+00:00,ET,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-03T15:05:49+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
