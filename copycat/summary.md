@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-03 22:36 UTC
+# Copycat strategy — 2026-12-03 23:06 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 152 new SEC filings this run. 82 stocks on the watchlist.
+Read 94 new SEC filings this run. 82 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 152 new SEC filings this run. 82 stocks on the watchlist.
 | APLD (Applied Digital Corp.) | 3.34 | 2 insiders bought $1,244,050 at about $13.10: Zhang Jason Gechen (President) $968,250; Miller Douglas S (Director) $275,800. |
 
 ## Notes
-- Spotter read 152 new insider filings and found 9 purchases (7 by officers or directors). Watchlist: 82 stocks, 51 big enough to copy.
+- Spotter read 94 new insider filings and found 3 purchases (3 by officers or directors). Watchlist: 82 stocks, 51 big enough to copy.
 
 _Copycat uses no AI._
