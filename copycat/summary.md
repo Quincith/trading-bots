@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-04 20:08 UTC
+# Copycat strategy — 2026-12-04 20:38 UTC
 
 | | |
 |---|---|
-| Account value | $100.71 |
+| Account value | $100.58 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $0.71 (+0.71%) |
-| Time-weighted return (ignores when deposits happened) | +0.71% |
+| Strategy profit / loss | $0.58 (+0.58%) |
+| Time-weighted return (ignores when deposits happened) | +0.58% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 39 new SEC filings this run. 88 stocks on the watchlist.
+Read 30 new SEC filings this run. 88 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 39 new SEC filings this run. 88 stocks on the watchlist.
 | FIVN (Five9, Inc.) | 3.5 | 2 insiders bought $1,783,772 at about $24.45: Mathradas Amit (Chief Executive Officer) $1,495,022; Ramakrishna Sudhakar (Director) $288,750. |
 
 ## Notes
-- Spotter read 39 new insider filings and found 10 purchases (2 by officers or directors). Watchlist: 88 stocks, 53 big enough to copy.
+- Spotter read 30 new insider filings and found 4 purchases (0 by officers or directors). Watchlist: 88 stocks, 53 big enough to copy.
 
 _Copycat uses no AI._
