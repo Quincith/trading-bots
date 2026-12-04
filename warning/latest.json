@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T11:07:41+00:00",
+  "checked": "2026-12-04T14:37:57+00:00",
   "close_day": "2026-12-03",
   "score": 2,
   "level": "CAUTION",
@@ -14,7 +14,7 @@
       "title": "Fear is about now",
       "on": false,
       "why": "Traders fear the next month more than the next three (VIX above VIX3M).",
-      "reading": "VIX 18.4 vs VIX3M 20.2"
+      "reading": "VIX 18.4 vs VIX3M 20.3"
     },
     "credit": {
       "title": "Lenders nervous",
