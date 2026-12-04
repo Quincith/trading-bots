@@ -1,4 +1,4 @@
-# Medium strategy — 2026-12-04 04:36 UTC
+# Medium strategy — 2026-12-04 05:06 UTC
 
 | | |
 |---|---|
@@ -8,6 +8,6 @@
 | Time-weighted return (ignores when deposits happened) | -19.52% |
 
 ## Notes
-- QQQ closed at $666.26 on 2026-12-02, below its 200-day average of $683.73 (-2.6%). No uptrend, so the rule holds cash.
+- QQQ closed at $672.16 on 2026-12-03, below its 200-day average of $684.07 (-1.7%). No uptrend, so the rule holds cash.
 
 _Claude calls this run: 0_
