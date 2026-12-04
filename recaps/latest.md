@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 38 times.
+- Scout scanned 0 coins, 39 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 38 times.
+- Scout scanned 0 coins, 39 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.61 (+1.61%)
+## Copycat: up $1.87 (+1.87%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.61 (+1.61%) at $101.70. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.87 (+1.87%) at $101.96. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.09 → $101.70 (+$1.61, +1.61%).
-- Profit / loss since start: +$1.70 on $100.00 money put in.
-- Spotter read 517 insider filings from the SEC and found 18 insider purchases. Watchlist at day end: 83 stocks.
+- Account value: $100.09 → $101.96 (+$1.87, +1.87%).
+- Profit / loss since start: +$1.96 on $100.00 money put in.
+- Spotter read 536 insider filings from the SEC and found 23 insider purchases. Watchlist at day end: 84 stocks.
 - Top pick: KYMR (Kymera Therapeutics, Inc.). 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $18.28 (+$0.47 unrealized); GPRE $20.41 (+$0.69 unrealized); LRN $17.10 (+$0.99 unrealized); PAM $18.60 (-$0.63 unrealized); PRE $21.41 (+$2.31 unrealized).
+- Holding: GNL $18.38 (+$0.57 unrealized); GPRE $20.45 (+$0.73 unrealized); LRN $17.14 (+$1.03 unrealized); PAM $18.69 (-$0.54 unrealized); PRE $21.39 (+$2.29 unrealized).
 
 ## Forex: flat
 
