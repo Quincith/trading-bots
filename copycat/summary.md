@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-04 23:08 UTC
+# Copycat strategy — 2026-12-04 23:38 UTC
 
 | | |
 |---|---|
-| Account value | $100.74 |
+| Account value | $100.57 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $0.74 (+0.74%) |
-| Time-weighted return (ignores when deposits happened) | +0.74% |
+| Strategy profit / loss | $0.57 (+0.57%) |
+| Time-weighted return (ignores when deposits happened) | +0.57% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 32 new SEC filings this run. 97 stocks on the watchlist.
+Read 21 new SEC filings this run. 97 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 32 new SEC filings this run. 97 stocks on the watchlist.
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 
 ## Notes
-- Spotter read 32 new insider filings and found 5 purchases (0 by officers or directors). Watchlist: 97 stocks, 58 big enough to copy.
+- Spotter read 21 new insider filings and found 1 purchases (0 by officers or directors). Watchlist: 97 stocks, 58 big enough to copy.
 
 _Copycat uses no AI._
