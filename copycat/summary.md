@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-04 12:07 UTC
+# Copycat strategy — 2026-12-04 12:37 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 2 new SEC filings this run. 83 stocks on the watchlist.
+Read 1 new SEC filings this run. 83 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 2 new SEC filings this run. 83 stocks on the watchlist.
 | FIVN (Five9, Inc.) | 3.5 | 2 insiders bought $1,783,772 at about $24.45: Mathradas Amit (Chief Executive Officer) $1,495,022; Ramakrishna Sudhakar (Director) $288,750. |
 
 ## Notes
-- Spotter read 2 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 83 stocks, 52 big enough to copy.
+- Spotter read 1 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 83 stocks, 52 big enough to copy.
 
 _Copycat uses no AI._
