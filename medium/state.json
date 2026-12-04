@@ -1,10 +1,10 @@
 {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "day_start_equity": 80.48,
   "halted_reason": null,
   "hunt": {
     "average": 683.73,
-    "checked": "2026-12-03T23:36:28+00:00",
+    "checked": "2026-12-04T00:06:31+00:00",
     "close": 666.26,
     "close_day": "2026-12-02",
     "hold": "QLD",
