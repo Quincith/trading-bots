@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $100.16 → $100.57 (+$0.41, +0.41%).
 - Profit / loss since start: +$0.57 on $100.00 money put in.
-- Spotter read 87 insider filings from the SEC and found 6 insider purchases. Watchlist at day end: 80 stocks.
+- Spotter read 87 insider filings from the SEC and found 6 insider purchases. Watchlist at day end: 77 stocks.
 - Top pick: CWBC (Community West Bancshares). 4 insiders bought $326,236 at about $23.73: Bartlein Robert (Director) $165,150; Gill Jagroop (Director) $155,675; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
