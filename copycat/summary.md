@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-05 15:09 UTC
+# Copycat strategy — 2026-12-05 15:39 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 95 stocks on the watchlist.
+Read 0 new SEC filings this run. 93 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 95 stocks on the watchlist.
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 95 stocks, 58 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 93 stocks, 57 big enough to copy.
 
 _Copycat uses no AI._
