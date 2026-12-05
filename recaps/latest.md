@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,8 +36,8 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $100.16 → $100.57 (+$0.41, +0.41%).
 - Profit / loss since start: +$0.57 on $100.00 money put in.
-- Spotter read 87 insider filings from the SEC and found 6 insider purchases. Watchlist at day end: 83 stocks.
-- Top pick: KYMR (Kymera Therapeutics, Inc.). 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973.
+- Spotter read 87 insider filings from the SEC and found 6 insider purchases. Watchlist at day end: 80 stocks.
+- Top pick: CWBC (Community West Bancshares). 4 insiders bought $326,236 at about $23.73: Bartlein Robert (Director) $165,150; Gill Jagroop (Director) $155,675; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
 - Holding: GNL $18.39 (+$0.58 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $20.25 (+$1.15 unrealized).
