@@ -1,4 +1,4 @@
-# Daily recap: Friday, December 4, 2026
+# Daily recap: Saturday, December 5, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.48 (+0.48%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.48 (+0.48%) at $100.57. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $100.16. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.09 → $100.57 (+$0.48, +0.48%).
-- Profit / loss since start: +$0.57 on $100.00 money put in.
-- Spotter read 1183 insider filings from the SEC and found 96 insider purchases. Watchlist at day end: 97 stocks.
+- Account value: $100.16 → $100.16 (no change).
+- Profit / loss since start: +$0.16 on $100.00 money put in.
+- Spotter read 22 insider filings from the SEC and found 2 insider purchases. Watchlist at day end: 97 stocks.
 - Top pick: KYMR (Kymera Therapeutics, Inc.). 1 insider bought $624,999,973 at about $150.37: Baker Bros. Advisors Lp & 667, L.P. & Baker Bros. Advisors (Gp) Llc & Baker Brothers Life Sciences Lp & Baker Felix & Baker Julian & Bba 860W S Fund, L.P. & Bba 860W G Fund, L.P. (Director, 10% owner) $624,999,973.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $18.39 (+$0.58 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $20.25 (+$1.15 unrealized).
+- Holding: GNL $18.39 (+$0.58 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $19.84 (+$0.74 unrealized).
 
 ## Forex: flat
 
@@ -50,12 +50,11 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 
 - Account value: $99.83 → $99.83 (no change).
 - Profit / loss since start: -$0.17 on $100.00 money put in.
-- Marked the opening range on 7 currency pairs at the London open.
-- Signals: EUR/USD (skip), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (skip), NZD/USD (skip).
+- No opening range marked today (a weekend, a holiday, or the check came too late).
 - No trades.
 - Open trades: none, all cash.
 
-## Fxcopy: no runs logged on 2026-12-04.
+## Fxcopy: no runs logged on 2026-12-05.
 
 ## Words to know
 
