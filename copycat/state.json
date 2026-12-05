@@ -17,7 +17,7 @@
   "day": "2026-12-05",
   "day_start_equity": 100.16,
   "halted_reason": null,
-  "last_scan": "2026-12-05T21:09:53+00:00",
+  "last_scan": "2026-12-05T21:30:29+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4225,22 +4225,6 @@
       "score": 1.5,
       "ticker": "BANC"
     },
-    "BG": {
-      "buys": [
-        {
-          "accession": "0001628280-26-076221",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:10:14-05:00",
-          "price": 88.37,
-          "role": "Director",
-          "usd": 441850.0,
-          "who": "Mahoney Christopher"
-        }
-      ],
-      "company": "Bunge Global SA",
-      "score": 1.65,
-      "ticker": "BG"
-    },
     "BH": {
       "buys": [
         {
@@ -4667,22 +4651,6 @@
       "company": "Energy Transfer LP",
       "score": 3.27,
       "ticker": "ET"
-    },
-    "ETN": {
-      "buys": [
-        {
-          "accession": "0001104659-26-132815",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:15:11-05:00",
-          "price": 305.61,
-          "role": "See Remarks below.",
-          "usd": 504256.5,
-          "who": "Trabacchin Andrea"
-        }
-      ],
-      "company": "Eaton Corp plc",
-      "score": 1.7,
-      "ticker": "ETN"
     },
     "FCCO": {
       "buys": [
@@ -5121,31 +5089,6 @@
       "score": 1.69,
       "ticker": "IESC"
     },
-    "INR": {
-      "buys": [
-        {
-          "accession": "0002029118-26-000138",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:28:09-05:00",
-          "price": 11.064,
-          "role": "Director",
-          "usd": 200158.82,
-          "who": "GRAY STEVEN D"
-        },
-        {
-          "accession": "0002029118-26-000138",
-          "date": "2026-11-27",
-          "filed": "2026-11-30T16:28:09-05:00",
-          "price": 11.68,
-          "role": "Director",
-          "usd": 35040.0,
-          "who": "GRAY STEVEN D"
-        }
-      ],
-      "company": "INFINITY NATURAL RESOURCES, INC.",
-      "score": 1.37,
-      "ticker": "INR"
-    },
     "JBS": {
       "buys": [
         {
@@ -5536,22 +5479,6 @@
       "score": 1.24,
       "ticker": "MLP"
     },
-    "MNR": {
-      "buys": [
-        {
-          "accession": "0001213900-26-124917",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:11:06-05:00",
-          "price": 7.76,
-          "role": "Director, See Remarks",
-          "usd": 11640.0,
-          "who": "Burn Christopher"
-        }
-      ],
-      "company": "MACH NATURAL RESOURCES LP",
-      "score": 0.07,
-      "ticker": "MNR"
-    },
     "MNTN": {
       "buys": [
         {
@@ -5741,31 +5668,6 @@
       "score": 0.5,
       "ticker": "OBK"
     },
-    "OTF": {
-      "buys": [
-        {
-          "accession": "0001193125-26-482058",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:15:03-05:00",
-          "price": 9.34,
-          "role": "CFO and COO",
-          "usd": 188201.0,
-          "who": "Lamm, Jonathan"
-        },
-        {
-          "accession": "0001193125-26-482058",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:15:03-05:00",
-          "price": 9.25,
-          "role": "CFO and COO",
-          "usd": 11100.0,
-          "who": "Lamm, Jonathan"
-        }
-      ],
-      "company": "Blue Owl Technology Finance Corp.",
-      "score": 1.8,
-      "ticker": "OTF"
-    },
     "OVLY": {
       "buys": [
         {
@@ -5849,15 +5751,6 @@
     "RELY": {
       "buys": [
         {
-          "accession": "0001392259-26-000009",
-          "date": "2026-11-30",
-          "filed": "2026-11-30T16:17:26-05:00",
-          "price": 21.78,
-          "role": "Chief Executive Officer, Director",
-          "usd": 1089000.0,
-          "who": "Gunningham Sebastian J"
-        },
-        {
           "accession": "0001321591-26-000007",
           "date": "2026-12-03",
           "filed": "2026-12-04T16:58:41-05:00",
@@ -5868,7 +5761,7 @@
         }
       ],
       "company": "Remitly Global, Inc.",
-      "score": 3.33,
+      "score": 1.0,
       "ticker": "RELY"
     },
     "RGCO": {
@@ -5911,38 +5804,6 @@
       "company": "Suncrete, Inc.",
       "score": 0.49,
       "ticker": "RMIX"
-    },
-    "SEI": {
-      "buys": [
-        {
-          "accession": "0001628280-26-076231",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:21:51-05:00",
-          "price": 55.97,
-          "role": "Director",
-          "usd": 22388.0,
-          "who": "BURKE JAMES R"
-        }
-      ],
-      "company": "Solaris Energy Infrastructure, Inc.",
-      "score": 0.35,
-      "ticker": "SEI"
-    },
-    "SHBI": {
-      "buys": [
-        {
-          "accession": "0001463181-26-000010",
-          "date": "2026-11-30",
-          "filed": "2026-11-30T16:19:37-05:00",
-          "price": 21.76,
-          "role": "Director",
-          "usd": 32640.0,
-          "who": "WAYSON KONRAD"
-        }
-      ],
-      "company": "SHORE BANCSHARES INC",
-      "score": 0.51,
-      "ticker": "SHBI"
     },
     "SNNF": {
       "buys": [
@@ -6119,22 +5980,6 @@
       "company": "Atlassian Corp",
       "score": 3.39,
       "ticker": "TEAM"
-    },
-    "TEN": {
-      "buys": [
-        {
-          "accession": "0001193125-26-482056",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T16:15:03-05:00",
-          "price": 44.75,
-          "role": "Chief Executive Officer, Director",
-          "usd": 1879.5,
-          "who": "TSAKOS NIKOLAOS"
-        }
-      ],
-      "company": "TSAKOS ENERGY NAVIGATION LTD",
-      "score": 0.5,
-      "ticker": "TEN"
     },
     "TRMD": {
       "buys": [
