@@ -1,4 +1,4 @@
-# Daily recap: Saturday, December 5, 2026
+# Daily recap: Sunday, December 6, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.41 (+0.41%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.41 (+0.41%) at $100.57. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $100.57. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.16 → $100.57 (+$0.41, +0.41%).
+- Account value: $100.57 → $100.57 (no change).
 - Profit / loss since start: +$0.57 on $100.00 money put in.
-- Spotter read 87 insider filings from the SEC and found 6 insider purchases. Watchlist at day end: 76 stocks.
+- Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 75 stocks.
 - Top pick: CWBC (Community West Bancshares). 4 insiders bought $326,236 at about $23.73: Bartlein Robert (Director) $165,150; Gill Jagroop (Director) $155,675; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
@@ -54,7 +54,7 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - No trades.
 - Open trades: none, all cash.
 
-## Fxcopy: no runs logged on 2026-12-05.
+## Fxcopy: no runs logged on 2026-12-06.
 
 ## Words to know
 
