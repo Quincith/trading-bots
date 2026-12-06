@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-06 22:41 UTC
+# Copycat strategy — 2026-12-06 23:11 UTC
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ Read 0 new SEC filings this run. 57 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
-| CWBC (Community West Bancshares) | 4.26 | 4 insiders bought $326,236 at about $23.73: Bartlein Robert (Director) $165,150; Gill Jagroop (Director) $155,675; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more. |
+| CWBC (Community West Bancshares) | 4.16 | 4 insiders bought $254,536 at about $23.68: Gill Jagroop (Director) $155,675; Bartlein Robert (Director) $93,450; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more. |
 | XRN (Chiron Real Estate Inc.) | 4.16 | 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530. |
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |

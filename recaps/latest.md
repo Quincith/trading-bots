@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 49 times.
+- Scout scanned 0 coins, 50 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 49 times.
+- Scout scanned 0 coins, 50 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -37,7 +37,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 - Account value: $100.57 → $100.57 (no change).
 - Profit / loss since start: +$0.57 on $100.00 money put in.
 - Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 57 stocks.
-- Top pick: CWBC (Community West Bancshares). 4 insiders bought $326,236 at about $23.73: Bartlein Robert (Director) $165,150; Gill Jagroop (Director) $155,675; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more.
+- Top pick: CWBC (Community West Bancshares). 4 insiders bought $254,536 at about $23.68: Gill Jagroop (Director) $155,675; Bartlein Robert (Director) $93,450; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
 - Holding: GNL $18.39 (+$0.58 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $20.25 (+$1.15 unrealized).
