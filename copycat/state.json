@@ -17,7 +17,7 @@
   "day": "2026-12-06",
   "day_start_equity": 100.57,
   "halted_reason": null,
-  "last_scan": "2026-12-06T18:41:24+00:00",
+  "last_scan": "2026-12-06T19:11:25+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4290,22 +4290,6 @@
       "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
       "score": 2.55,
       "ticker": "BMNR"
-    },
-    "BPRN": {
-      "buys": [
-        {
-          "accession": "0001193125-26-483498",
-          "date": "2026-12-01",
-          "filed": "2026-12-01T13:57:55-05:00",
-          "price": 43.61,
-          "role": "Director, 10% owner",
-          "usd": 250757.5,
-          "who": "TUCHMAN MARTIN"
-        }
-      ],
-      "company": "Princeton Bancorp, Inc.",
-      "score": 1.4,
-      "ticker": "BPRN"
     },
     "CBU": {
       "buys": [
