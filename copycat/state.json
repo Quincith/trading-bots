@@ -17,7 +17,7 @@
   "day": "2026-12-06",
   "day_start_equity": 100.57,
   "halted_reason": null,
-  "last_scan": "2026-12-06T00:10:10+00:00",
+  "last_scan": "2026-12-06T00:40:08+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4215,40 +4215,6 @@
       "company": "BANC OF CALIFORNIA, INC.",
       "score": 1.5,
       "ticker": "BANC"
-    },
-    "BH": {
-      "buys": [
-        {
-          "accession": "0000921895-26-003269",
-          "date": "2026-11-25",
-          "filed": "2026-11-30T19:16:09-05:00",
-          "price": 358.06,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 3992369.0,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        },
-        {
-          "accession": "0000921895-26-003269",
-          "date": "2026-11-30",
-          "filed": "2026-11-30T19:16:09-05:00",
-          "price": 1813.15,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 181315.0,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        },
-        {
-          "accession": "0000921895-26-003269",
-          "date": "2026-11-30",
-          "filed": "2026-11-30T19:16:09-05:00",
-          "price": 361.22,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 115590.4,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        }
-      ],
-      "company": "Biglari Holdings Inc.",
-      "score": 3.13,
-      "ticker": "BH"
     },
     "BHR": {
       "buys": [
