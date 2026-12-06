@@ -1,27 +1,27 @@
-# Weekly bot report: week ending November 29, 2026
+# Weekly bot report: week ending December 6, 2026
 
 | Strategy | This week | Since the start | Profit / loss |
 |---|---|---|---|
 | Leveraged Nasdaq trend (TQQQ 3x) | +0.0% | -28.7% | -$28.65 |
 | Leveraged Nasdaq trend (QLD 2x) | +0.0% | -19.5% | -$19.52 |
-| Copycat 🏆 | +5.9% | -3.4% | -$3.39 |
+| Copycat 🏆 | +4.1% | +0.6% | $0.57 |
 | Forex | +0.0% | -0.2% | -$0.17 |
 
 ## Leveraged Nasdaq trend (TQQQ 3x)
-- **This week:** +0.0% ($0.00). Holding Bitcoin did -1.5%, so it **beat Bitcoin by 1.5 points**.
+- **This week:** +0.0% ($0.00). Holding Bitcoin did -23.2%, so it **beat Bitcoin by 23.2 points**.
 - **Trades:** 0 buys, 0 sells.
-- **Since the start (Oct 25):** account is worth $71.35 from $100.00 put in, -$28.65 profit (-28.7%). The same money in Bitcoin would be worth $74.17.
+- **Since the start (Oct 25):** account is worth $71.35 from $100.00 put in, -$28.65 profit (-28.7%). The same money in Bitcoin would be worth $56.71.
 
 ## Leveraged Nasdaq trend (QLD 2x)
-- **This week:** +0.0% ($0.00). Holding Bitcoin did -1.5%, so it **beat Bitcoin by 1.5 points**.
+- **This week:** +0.0% ($0.00). Holding Bitcoin did -23.2%, so it **beat Bitcoin by 23.2 points**.
 - **Trades:** 0 buys, 0 sells.
-- **Since the start (Oct 25):** account is worth $80.48 from $100.00 put in, -$19.52 profit (-19.5%). The same money in Bitcoin would be worth $74.17.
+- **Since the start (Oct 25):** account is worth $80.48 from $100.00 put in, -$19.52 profit (-19.5%). The same money in Bitcoin would be worth $56.71.
 
 ## Copycat
-- **This week:** +5.9% ($5.35). Holding Bitcoin did -1.5%, so it **beat Bitcoin by 7.4 points**.
-- **Vs. the stock market:** the S&P 500 did +5.5%, so it **beat the S&P 500 by 0.3 points**. The same money in the S&P 500 would be worth $95.92.
-- **Trades:** 4 buys, 3 sells.
-- **Since the start (Oct 25):** account is worth $96.61 from $100.00 put in, -$3.39 profit (-3.4%). The same money in Bitcoin would be worth $74.73.
+- **This week:** +4.1% ($3.96). Holding Bitcoin did -23.2%, so it **beat Bitcoin by 27.3 points**.
+- **Vs. the stock market:** the S&P 500 did -0.1%, so it **beat the S&P 500 by 4.2 points**. The same money in the S&P 500 would be worth $95.83.
+- **Trades:** 2 buys, 2 sells.
+- **Since the start (Oct 25):** account is worth $100.57 from $100.00 put in, $0.57 profit (+0.6%). The same money in Bitcoin would be worth $57.14.
 
 ## Forex
 - **This week:** +0.0% ($0.00). Doing nothing would have made 0%, so it did about the same as doing nothing.
@@ -30,5 +30,13 @@
 
 ## Copycat FX
 No runs recorded yet.
+
+## Strategy lab
+
+Ideas tested on past prices this week (only kept ones become a pull request for you to approve):
+
+- **Copycat**, ❌ rejected: Move the safety exit closer, from 10% to 8% below our entry price, so each bad trade costs less. (unseen months +25.7% vs +4.8% now)
+- **Forex**, ❌ rejected: Only take a breakout in the first 2 hours after the opening range is set, instead of the first 3. (unseen months +2.7% vs +2.8% now)
+- **Fxcopy**, ❌ rejected: Move the safety stop further away, to 6 typical daily swings from the entry, so trades based on a weekly report are not knocked out by a few days of normal price wobble. (unseen months -2.7% vs -7.9% now)
 
 _Paper money only. Percentages leave out deposits, so adding money never looks like a gain. Claude's running cost is not included. Copycat and the Forex wing use no AI, so they cost nothing to run._
