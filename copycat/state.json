@@ -17,7 +17,7 @@
   "day": "2026-12-06",
   "day_start_equity": 100.57,
   "halted_reason": null,
-  "last_scan": "2026-12-06T20:41:24+00:00",
+  "last_scan": "2026-12-06T21:11:28+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4153,15 +4153,6 @@
     "ATLO": {
       "buys": [
         {
-          "accession": "0001670150-26-000001",
-          "date": "2026-12-01",
-          "filed": "2026-12-01T16:07:38-05:00",
-          "price": 32.33,
-          "role": "Director",
-          "usd": 6466.0,
-          "who": "Swartz Kevin L"
-        },
-        {
           "accession": "0002015957-26-000001",
           "date": "2026-12-01",
           "filed": "2026-12-03T14:54:42-05:00",
@@ -4172,7 +4163,7 @@
         }
       ],
       "company": "AMES NATIONAL CORP",
-      "score": 0.86,
+      "score": 0.0,
       "ticker": "ATLO"
     },
     "AUGO": {
@@ -4590,22 +4581,6 @@
       "company": "Five9, Inc.",
       "score": 1.46,
       "ticker": "FIVN"
-    },
-    "FKYS": {
-      "buys": [
-        {
-          "accession": "0001739774-26-000004",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T15:43:15-05:00",
-          "price": 19.0,
-          "role": "Director",
-          "usd": 17271.0,
-          "who": "Jezewski Michael L"
-        }
-      ],
-      "company": "FIRST KEYSTONE CORP",
-      "score": 0.24,
-      "ticker": "FKYS"
     },
     "FLNC": {
       "buys": [
@@ -5454,42 +5429,6 @@
     "TEAM": {
       "buys": [
         {
-          "accession": "0001666120-26-000045",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T16:04:16-05:00",
-          "price": 142.8633,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 42858.99,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000045",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T16:04:16-05:00",
-          "price": 145.5689,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 665249.87,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000045",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T16:04:16-05:00",
-          "price": 146.4068,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 881954.56,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000045",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T16:04:16-05:00",
-          "price": 144.7975,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 362862.54,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
           "accession": "0001666120-26-000046",
           "date": "2026-12-01",
           "filed": "2026-12-02T16:13:48-05:00",
@@ -5608,7 +5547,7 @@
         }
       ],
       "company": "Atlassian Corp",
-      "score": 3.39,
+      "score": 3.26,
       "ticker": "TEAM"
     },
     "TRMD": {
@@ -5626,22 +5565,6 @@
       "company": "TORM plc",
       "score": 1.0,
       "ticker": "TRMD"
-    },
-    "UMAC": {
-      "buys": [
-        {
-          "accession": "0001683168-26-009210",
-          "date": "2026-11-30",
-          "filed": "2026-12-01T16:10:21-05:00",
-          "price": 9.9159,
-          "role": "Chief Executive Officer, Director",
-          "usd": 991590.0,
-          "who": "Evans Allan Thomas"
-        }
-      ],
-      "company": "Unusual Machines, Inc.",
-      "score": 2.5,
-      "ticker": "UMAC"
     },
     "URSB": {
       "buys": [
