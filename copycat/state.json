@@ -17,7 +17,7 @@
   "day": "2026-12-06",
   "day_start_equity": 100.57,
   "halted_reason": null,
-  "last_scan": "2026-12-06T17:41:20+00:00",
+  "last_scan": "2026-12-06T18:11:16+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4153,15 +4153,6 @@
     "ATLO": {
       "buys": [
         {
-          "accession": "0001773399-26-000009",
-          "date": "2026-12-01",
-          "filed": "2026-12-01T12:48:57-05:00",
-          "price": 32.255,
-          "role": "Director",
-          "usd": 6289.73,
-          "who": "Cassabaum Michelle R"
-        },
-        {
           "accession": "0001670150-26-000001",
           "date": "2026-12-01",
           "filed": "2026-12-01T16:07:38-05:00",
@@ -4181,7 +4172,7 @@
         }
       ],
       "company": "AMES NATIONAL CORP",
-      "score": 1.78,
+      "score": 0.86,
       "ticker": "ATLO"
     },
     "AUGO": {
