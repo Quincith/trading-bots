@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 45 times.
+- Scout scanned 0 coins, 46 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 45 times.
+- Scout scanned 0 coins, 46 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,8 +36,8 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 
 - Account value: $100.57 → $98.07 (-$2.50, -2.49%).
 - Profit / loss since start: -$1.93 on $100.00 money put in.
-- Spotter read 875 insider filings from the SEC and found 94 insider purchases. Watchlist at day end: 67 stocks.
-- Top pick: BWFG (Bankwell Financial Group, Inc.). 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more.
+- Spotter read 974 insider filings from the SEC and found 99 insider purchases. Watchlist at day end: 66 stocks.
+- Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 3 insiders bought $2,516,150 at about $5.24: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Harper Robert G Iv (Head of Asset Management) $43,500; Kolodziej Paul (CFO and Treasurer) $27,814.
 - Sent for review: XRN (1x), BWFG (1x), JBS (1x), LOMA (1x), ABTC (1x), TEAM (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
 - Passed on BWFG (SKIP, 0% confident): Risk said no: Already at 5 open positions.

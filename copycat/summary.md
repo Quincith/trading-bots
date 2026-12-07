@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-07 21:43 UTC
+# Copycat strategy — 2026-12-07 22:13 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 292 new SEC filings this run. 67 stocks on the watchlist.
+Read 99 new SEC filings this run. 66 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
+| NONE (Fundrise Real Estate Interval Fund, LLC) | 4.4 | 3 insiders bought $2,516,150 at about $5.24: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Harper Robert G Iv (Head of Asset Management) $43,500; Kolodziej Paul (CFO and Treasurer) $27,814. |
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
 | ABTC (American Bitcoin Corp.) | 3.38 | 2 insiders bought $4,307,674 at about $5.98: Mateen Justin (Director) $4,038,592; Busch Richard (Director) $269,082. |
-| TEAM (Atlassian Corp) | 3.26 | 1 insider bought $5,778,131 at about $143.73: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $5,778,131. |
 
 ## Notes
-- Spotter read 292 new insider filings and found 23 purchases (18 by officers or directors). Watchlist: 67 stocks, 38 big enough to copy.
+- Spotter read 99 new insider filings and found 5 purchases (2 by officers or directors). Watchlist: 66 stocks, 38 big enough to copy.
 
 _Copycat uses no AI._
