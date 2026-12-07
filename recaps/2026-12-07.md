@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 42 times.
+- Scout scanned 0 coins, 43 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 42 times.
+- Scout scanned 0 coins, 43 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $2.54 (-2.53%)
+## Copycat: down $2.36 (-2.35%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $2.54 (-2.53%) at $98.03. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $2.36 (-2.35%) at $98.21. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.57 → $98.03 (-$2.54, -2.53%).
-- Profit / loss since start: -$1.97 on $100.00 money put in.
-- Spotter read 450 insider filings from the SEC and found 56 insider purchases. Watchlist at day end: 63 stocks.
+- Account value: $100.57 → $98.21 (-$2.36, -2.35%).
+- Profit / loss since start: -$1.79 on $100.00 money put in.
+- Spotter read 487 insider filings from the SEC and found 57 insider purchases. Watchlist at day end: 63 stocks.
 - Top pick: BWFG (Bankwell Financial Group, Inc.). 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more.
 - Sent for review: XRN (1x), BWFG (1x), JBS (1x), LOMA (1x), ABTC (1x), TEAM (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 - Passed on JBS (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $5.91 of XRN at 34.28. Reason: Copying Chiron Real Estate Inc. insiders. 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530.
 - Sold LRN for $17.16: it was held as long as this strategy allows, so the bots sold it. Gain: $1.04.
-- Holding: GNL $17.94 (+$0.13 unrealized); GPRE $20.16 (+$0.44 unrealized); PAM $18.09 (-$1.14 unrealized); PRE $18.98 (-$0.12 unrealized); XRN $5.75 (-$0.15 unrealized).
+- Holding: GNL $17.85 (+$0.04 unrealized); GPRE $20.37 (+$0.65 unrealized); PAM $18.06 (-$1.17 unrealized); PRE $19.05 (-$0.05 unrealized); XRN $5.77 (-$0.13 unrealized).
 
 ## Forex: flat
 
