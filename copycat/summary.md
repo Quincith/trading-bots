@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-06 23:41 UTC
+# Copycat strategy — 2026-12-07 00:11 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 57 stocks on the watchlist.
+Read 0 new SEC filings this run. 56 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
-| CWBC (Community West Bancshares) | 4.16 | 4 insiders bought $254,536 at about $23.68: Gill Jagroop (Director) $155,675; Bartlein Robert (Director) $93,450; Cagle Dawn M (EXECUTIVE VICE PRESIDENT) $3,463 and 1 more. |
 | XRN (Chiron Real Estate Inc.) | 4.16 | 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530. |
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
 | ABTC (American Bitcoin Corp.) | 3.38 | 2 insiders bought $4,307,674 at about $5.98: Mateen Justin (Director) $4,038,592; Busch Richard (Director) $269,082. |
+| TEAM (Atlassian Corp) | 3.26 | 1 insider bought $5,805,227 at about $144.41: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $5,805,227. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 57 stocks, 31 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 56 stocks, 31 big enough to copy.
 
 _Copycat uses no AI._
