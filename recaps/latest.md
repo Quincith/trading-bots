@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $2.50 (-2.49%)
+## Copycat: down $2.58 (-2.57%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $2.50 (-2.49%) at $98.07. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended down $2.58 (-2.57%) at $97.99. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.57 → $98.07 (-$2.50, -2.49%).
-- Profit / loss since start: -$1.93 on $100.00 money put in.
-- Spotter read 1066 insider filings from the SEC and found 113 insider purchases. Watchlist at day end: 65 stocks.
+- Account value: $100.57 → $97.99 (-$2.58, -2.57%).
+- Profit / loss since start: -$2.01 on $100.00 money put in.
+- Spotter read 1080 insider filings from the SEC and found 116 insider purchases. Watchlist at day end: 64 stocks.
 - Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 3 insiders bought $2,516,150 at about $5.24: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Harper Robert G Iv (Head of Asset Management) $43,500; Kolodziej Paul (CFO and Treasurer) $27,814.
 - Sent for review: XRN (1x), BWFG (1x), JBS (1x), LOMA (1x), ABTC (1x), TEAM (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 - Passed on JBS (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $5.91 of XRN at 34.28. Reason: Copying Chiron Real Estate Inc. insiders. 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530.
 - Sold LRN for $17.16: it was held as long as this strategy allows, so the bots sold it. Gain: $1.04.
-- Holding: GNL $17.81 (+$0.00 unrealized); GPRE $20.28 (+$0.56 unrealized); PAM $18.19 (-$1.04 unrealized); PRE $18.96 (-$0.14 unrealized); XRN $5.72 (-$0.18 unrealized).
+- Holding: GNL $17.81 (+$0.00 unrealized); GPRE $20.28 (+$0.56 unrealized); PAM $18.12 (-$1.11 unrealized); PRE $18.96 (-$0.14 unrealized); XRN $5.72 (-$0.18 unrealized).
 
 ## Forex: flat
 
