@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 11 times.
+- Scout scanned 0 coins, 12 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 11 times.
+- Scout scanned 0 coins, 12 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.41 (-0.41%)
+## Copycat: down $0.32 (-0.32%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.41 (-0.41%) at $100.16. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.32 (-0.32%) at $100.25. Paper money only.
 
 **Key takeaways**
 
-- Account value: $100.57 → $100.16 (-$0.41, -0.41%).
-- Profit / loss since start: +$0.16 on $100.00 money put in.
+- Account value: $100.57 → $100.25 (-$0.32, -0.32%).
+- Profit / loss since start: +$0.25 on $100.00 money put in.
 - Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 55 stocks.
 - Top pick: XRN (Chiron Real Estate Inc.). 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $18.39 (+$0.58 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $19.84 (+$0.74 unrealized).
+- Holding: GNL $18.48 (+$0.67 unrealized); GPRE $20.32 (+$0.60 unrealized); LRN $17.18 (+$1.07 unrealized); PAM $18.51 (-$0.72 unrealized); PRE $19.84 (+$0.74 unrealized).
 
 ## Forex: flat
 
