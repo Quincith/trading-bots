@@ -295,3 +295,9 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-03T15:05:49+00:00,APLD,SKIP,0.00,,0.00,Price already up 20% since the insiders bought (limit 10%). Too late to copy.
 2026-12-03T15:05:49+00:00,ET,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-03T15:05:49+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-07T14:43:04+00:00,XRN,BUY,1.00,REDUCE,5.91,"Copying Chiron Real Estate Inc. insiders. 3 insiders bought $1,434,522 at about $32.51: Fitzgerald Charles (Director) $1,304,440; Decker Mark Okey Jr (CEO and President, Director) $96,551; Whitlock Matthew Fitzsimmons (Chief Investment Officer) $33,530."
+2026-12-07T14:43:04+00:00,BWFG,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-07T14:43:04+00:00,JBS,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-07T14:43:04+00:00,LOMA,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-07T14:43:04+00:00,ABTC,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-07T14:43:04+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
