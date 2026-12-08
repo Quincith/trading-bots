@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-08 20:15 UTC
+# Copycat strategy — 2026-12-08 20:45 UTC
 
 | | |
 |---|---|
-| Account value | $98.17 |
+| Account value | $98.16 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.83 (-1.83%) |
-| Time-weighted return (ignores when deposits happened) | -1.83% |
+| Strategy profit / loss | -$1.84 (-1.84%) |
+| Time-weighted return (ignores when deposits happened) | -1.84% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 34 new SEC filings this run. 66 stocks on the watchlist.
+Read 57 new SEC filings this run. 66 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 34 new SEC filings this run. 66 stocks on the watchlist.
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
 
 ## Notes
-- Spotter read 34 new insider filings and found 1 purchases (0 by officers or directors). Watchlist: 66 stocks, 41 big enough to copy.
+- Spotter read 57 new insider filings and found 2 purchases (2 by officers or directors). Watchlist: 66 stocks, 41 big enough to copy.
 
 _Copycat uses no AI._
