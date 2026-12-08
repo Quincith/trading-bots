@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-08 00:43 UTC
+# Copycat strategy — 2026-12-08 00:47 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 6 new SEC filings this run. 68 stocks on the watchlist.
+Read 2 new SEC filings this run. 68 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 6 new SEC filings this run. 68 stocks on the watchlist.
 | ABTC (American Bitcoin Corp.) | 3.38 | 2 insiders bought $4,307,674 at about $5.98: Mateen Justin (Director) $4,038,592; Busch Richard (Director) $269,082. |
 
 ## Notes
-- Spotter read 6 new insider filings and found 3 purchases (1 by officers or directors). Watchlist: 68 stocks, 39 big enough to copy.
+- Spotter read 2 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 68 stocks, 39 big enough to copy.
 
 _Copycat uses no AI._
