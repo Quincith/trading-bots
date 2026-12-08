@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-08 15:44 UTC
+# Copycat strategy — 2026-12-08 16:15 UTC
 
 | | |
 |---|---|
-| Account value | $97.30 |
+| Account value | $97.14 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$2.70 (-2.70%) |
-| Time-weighted return (ignores when deposits happened) | -2.70% |
+| Strategy profit / loss | -$2.86 (-2.86%) |
+| Time-weighted return (ignores when deposits happened) | -2.86% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 21 new SEC filings this run. 67 stocks on the watchlist.
+Read 22 new SEC filings this run. 67 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 21 new SEC filings this run. 67 stocks on the watchlist.
 | TEAM (Atlassian Corp) | 3.26 | 1 insider bought $5,778,131 at about $143.73: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $5,778,131. |
 
 ## Notes
-- Spotter read 21 new insider filings and found 1 purchases (1 by officers or directors). Watchlist: 67 stocks, 39 big enough to copy.
+- Spotter read 22 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 67 stocks, 39 big enough to copy.
 
 _Copycat uses no AI._
