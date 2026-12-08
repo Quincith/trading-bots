@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-07 23:43 UTC
+# Copycat strategy — 2026-12-08 00:13 UTC
 
 | | |
 |---|---|
-| Account value | $97.99 |
+| Account value | $98.20 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$2.01 (-2.01%) |
-| Time-weighted return (ignores when deposits happened) | -2.01% |
+| Strategy profit / loss | -$1.80 (-1.80%) |
+| Time-weighted return (ignores when deposits happened) | -1.80% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 14 new SEC filings this run. 64 stocks on the watchlist.
+Read 21 new SEC filings this run. 67 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 14 new SEC filings this run. 64 stocks on the watchlist.
 | ABTC (American Bitcoin Corp.) | 3.38 | 2 insiders bought $4,307,674 at about $5.98: Mateen Justin (Director) $4,038,592; Busch Richard (Director) $269,082. |
 
 ## Notes
-- Spotter read 14 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 64 stocks, 35 big enough to copy.
+- Spotter read 21 new insider filings and found 4 purchases (4 by officers or directors). Watchlist: 67 stocks, 38 big enough to copy.
 
 _Copycat uses no AI._
