@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 3 times.
+- Scout scanned 0 coins, 4 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 3 times.
+- Scout scanned 0 coins, 4 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $98.20 → $98.20 (no change).
 - Profit / loss since start: -$1.80 on $100.00 money put in.
-- Spotter read 29 insider filings from the SEC and found 7 insider purchases. Watchlist at day end: 68 stocks.
+- Spotter read 60 insider filings from the SEC and found 7 insider purchases. Watchlist at day end: 68 stocks.
 - Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 3 insiders bought $2,516,150 at about $5.24: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Harper Robert G Iv (Head of Asset Management) $43,500; Kolodziej Paul (CFO and Treasurer) $27,814.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
