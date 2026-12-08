@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-08 02:13 UTC
+# Copycat strategy — 2026-12-08 02:43 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 11 new SEC filings this run. 69 stocks on the watchlist.
+Read 19 new SEC filings this run. 69 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 11 new SEC filings this run. 69 stocks on the watchlist.
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
 
 ## Notes
-- Spotter read 11 new insider filings and found 3 purchases (1 by officers or directors). Watchlist: 69 stocks, 40 big enough to copy.
+- Spotter read 19 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 69 stocks, 40 big enough to copy.
 
 _Copycat uses no AI._
