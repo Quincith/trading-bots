@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-08 23:15 UTC
+# Copycat strategy — 2026-12-08 23:31 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 64 new SEC filings this run. 68 stocks on the watchlist.
+Read 8 new SEC filings this run. 68 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -19,9 +19,9 @@ Read 64 new SEC filings this run. 68 stocks on the watchlist.
 | JBS (JBS N.V.) | 3.73 | 2 insiders bought $9,492,210 at about $12.35: Batista Wesley Mendonca (Director) $4,746,105; Batista Joesley Mendonca (Director) $4,746,105. |
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
-| TEAM (Atlassian Corp) | 3.38 | 1 insider bought $7,635,228 at about $142.45: Cannon-Brookes Michael (CEO, Co-Founder, Director, 10% owner) $7,635,228. |
+| AUGO (Aura Minerals Inc.) | 3.31 | 2 insiders bought $3,596,030 at about $70.51: Sousa Mauad Bruno (Director) $3,528,500; Fenn Richmond Lee (Director) $67,530. |
 
 ## Notes
-- Spotter read 64 new insider filings and found 7 purchases (0 by officers or directors). Watchlist: 68 stocks, 39 big enough to copy.
+- Spotter read 8 new insider filings and found 6 purchases (0 by officers or directors). Watchlist: 68 stocks, 39 big enough to copy.
 
 _Copycat uses no AI._
