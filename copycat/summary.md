@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-09 22:47 UTC
+# Copycat strategy — 2026-12-09 23:17 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 75 new SEC filings this run. 80 stocks on the watchlist.
+Read 18 new SEC filings this run. 80 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 75 new SEC filings this run. 80 stocks on the watchlist.
 | GLXY (Galaxy Digital Inc.) | 3.28 | 1 insider bought $6,020,853 at about $9.90: Novogratz Michael & Galaxy Group Investments Llc (Chief Executive Officer, Director, 10% owner) $6,020,853. |
 
 ## Notes
-- Spotter read 75 new insider filings and found 6 purchases (5 by officers or directors). Watchlist: 80 stocks, 45 big enough to copy.
+- Spotter read 18 new insider filings and found 4 purchases (0 by officers or directors). Watchlist: 80 stocks, 45 big enough to copy.
 
 _Copycat uses no AI._
