@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-09 22:17 UTC
+# Copycat strategy — 2026-12-09 22:47 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 117 new SEC filings this run. 78 stocks on the watchlist.
+Read 75 new SEC filings this run. 80 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -19,9 +19,9 @@ Read 117 new SEC filings this run. 78 stocks on the watchlist.
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
 | DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
-| LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
+| GLXY (Galaxy Digital Inc.) | 3.28 | 1 insider bought $6,020,853 at about $9.90: Novogratz Michael & Galaxy Group Investments Llc (Chief Executive Officer, Director, 10% owner) $6,020,853. |
 
 ## Notes
-- Spotter read 117 new insider filings and found 17 purchases (11 by officers or directors). Watchlist: 78 stocks, 44 big enough to copy.
+- Spotter read 75 new insider filings and found 6 purchases (5 by officers or directors). Watchlist: 80 stocks, 45 big enough to copy.
 
 _Copycat uses no AI._
