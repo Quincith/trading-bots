@@ -1,4 +1,4 @@
-# Daily recap: Tuesday, December 8, 2026
+# Daily recap: Wednesday, December 9, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 51 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.63 (-0.64%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.63 (-0.64%) at $97.57. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $97.99. Paper money only.
 
 **Key takeaways**
 
-- Account value: $98.20 → $97.57 (-$0.63, -0.64%).
-- Profit / loss since start: -$2.43 on $100.00 money put in.
-- Spotter read 1269 insider filings from the SEC and found 124 insider purchases. Watchlist at day end: 68 stocks.
+- Account value: $97.99 → $97.99 (no change).
+- Profit / loss since start: -$2.01 on $100.00 money put in.
+- Spotter read 23 insider filings from the SEC and found 4 insider purchases. Watchlist at day end: 69 stocks.
 - Top pick: BWFG (Bankwell Financial Group, Inc.). 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.40 (-$0.41 unrealized); GPRE $19.54 (-$0.18 unrealized); PAM $18.08 (-$1.15 unrealized); PRE $19.75 (+$0.65 unrealized); XRN $5.71 (-$0.19 unrealized).
+- Holding: GNL $17.40 (-$0.41 unrealized); GPRE $19.97 (+$0.25 unrealized); PAM $18.08 (-$1.15 unrealized); PRE $19.75 (+$0.65 unrealized); XRN $5.71 (-$0.19 unrealized).
 
 ## Forex: flat
 
@@ -50,12 +50,11 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 
 - Account value: $99.83 → $99.83 (no change).
 - Profit / loss since start: -$0.17 on $100.00 money put in.
-- Marked the opening range on 7 currency pairs at the London open.
-- Signals: EUR/USD (skip), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (skip), NZD/USD (skip).
+- No opening range marked today (a weekend, a holiday, or the check came too late).
 - No trades.
 - Open trades: none, all cash.
 
-## Fxcopy: no runs logged on 2026-12-08.
+## Fxcopy: no runs logged on 2026-12-09.
 
 ## Words to know
 
