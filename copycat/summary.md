@@ -1,27 +1,27 @@
-# Copycat strategy — 2026-12-09 20:47 UTC
+# Copycat strategy — 2026-12-09 21:17 UTC
 
 | | |
 |---|---|
-| Account value | $98.11 |
+| Account value | $98.33 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.89 (-1.89%) |
-| Time-weighted return (ignores when deposits happened) | -1.89% |
+| Strategy profit / loss | -$1.67 (-1.67%) |
+| Time-weighted return (ignores when deposits happened) | -1.67% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 40 new SEC filings this run. 75 stocks on the watchlist.
+Read 156 new SEC filings this run. 76 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
 | TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD) | 23.32 | 30 insiders bought $117,204 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 27 more. |
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
+| DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
 | LOMA (Loma Negra Compania Industrial Argentina Sociedad Anonima) | 3.5 | 1 insider bought $31,441,167 at about $90,892.23: Mindlin Marcos Marcelo (Director) $31,441,167. |
-| AUGO (Aura Minerals Inc.) | 3.31 | 2 insiders bought $3,596,030 at about $70.51: Sousa Mauad Bruno (Director) $3,528,500; Fenn Richmond Lee (Director) $67,530. |
 
 ## Notes
-- Spotter read 40 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 75 stocks, 46 big enough to copy.
+- Spotter read 156 new insider filings and found 16 purchases (11 by officers or directors). Watchlist: 76 stocks, 44 big enough to copy.
 
 _Copycat uses no AI._
