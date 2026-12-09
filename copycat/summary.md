@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-09 11:46 UTC
+# Copycat strategy — 2026-12-09 12:16 UTC
 
 | | |
 |---|---|
-| Account value | $97.99 |
+| Account value | $97.63 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$2.01 (-2.01%) |
-| Time-weighted return (ignores when deposits happened) | -2.01% |
+| Strategy profit / loss | -$2.37 (-2.37%) |
+| Time-weighted return (ignores when deposits happened) | -2.37% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 32 new SEC filings this run. 71 stocks on the watchlist.
+Read 2 new SEC filings this run. 71 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 32 new SEC filings this run. 71 stocks on the watchlist.
 | AUGO (Aura Minerals Inc.) | 3.31 | 2 insiders bought $3,596,030 at about $70.51: Sousa Mauad Bruno (Director) $3,528,500; Fenn Richmond Lee (Director) $67,530. |
 
 ## Notes
-- Spotter read 32 new insider filings and found 35 purchases (31 by officers or directors). Watchlist: 71 stocks, 42 big enough to copy.
+- Spotter read 2 new insider filings and found 1 purchases (1 by officers or directors). Watchlist: 71 stocks, 42 big enough to copy.
 
 _Copycat uses no AI._
