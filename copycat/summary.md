@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-09 23:26 UTC
+# Copycat strategy — 2026-12-09 23:47 UTC
 
 | | |
 |---|---|
-| Account value | $98.71 |
+| Account value | $98.62 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.29 (-1.29%) |
-| Time-weighted return (ignores when deposits happened) | -1.29% |
+| Strategy profit / loss | -$1.38 (-1.38%) |
+| Time-weighted return (ignores when deposits happened) | -1.38% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 11 new SEC filings this run. 80 stocks on the watchlist.
+Read 14 new SEC filings this run. 81 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 11 new SEC filings this run. 80 stocks on the watchlist.
 | GLXY (Galaxy Digital Inc.) | 3.28 | 1 insider bought $6,020,853 at about $9.90: Novogratz Michael & Galaxy Group Investments Llc (Chief Executive Officer, Director, 10% owner) $6,020,853. |
 
 ## Notes
-- Spotter read 11 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 80 stocks, 45 big enough to copy.
+- Spotter read 14 new insider filings and found 2 purchases (2 by officers or directors). Watchlist: 81 stocks, 46 big enough to copy.
 
 _Copycat uses no AI._
