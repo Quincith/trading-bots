@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-09 00:45 UTC
+# Copycat strategy — 2026-12-09 01:15 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 13 new SEC filings this run. 69 stocks on the watchlist.
+Read 17 new SEC filings this run. 70 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 13 new SEC filings this run. 69 stocks on the watchlist.
 | AUGO (Aura Minerals Inc.) | 3.31 | 2 insiders bought $3,596,030 at about $70.51: Sousa Mauad Bruno (Director) $3,528,500; Fenn Richmond Lee (Director) $67,530. |
 
 ## Notes
-- Spotter read 13 new insider filings and found 3 purchases (1 by officers or directors). Watchlist: 69 stocks, 41 big enough to copy.
+- Spotter read 17 new insider filings and found 5 purchases (4 by officers or directors). Watchlist: 70 stocks, 42 big enough to copy.
 
 _Copycat uses no AI._
