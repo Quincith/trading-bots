@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-09T04:16:08+00:00",
-  "close_day": "2026-12-07",
+  "checked": "2026-12-09T07:16:13+00:00",
+  "close_day": "2026-12-08",
   "score": 1,
   "level": "CALM",
   "lights": {
@@ -20,31 +20,31 @@
       "title": "Lenders nervous",
       "on": false,
       "why": "Junk bonds fell 2%+ against safe bonds in 20 trading days.",
-      "reading": "junk vs safe bonds -0.2% in 20 days"
+      "reading": "junk vs safe bonds -0.5% in 20 days"
     },
     "oil": {
       "title": "Oil shock",
       "on": false,
       "why": "Oil rose 20%+ in 20 trading days.",
-      "reading": "oil $87, -8.1% in 20 days"
+      "reading": "oil $87, -4.1% in 20 days"
     },
     "rates": {
       "title": "Rate-hike bets",
       "on": false,
       "why": "The 2-year Treasury yield rose 0.5+ points in 3 months.",
-      "reading": "2-year yield 4.79%, +0.40 pts in 3 months"
+      "reading": "2-year yield 4.79%, +0.36 pts in 3 months"
     },
     "breadth": {
       "title": "Few stocks holding up",
       "on": false,
       "why": "The average stock fell 2%+ against the big-company index in 20 trading days.",
-      "reading": "average stock vs big caps +2.8% in 20 days"
+      "reading": "average stock vs big caps +2.4% in 20 days"
     },
     "crack": {
       "title": "Nasdaq trend cracking",
       "on": true,
       "why": "The Nasdaq 100 (QQQ) closed below its 50-day average.",
-      "reading": "QQQ -7.5% vs its 50-day average"
+      "reading": "QQQ -6.5% vs its 50-day average"
     }
   },
   "fear_index": 23.26,
