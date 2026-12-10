@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-10 01:47 UTC
+# Copycat strategy — 2026-12-10 02:17 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 5 new SEC filings this run. 81 stocks on the watchlist.
+Read 7 new SEC filings this run. 81 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
 | TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD) | 23.32 | 30 insiders bought $117,204 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 27 more. |
+| CTRN (Citi Trends Inc) | 4.57 | 5 insiders bought $371,524 at about $37.15: Faw Benjamin Taylor (Director) $185,000; Kvitko Michael S (Director) $75,484; Heath David A (Director) $37,939 and 2 more. |
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
 | DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
-| GLXY (Galaxy Digital Inc.) | 3.28 | 1 insider bought $6,020,853 at about $9.90: Novogratz Michael & Galaxy Group Investments Llc (Chief Executive Officer, Director, 10% owner) $6,020,853. |
 
 ## Notes
-- Spotter read 5 new insider filings and found 7 purchases (0 by officers or directors). Watchlist: 81 stocks, 46 big enough to copy.
+- Spotter read 7 new insider filings and found 2 purchases (2 by officers or directors). Watchlist: 81 stocks, 46 big enough to copy.
 
 _Copycat uses no AI._
