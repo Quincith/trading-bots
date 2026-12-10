@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-10 11:48 UTC
+# Copycat strategy — 2026-12-10 12:18 UTC
 
 | | |
 |---|---|
-| Account value | $98.62 |
+| Account value | $98.55 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.38 (-1.38%) |
-| Time-weighted return (ignores when deposits happened) | -1.38% |
+| Strategy profit / loss | -$1.45 (-1.45%) |
+| Time-weighted return (ignores when deposits happened) | -1.45% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 81 stocks on the watchlist.
+Read 3 new SEC filings this run. 81 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 81 stocks on the watchlist.
 | DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 81 stocks, 46 big enough to copy.
+- Spotter read 3 new insider filings and found 4 purchases (0 by officers or directors). Watchlist: 81 stocks, 46 big enough to copy.
 
 _Copycat uses no AI._
