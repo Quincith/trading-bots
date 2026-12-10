@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-10 21:19 UTC
+# Copycat strategy — 2026-12-10 21:49 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 142 new SEC filings this run. 92 stocks on the watchlist.
+Read 123 new SEC filings this run. 94 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 142 new SEC filings this run. 92 stocks on the watchlist.
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
 
 ## Notes
-- Spotter read 142 new insider filings and found 15 purchases (6 by officers or directors). Watchlist: 92 stocks, 54 big enough to copy.
+- Spotter read 123 new insider filings and found 20 purchases (14 by officers or directors). Watchlist: 94 stocks, 55 big enough to copy.
 
 _Copycat uses no AI._
