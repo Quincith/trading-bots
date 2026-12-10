@@ -1,4 +1,4 @@
-# Forex office — 2026-12-10 15:19 UTC
+# Forex office — 2026-12-10 16:19 UTC
 
 _OANDA practice account. This office counts only its own trades, starting from $100.00._
 
@@ -20,5 +20,8 @@ _OANDA practice account. This office counts only its own trades, starting from $
 | USD/CAD | 1.43295 | Range 1.43122 to 1.43411 (28.9 pips): too narrow, fees would be over 10% of the risk. Skipped today. |  | **SKIP** |
 | USD/CHF | 0.85714 | Range 0.85270 to 0.85532 (26.2 pips): too narrow, fees would be over 10% of the risk. Skipped today. |  | **SKIP** |
 | USD/JPY | 161.159 | Range 160.996 to 161.176 (18.0 pips): too narrow, fees would be over 10% of the risk. Skipped today. |  | **SKIP** |
+
+## Notes
+- After 16:00 London time: nothing is held overnight. Next session tomorrow.
 
 _No AI is used in the Forex wing._
