@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 42 times.
+- Scout scanned 0 coins, 43 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 42 times.
+- Scout scanned 0 coins, 43 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $1.37 (-1.39%)
+## Copycat: down $1.53 (-1.55%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $1.37 (-1.39%) at $97.25. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $1.53 (-1.55%) at $97.09. Paper money only.
 
 **Key takeaways**
 
-- Account value: $98.62 → $97.25 (-$1.37, -1.39%).
-- Profit / loss since start: -$2.75 on $100.00 money put in.
-- Spotter read 509 insider filings from the SEC and found 62 insider purchases. Watchlist at day end: 87 stocks.
+- Account value: $98.62 → $97.09 (-$1.53, -1.55%).
+- Profit / loss since start: -$2.91 on $100.00 money put in.
+- Spotter read 651 insider filings from the SEC and found 77 insider purchases. Watchlist at day end: 92 stocks.
 - Top pick: TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD). 30 insiders bought $117,204 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 27 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.33 (-$0.48 unrealized); GPRE $20.19 (+$0.47 unrealized); PAM $18.85 (-$0.38 unrealized); PRE $18.27 (-$0.83 unrealized); XRN $5.52 (-$0.38 unrealized).
+- Holding: GNL $17.26 (-$0.55 unrealized); GPRE $20.42 (+$0.70 unrealized); PAM $18.84 (-$0.39 unrealized); PRE $17.97 (-$1.13 unrealized); XRN $5.52 (-$0.38 unrealized).
 
 ## Forex: flat
 
