@@ -3,3 +3,5 @@ time,symbol,side,usd,price,reason
 2026-10-30T16:04:19+00:00,USD_JPY,sell,99.83,157.444,"end of the trading session, -$0.17"
 2026-12-11T08:50:15+00:00,USD_CHF,buy,99.00,0.85701,SELL 99 units: broke below the opening range
 2026-12-11T09:20:30+00:00,EUR_USD,buy,99.65,1.08314,BUY 92 units: broke above the opening range
+2026-12-11T14:20:45+00:00,EUR_USD,sell,99.43,1.08071,"stop hit (1.08071), -$0.22"
+2026-12-11T14:20:45+00:00,USD_CHF,sell,98.60,0.86046,"stop hit (0.86046), -$0.40"

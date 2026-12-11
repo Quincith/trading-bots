@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 29 times.
+- Scout scanned 0 coins, 30 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,38 +23,40 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 29 times.
+- Scout scanned 0 coins, 30 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.06 (+0.06%)
+## Copycat: down $0.11 (-0.11%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.06 (+0.06%) at $97.08. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.11 (-0.11%) at $96.91. Paper money only.
 
 **Key takeaways**
 
-- Account value: $97.02 → $97.08 (+$0.06, +0.06%).
-- Profit / loss since start: -$2.92 on $100.00 money put in.
-- Spotter read 134 insider filings from the SEC and found 27 insider purchases. Watchlist at day end: 106 stocks.
+- Account value: $97.02 → $96.91 (-$0.11, -0.11%).
+- Profit / loss since start: -$3.09 on $100.00 money put in.
+- Spotter read 165 insider filings from the SEC and found 29 insider purchases. Watchlist at day end: 106 stocks.
 - Top pick: TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD). 30 insiders bought $117,204 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 27 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.32 (-$0.49 unrealized); GPRE $19.98 (+$0.26 unrealized); PAM $18.76 (-$0.47 unrealized); PRE $17.97 (-$1.13 unrealized); XRN $5.96 (+$0.06 unrealized).
+- Holding: GNL $17.32 (-$0.49 unrealized); GPRE $19.85 (+$0.13 unrealized); PAM $18.73 (-$0.50 unrealized); PRE $17.97 (-$1.13 unrealized); XRN $5.96 (+$0.06 unrealized).
 
-## Forex: down $0.57 (-0.57%)
+## Forex: down $0.63 (-0.63%)
 
-Active day. Opened 2 trades. The office ended down $0.57 (-0.57%) at $99.26. Practice money only.
+Active day. Opened 2 trades and closed 2. The office ended down $0.63 (-0.63%) at $99.20. Practice money only.
 
 **Key takeaways**
 
-- Account value: $99.83 → $99.26 (-$0.57, -0.57%).
-- Profit / loss since start: -$0.74 on $100.00 money put in.
+- Account value: $99.83 → $99.20 (-$0.63, -0.63%).
+- Profit / loss since start: -$0.80 on $100.00 money put in.
 - Marked the opening range on 7 currency pairs at the London open.
 - Signals: EUR/USD (orders), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (sell), NZD/USD (skip).
 - Opened USD/CHF at 0.85701, controlling $99.00. SELL 99 units: broke below the opening range
 - Opened EUR/USD at 1.08314, controlling $99.65. BUY 92 units: broke above the opening range
-- Open trades: EUR/USD bought 92 units (-$0.19 so far); USD/CHF sold 99 units (-$0.37 so far).
+- Closed EUR/USD: the price reached the safety stop, so OANDA closed it to keep the loss small. Loss: -$0.22.
+- Closed USD/CHF: the price reached the safety stop, so OANDA closed it to keep the loss small. Loss: -$0.40.
+- Open trades: none, all cash.
 
 ## Fxcopy: no runs logged on 2026-12-11.
 

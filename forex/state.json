@@ -76,28 +76,5 @@
       }
     }
   },
-  "plans": {
-    "EUR_USD": {
-      "day": "2026-12-11",
-      "direction": 1,
-      "entry": 1.08314,
-      "notional": 99.64888,
-      "opened_at": "2026-12-11T09:20:30+00:00",
-      "pair": "EUR_USD",
-      "stop": 1.08072,
-      "trade_id": "18",
-      "units": 92
-    },
-    "USD_CHF": {
-      "day": "2026-12-11",
-      "direction": -1,
-      "entry": 0.85701,
-      "notional": 99.0,
-      "opened_at": "2026-12-11T08:50:15+00:00",
-      "pair": "USD_CHF",
-      "stop": 0.86046,
-      "trade_id": "16",
-      "units": 99
-    }
-  }
+  "plans": {}
 }
