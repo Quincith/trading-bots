@@ -8,12 +8,12 @@
     "day": "2026-12-11",
     "orders": {
       "EUR_USD": {
-        "buy": "14",
+        "buy": null,
         "buy_units": 92,
         "hi": 1.08314,
         "lo": 1.08072,
         "sell": null,
-        "taken": false
+        "taken": true
       },
       "USD_CHF": {
         "buy": null,
@@ -33,8 +33,8 @@
         "risk": ""
       },
       "EUR_USD": {
-        "decision": "ORDERS",
-        "direction": 0,
+        "decision": "BUY",
+        "direction": 1,
         "note": "Range 1.08072 to 1.08314 (24.2 pips). Waiting orders: buy 92 above 1.08314.",
         "price": 1.08306,
         "risk": "92 units (controls $99.65), risking $0.22 (0.2% of the account) if the stop is hit; capped at 100% of the account"
@@ -77,6 +77,17 @@
     }
   },
   "plans": {
+    "EUR_USD": {
+      "day": "2026-12-11",
+      "direction": 1,
+      "entry": 1.08314,
+      "notional": 99.64888,
+      "opened_at": "2026-12-11T09:20:30+00:00",
+      "pair": "EUR_USD",
+      "stop": 1.08072,
+      "trade_id": "18",
+      "units": 92
+    },
     "USD_CHF": {
       "day": "2026-12-11",
       "direction": -1,
