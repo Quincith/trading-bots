@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-11 21:21 UTC
+# Copycat strategy — 2026-12-11 21:51 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 183 new SEC filings this run. 119 stocks on the watchlist.
+Read 189 new SEC filings this run. 119 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 183 new SEC filings this run. 119 stocks on the watchlist.
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 
 ## Notes
-- Spotter read 183 new insider filings and found 26 purchases (11 by officers or directors). Watchlist: 119 stocks, 77 big enough to copy.
+- Spotter read 189 new insider filings and found 13 purchases (1 by officers or directors). Watchlist: 119 stocks, 77 big enough to copy.
 
 _Copycat uses no AI._
