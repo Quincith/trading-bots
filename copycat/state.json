@@ -15,10 +15,10 @@
     "TTMI": "2026-11-02T18:07:33+00:00",
     "XRN": "2026-12-07T14:43:04+00:00"
   },
-  "day": "2026-12-10",
-  "day_start_equity": 98.62,
+  "day": "2026-12-11",
+  "day_start_equity": 97.02,
   "halted_reason": null,
-  "last_scan": "2026-12-10T23:49:33+00:00",
+  "last_scan": "2026-12-11T00:19:30+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -67,21 +67,6 @@
     }
   },
   "seen_filings": [
-    "0002109043-26-000003",
-    "0000950103-26-018926",
-    "0001918704-26-038590",
-    "0001213900-26-127228",
-    "0001918704-26-038589",
-    "0001193125-26-489583",
-    "0001104659-26-135183",
-    "0001193125-26-489576",
-    "0001193125-26-489569",
-    "0001918704-26-038588",
-    "0001193125-26-489565",
-    "0001193125-26-489558",
-    "0001104659-26-135180",
-    "0001768654-26-000014",
-    "0001464471-26-000014",
     "0001914276-26-000006",
     "0002160813-26-000007",
     "0001816687-26-000004",
@@ -4066,7 +4051,22 @@
     "0001225208-26-009579",
     "0001123292-26-001644",
     "0001193125-26-493502",
-    "0001104659-26-136313"
+    "0001104659-26-136313",
+    "0001628280-26-078495",
+    "0001193125-26-493596",
+    "0001213900-26-128519",
+    "0001213900-26-128518",
+    "0001104659-26-136327",
+    "0001570212-26-000015",
+    "0001628280-26-078491",
+    "0001628280-26-078489",
+    "0001231919-26-001701",
+    "0001628280-26-078488",
+    "0001231919-26-001699",
+    "0001493152-26-056260",
+    "0001510281-26-000530",
+    "0001366050-26-000017",
+    "0001213900-26-128511"
   ],
   "watchlist": {
     "ABTC": {
@@ -4337,6 +4337,31 @@
       "company": "Biohaven Ltd.",
       "score": 3.26,
       "ticker": "BHVN"
+    },
+    "BKV": {
+      "buys": [
+        {
+          "accession": "0001628280-26-078491",
+          "date": "2026-12-09",
+          "filed": "2026-12-10T19:11:17-05:00",
+          "price": 11.589,
+          "role": "Chief Executive Officer, Director",
+          "usd": 501108.36,
+          "who": "Kalnin Christopher P"
+        },
+        {
+          "accession": "0001628280-26-078489",
+          "date": "2026-12-09",
+          "filed": "2026-12-10T19:04:12-05:00",
+          "price": 11.6443,
+          "role": "Director",
+          "usd": 582215.0,
+          "who": "MILLER CHARLES C III"
+        }
+      ],
+      "company": "BKV Corp",
+      "score": 3.28,
+      "ticker": "BKV"
     },
     "BLBD": {
       "buys": [
@@ -6900,6 +6925,49 @@
       "company": "UTG INC",
       "score": 1.22,
       "ticker": "UTGN"
+    },
+    "UTI": {
+      "buys": [
+        {
+          "accession": "0001193125-26-493596",
+          "date": "2026-12-08",
+          "filed": "2026-12-10T19:18:13-05:00",
+          "price": 20.862,
+          "role": "Director",
+          "usd": 726873.8,
+          "who": "Coliseum Capital Management, LLC & Shackelton Christopher S & Coliseum Capital, LLC & COLISEUM CAPITAL PARTNERS, L.P. & Gray Adam"
+        },
+        {
+          "accession": "0001193125-26-493596",
+          "date": "2026-12-08",
+          "filed": "2026-12-10T19:18:13-05:00",
+          "price": 21.2804,
+          "role": "Director",
+          "usd": 4352820.7,
+          "who": "Coliseum Capital Management, LLC & Shackelton Christopher S & Coliseum Capital, LLC & COLISEUM CAPITAL PARTNERS, L.P. & Gray Adam"
+        },
+        {
+          "accession": "0001193125-26-493596",
+          "date": "2026-12-09",
+          "filed": "2026-12-10T19:18:13-05:00",
+          "price": 21.2493,
+          "role": "Director",
+          "usd": 10951209.24,
+          "who": "Coliseum Capital Management, LLC & Shackelton Christopher S & Coliseum Capital, LLC & COLISEUM CAPITAL PARTNERS, L.P. & Gray Adam"
+        },
+        {
+          "accession": "0001193125-26-493596",
+          "date": "2026-12-10",
+          "filed": "2026-12-10T19:18:13-05:00",
+          "price": 20.7964,
+          "role": "Director",
+          "usd": 16487177.96,
+          "who": "Coliseum Capital Management, LLC & Shackelton Christopher S & Coliseum Capital, LLC & COLISEUM CAPITAL PARTNERS, L.P. & Gray Adam"
+        }
+      ],
+      "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
+      "score": 3.51,
+      "ticker": "UTI"
     },
     "VRTS": {
       "buys": [
