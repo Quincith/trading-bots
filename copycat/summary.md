@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-11 23:21 UTC
+# Copycat strategy — 2026-12-11 23:51 UTC
 
 | | |
 |---|---|
-| Account value | $96.73 |
+| Account value | $96.75 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$3.27 (-3.27%) |
-| Time-weighted return (ignores when deposits happened) | -3.27% |
+| Strategy profit / loss | -$3.25 (-3.25%) |
+| Time-weighted return (ignores when deposits happened) | -3.25% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 56 new SEC filings this run. 124 stocks on the watchlist.
+Read 28 new SEC filings this run. 124 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 56 new SEC filings this run. 124 stocks on the watchlist.
 | BWFG (Bankwell Financial Group, Inc.) | 4.03 | 5 insiders bought $107,502 at about $68.00: Dale Eric J (Director) $35,763; Seidman Lawrence B (Director, 10% owner) $24,418; Porto Carl M (Director) $22,029 and 2 more. |
 
 ## Notes
-- Spotter read 56 new insider filings and found 14 purchases (11 by officers or directors). Watchlist: 124 stocks, 78 big enough to copy.
+- Spotter read 28 new insider filings and found 2 purchases (1 by officers or directors). Watchlist: 124 stocks, 79 big enough to copy.
 
 _Copycat uses no AI._
