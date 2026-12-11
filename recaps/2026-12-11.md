@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 20 times.
+- Scout scanned 0 coins, 21 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 20 times.
+- Scout scanned 0 coins, 21 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -42,19 +42,19 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 - No trades.
 - Holding: GNL $17.26 (-$0.55 unrealized); GPRE $20.08 (+$0.36 unrealized); PAM $18.84 (-$0.39 unrealized); PRE $17.97 (-$1.13 unrealized); XRN $5.52 (-$0.38 unrealized).
 
-## Forex: down $0.11 (-0.11%)
+## Forex: up $0.08 (+0.08%)
 
-Active day. Opened 2 trades. The office ended down $0.11 (-0.11%) at $99.72. Practice money only.
+Active day. Opened 2 trades. The office ended up $0.08 (+0.08%) at $99.91. Practice money only.
 
 **Key takeaways**
 
-- Account value: $99.83 → $99.72 (-$0.11, -0.11%).
-- Profit / loss since start: -$0.28 on $100.00 money put in.
+- Account value: $99.83 → $99.91 (+$0.08, +0.08%).
+- Profit / loss since start: -$0.09 on $100.00 money put in.
 - Marked the opening range on 7 currency pairs at the London open.
 - Signals: EUR/USD (orders), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (sell), NZD/USD (skip).
 - Opened USD/CHF at 0.85701, controlling $99.00. SELL 99 units: broke below the opening range
 - Opened EUR/USD at 1.08314, controlling $99.65. BUY 92 units: broke above the opening range
-- Open trades: USD/CHF sold 99 units (-$0.09 so far); EUR/USD bought 92 units (-$0.02 so far).
+- Open trades: EUR/USD bought 92 units (+$0.03 so far); USD/CHF sold 99 units (+$0.06 so far).
 
 ## Fxcopy: no runs logged on 2026-12-11.
 

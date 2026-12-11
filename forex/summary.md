@@ -1,16 +1,13 @@
-# Forex office — 2026-12-11 09:20 UTC
+# Forex office — 2026-12-11 09:50 UTC
 
 _OANDA practice account. This office counts only its own trades, starting from $100.00._
 
 | | |
 |---|---|
-| Account value | $99.72 |
+| Account value | $99.91 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$0.28 (-0.28%) |
-| Time-weighted return (ignores when deposits happened) | -0.28% |
-
-## New trades
-- BUY EUR/USD 92 units at 1.08314, stop 1.08072
+| Strategy profit / loss | -$0.09 (-0.09%) |
+| Time-weighted return (ignores when deposits happened) | -0.09% |
 
 ## Today's read on each pair
 
@@ -26,7 +23,7 @@ _OANDA practice account. This office counts only its own trades, starting from $
 
 ## Open trades
 
-- USD/CHF: sold 99 units at 0.85701, safety stop 0.86046, -$0.09 so far
-- EUR/USD: bought 92 units at 1.08314, safety stop 1.08072, -$0.02 so far
+- EUR/USD: bought 92 units at 1.08314, safety stop 1.08072, $0.03 so far
+- USD/CHF: sold 99 units at 0.85701, safety stop 0.86046, $0.06 so far
 
 _No AI is used in the Forex wing._
