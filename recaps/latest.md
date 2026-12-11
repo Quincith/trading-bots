@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 25 times.
+- Scout scanned 0 coins, 26 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 25 times.
+- Scout scanned 0 coins, 26 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,25 +36,25 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $97.02 → $97.34 (+$0.32, +0.33%).
 - Profit / loss since start: -$2.66 on $100.00 money put in.
-- Spotter read 104 insider filings from the SEC and found 20 insider purchases. Watchlist at day end: 104 stocks.
+- Spotter read 108 insider filings from the SEC and found 21 insider purchases. Watchlist at day end: 105 stocks.
 - Top pick: TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD). 30 insiders bought $117,204 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 27 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
 - Holding: GNL $17.26 (-$0.55 unrealized); GPRE $20.08 (+$0.36 unrealized); PAM $18.84 (-$0.39 unrealized); PRE $17.97 (-$1.13 unrealized); XRN $6.10 (+$0.20 unrealized).
 
-## Forex: down $0.23 (-0.23%)
+## Forex: down $0.14 (-0.14%)
 
-Active day. Opened 2 trades. The office ended down $0.23 (-0.23%) at $99.60. Practice money only.
+Active day. Opened 2 trades. The office ended down $0.14 (-0.14%) at $99.69. Practice money only.
 
 **Key takeaways**
 
-- Account value: $99.83 → $99.60 (-$0.23, -0.23%).
-- Profit / loss since start: -$0.40 on $100.00 money put in.
+- Account value: $99.83 → $99.69 (-$0.14, -0.14%).
+- Profit / loss since start: -$0.31 on $100.00 money put in.
 - Marked the opening range on 7 currency pairs at the London open.
 - Signals: EUR/USD (orders), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (sell), NZD/USD (skip).
 - Opened USD/CHF at 0.85701, controlling $99.00. SELL 99 units: broke below the opening range
 - Opened EUR/USD at 1.08314, controlling $99.65. BUY 92 units: broke above the opening range
-- Open trades: EUR/USD bought 92 units (-$0.04 so far); USD/CHF sold 99 units (-$0.18 so far).
+- Open trades: EUR/USD bought 92 units (-$0.01 so far); USD/CHF sold 99 units (-$0.13 so far).
 
 ## Fxcopy: no runs logged on 2026-12-11.
 
