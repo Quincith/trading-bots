@@ -1,11 +1,11 @@
-# Copycat strategy — 2026-12-11 20:21 UTC
+# Copycat strategy — 2026-12-11 20:51 UTC
 
 | | |
 |---|---|
-| Account value | $96.66 |
+| Account value | $96.78 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$3.34 (-3.34%) |
-| Time-weighted return (ignores when deposits happened) | -3.34% |
+| Strategy profit / loss | -$3.22 (-3.22%) |
+| Time-weighted return (ignores when deposits happened) | -3.22% |
 
 **Risk:** Max open positions reached; only managing exits.
 
@@ -22,6 +22,6 @@ Read 25 new SEC filings this run. 113 stocks on the watchlist.
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 3.64 | 2 insiders bought $2,445,836 at about $5.14: Ressler Richard S (CEO & President, Director, 10% owner) $2,444,836; Hall Bjorn (Secretary and CCO) $1,000. |
 
 ## Notes
-- Spotter read 25 new insider filings and found 4 purchases (2 by officers or directors). Watchlist: 113 stocks, 73 big enough to copy.
+- Spotter read 25 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 113 stocks, 73 big enough to copy.
 
 _Copycat uses no AI._
