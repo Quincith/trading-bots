@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 18 times.
+- Scout scanned 0 coins, 19 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 18 times.
+- Scout scanned 0 coins, 19 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -44,15 +44,16 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 ## Forex: flat
 
-Quiet day. No new currency trade. The office ended flat at $99.83. Practice money only.
+Active day. Opened 1 trade. The office ended flat at $99.83. Practice money only.
 
 **Key takeaways**
 
 - Account value: $99.83 → $99.83 (no change).
 - Profit / loss since start: -$0.17 on $100.00 money put in.
-- No opening range marked today (a weekend, a holiday, or the check came too late).
-- No trades.
-- Open trades: none, all cash.
+- Marked the opening range on 7 currency pairs at the London open.
+- Signals: EUR/USD (orders), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (sell), NZD/USD (skip).
+- Opened USD/CHF at 0.85701, controlling $99.00. SELL 99 units: broke below the opening range
+- Open trades: USD/CHF sold 99 units (-$0.02 so far).
 
 ## Fxcopy: no runs logged on 2026-12-11.
 
@@ -64,10 +65,14 @@ Quiet day. No new currency trade. The office ended flat at $99.83. Practice mone
 - **forex**: Trading one country's money for another's, like euros for dollars. The biggest market in the world.
 - **Form 4**: The form insiders must send the SEC within 2 business days of trading their company's stock. It's public.
 - **insider**: A company's own bosses (CEO, CFO and so on) and board members. They know the company best.
+- **leverage**: Controlling more money than you have. 3:1 means $100 controls up to $300. It makes wins and losses bigger.
 - **money put in**: The money you added (deposits) minus any you took out. Profit is measured against this.
 - **opening range**: A pair's highest and lowest price in the first 30 minutes after a big market opens. The Forex office buys if the price breaks above it and sells if it breaks below.
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **selling short**: Betting a price will fall. In forex you can sell a pair first and buy it back later, cheaper if you're right.
+- **stop-loss**: A safety exit. If the price falls to this level, the bots sell to keep the loss small.
+- **units**: How much currency a forex trade controls. 1,000 units (a 'micro lot') of EUR/USD is 1,000 euros, about $1,100.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
