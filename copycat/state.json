@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T11:52:45+00:00",
+  "last_scan": "2026-12-12T12:22:24+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4391,15 +4391,6 @@
     "BHVN": {
       "buys": [
         {
-          "accession": "0002150506-26-000005",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T07:00:13-05:00",
-          "price": 14.2368,
-          "role": "Director",
-          "usd": 2844897.03,
-          "who": "Yetimoglu John"
-        },
-        {
           "accession": "0002150506-26-000007",
           "date": "2026-12-07",
           "filed": "2026-12-08T06:58:25-05:00",
@@ -4419,7 +4410,7 @@
         }
       ],
       "company": "Biohaven Ltd.",
-      "score": 3.26,
+      "score": 3.19,
       "ticker": "BHVN"
     },
     "BKV": {
