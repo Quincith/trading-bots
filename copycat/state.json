@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T13:22:16+00:00",
+  "last_scan": "2026-12-12T13:52:22+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -6311,22 +6311,6 @@
       "company": "Pathfinder Bancorp, Inc.",
       "score": 0.5,
       "ticker": "PBHC"
-    },
-    "PED": {
-      "buys": [
-        {
-          "accession": "0001654954-26-010388",
-          "date": "2026-12-03",
-          "filed": "2026-12-07T08:23:06-05:00",
-          "price": 9.5,
-          "role": "COO, Interim CEO and President",
-          "usd": 19000.0,
-          "who": "DUKES REAGAN TUCK"
-        }
-      ],
-      "company": "PEDEVCO CORP",
-      "score": 0.78,
-      "ticker": "PED"
     },
     "PESI": {
       "buys": [
