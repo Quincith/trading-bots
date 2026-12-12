@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-12 17:22 UTC
+# Copycat strategy — 2026-12-12 17:52 UTC
 
 | | |
 |---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 117 stocks on the watchlist.
 | DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 117 stocks, 75 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 117 stocks, 74 big enough to copy.
 
 _Copycat uses no AI._

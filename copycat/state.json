@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T17:22:34+00:00",
+  "last_scan": "2026-12-12T17:52:41+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -5915,15 +5915,6 @@
     "MPB": {
       "buys": [
         {
-          "accession": "0001557321-26-000008",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T12:44:19-05:00",
-          "price": 32.6998,
-          "role": "Director",
-          "usd": 32699.8,
-          "who": "Noone John E"
-        },
-        {
           "accession": "0001511696-26-000012",
           "date": "2026-12-09",
           "filed": "2026-12-11T09:31:20-05:00",
@@ -5934,7 +5925,7 @@
         }
       ],
       "company": "MID PENN BANCORP INC",
-      "score": 1.56,
+      "score": 0.51,
       "ticker": "MPB"
     },
     "MTDR": {
