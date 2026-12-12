@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T12:52:25+00:00",
+  "last_scan": "2026-12-12T13:22:16+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -6254,22 +6254,6 @@
       "company": "Orion180 Insurance Group Inc.",
       "score": 1.46,
       "ticker": "OIG"
-    },
-    "ONEW": {
-      "buys": [
-        {
-          "accession": "0001772921-26-000061",
-          "date": "2026-12-03",
-          "filed": "2026-12-07T08:09:47-05:00",
-          "price": 8.46,
-          "role": "Executive Chairman, Director, See Remarks, Member of 10% Ownership Group",
-          "usd": 61165.8,
-          "who": "Singleton Philip Austin Jr. & Auburn OWMH, LLLP & Singleton Asset Management, LLC & Singleton Michelle & Philip Singleton Irrevocable Trust, dated December 24, 2015 & Austin Singleton Irrevocable Trust, dated December 30, 2015"
-        }
-      ],
-      "company": "OneWater Marine Inc.",
-      "score": 1.29,
-      "ticker": "ONEW"
     },
     "OTF": {
       "buys": [
