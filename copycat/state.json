@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T23:23:05+00:00",
+  "last_scan": "2026-12-12T23:53:07+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4306,31 +4306,6 @@
       "score": 1.17,
       "ticker": "BG"
     },
-    "BH": {
-      "buys": [
-        {
-          "accession": "0000921895-26-003323",
-          "date": "2026-12-03",
-          "filed": "2026-12-07T18:47:15-05:00",
-          "price": 369.99,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 14799.6,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        },
-        {
-          "accession": "0000921895-26-003323",
-          "date": "2026-12-03",
-          "filed": "2026-12-07T18:47:15-05:00",
-          "price": 1839.86,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 667869.18,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        }
-      ],
-      "company": "Biglari Holdings Inc.",
-      "score": 2.33,
-      "ticker": "BH"
-    },
     "BHRB": {
       "buys": [
         {
@@ -5333,15 +5308,6 @@
     "GAM": {
       "buys": [
         {
-          "accession": "0000040417-26-000059",
-          "date": "2026-12-07",
-          "filed": "2026-12-07T18:48:44-05:00",
-          "price": 21.65,
-          "role": "VP Administration",
-          "usd": 216500.0,
-          "who": "Stark Eugene S"
-        },
-        {
           "accession": "0000040417-26-000060",
           "date": "2026-12-11",
           "filed": "2026-12-11T16:48:47-05:00",
@@ -5352,7 +5318,7 @@
         }
       ],
       "company": "GENERAL AMERICAN INVESTORS CO INC",
-      "score": 2.64,
+      "score": 0.99,
       "ticker": "GAM"
     },
     "GBDC": {
