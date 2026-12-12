@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T16:22:37+00:00",
+  "last_scan": "2026-12-12T16:52:40+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -6104,22 +6104,6 @@
       "company": "Fundrise Real Estate Interval Fund, LLC",
       "score": 6.11,
       "ticker": "NONE"
-    },
-    "NRIM": {
-      "buys": [
-        {
-          "accession": "0002048966-26-000004",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T11:32:13-05:00",
-          "price": 23.096,
-          "role": "Director",
-          "usd": 1085.51,
-          "who": "HEGNA SHAUNA"
-        }
-      ],
-      "company": "NORTHRIM BANCORP INC",
-      "score": 0.0,
-      "ticker": "NRIM"
     },
     "NTB": {
       "buys": [
