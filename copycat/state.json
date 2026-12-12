@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T22:23:03+00:00",
+  "last_scan": "2026-12-12T22:53:07+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -5238,15 +5238,6 @@
     "FRST": {
       "buys": [
         {
-          "accession": "0001193125-26-489947",
-          "date": "2026-12-07",
-          "filed": "2026-12-07T17:50:05-05:00",
-          "price": 13.12,
-          "role": "Director",
-          "usd": 6560.0,
-          "who": "Saunders Jason Brock"
-        },
-        {
           "accession": "0001193125-26-490709",
           "date": "2026-12-08",
           "filed": "2026-12-08T13:17:37-05:00",
@@ -5311,7 +5302,7 @@
         }
       ],
       "company": "Primis Financial Corp.",
-      "score": 2.46,
+      "score": 2.43,
       "ticker": "FRST"
     },
     "FSBC": {
@@ -6572,24 +6563,6 @@
     "TRIN": {
       "buys": [
         {
-          "accession": "0001193125-26-489936",
-          "date": "2026-12-03",
-          "filed": "2026-12-07T17:30:03-05:00",
-          "price": 17.07,
-          "role": "Director",
-          "usd": 3106.74,
-          "who": "Estes Ronald E."
-        },
-        {
-          "accession": "0001193125-26-489936",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T17:30:03-05:00",
-          "price": 17.15,
-          "role": "Director",
-          "usd": 5162.15,
-          "who": "Estes Ronald E."
-        },
-        {
           "accession": "0001193125-26-493471",
           "date": "2026-12-08",
           "filed": "2026-12-10T18:00:04-05:00",
@@ -6609,7 +6582,7 @@
         }
       ],
       "company": "Trinity Capital Inc.",
-      "score": 1.75,
+      "score": 0.87,
       "ticker": "TRIN"
     },
     "TSM": {
