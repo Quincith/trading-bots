@@ -18,7 +18,7 @@
   "day": "2026-12-12",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-12T16:52:40+00:00",
+  "last_scan": "2026-12-12T17:22:34+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4924,22 +4924,6 @@
       "score": 4.57,
       "ticker": "CTRN"
     },
-    "CUBI": {
-      "buys": [
-        {
-          "accession": "0001749894-26-000009",
-          "date": "2026-12-07",
-          "filed": "2026-12-07T12:10:35-05:00",
-          "price": 71.969,
-          "role": "CEO, Director",
-          "usd": 359845.0,
-          "who": "Sidhu Samvir S."
-        }
-      ],
-      "company": "Customers Bancorp, Inc.",
-      "score": 2.06,
-      "ticker": "CUBI"
-    },
     "CVBF": {
       "buys": [
         {
@@ -4971,31 +4955,6 @@
       "company": "Community West Bancshares",
       "score": 0.66,
       "ticker": "CWBC"
-    },
-    "CZNC": {
-      "buys": [
-        {
-          "accession": "0001667211-26-000034",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T12:21:30-05:00",
-          "price": 26.5161,
-          "role": "Director",
-          "usd": 4640.32,
-          "who": "Pellegrino Frank G"
-        },
-        {
-          "accession": "0001870473-26-000036",
-          "date": "2026-12-04",
-          "filed": "2026-12-07T12:18:44-05:00",
-          "price": 26.5161,
-          "role": "Director",
-          "usd": 212.13,
-          "who": "Shattuck Katherine W"
-        }
-      ],
-      "company": "CITIZENS & NORTHERN CORP",
-      "score": 0.75,
-      "ticker": "CZNC"
     },
     "DDS": {
       "buys": [
