@@ -18,7 +18,7 @@
   "day": "2026-12-13",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-13T17:54:22+00:00",
+  "last_scan": "2026-12-13T18:28:29+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4808,22 +4808,6 @@
       "score": 4.57,
       "ticker": "CTRN"
     },
-    "CVBF": {
-      "buys": [
-        {
-          "accession": "0000354647-26-000126",
-          "date": "2026-12-04",
-          "filed": "2026-12-08T13:28:28-05:00",
-          "price": 20.6326,
-          "role": "Director",
-          "usd": 499804.1,
-          "who": "Borba George A Jr"
-        }
-      ],
-      "company": "CVB FINANCIAL CORP",
-      "score": 1.7,
-      "ticker": "CVBF"
-    },
     "CWBC": {
       "buys": [
         {
@@ -5138,15 +5122,6 @@
     "FRST": {
       "buys": [
         {
-          "accession": "0001193125-26-490709",
-          "date": "2026-12-08",
-          "filed": "2026-12-08T13:17:37-05:00",
-          "price": 13.16,
-          "role": "Director",
-          "usd": 6580.0,
-          "who": "Saunders Jason Brock"
-        },
-        {
           "accession": "0001193125-26-491026",
           "date": "2026-12-07",
           "filed": "2026-12-08T16:13:45-05:00",
@@ -5202,7 +5177,7 @@
         }
       ],
       "company": "Primis Financial Corp.",
-      "score": 2.43,
+      "score": 1.64,
       "ticker": "FRST"
     },
     "FSBC": {
