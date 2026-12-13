@@ -18,7 +18,7 @@
   "day": "2026-12-13",
   "day_start_equity": 96.75,
   "halted_reason": null,
-  "last_scan": "2026-12-13T21:54:40+00:00",
+  "last_scan": "2026-12-13T22:24:42+00:00",
   "plans": {
     "GNL": {
       "asset_class": "stocks",
@@ -4494,22 +4494,6 @@
       "score": 1.74,
       "ticker": "CAL"
     },
-    "CBIO": {
-      "buys": [
-        {
-          "accession": "0001104659-26-135620",
-          "date": "2026-12-04",
-          "filed": "2026-12-08T17:00:08-05:00",
-          "price": 22.0,
-          "role": "Director, 10% owner",
-          "usd": 9999990.0,
-          "who": "Fairmount Funds Management LLC & Fairmount Healthcare Fund II L.P. & Kiselak Tomas & Harwin Peter Evan"
-        }
-      ],
-      "company": "CRESCENT BIOPHARMA, INC.",
-      "score": 3.0,
-      "ticker": "CBIO"
-    },
     "CBKM": {
       "buys": [
         {
@@ -4677,24 +4661,6 @@
     "CTRN": {
       "buys": [
         {
-          "accession": "0001104659-26-135638",
-          "date": "2026-12-04",
-          "filed": "2026-12-08T17:23:56-05:00",
-          "price": 36.9,
-          "role": "Director",
-          "usd": 36900.0,
-          "who": "Edwards Pamela J"
-        },
-        {
-          "accession": "0001104659-26-135635",
-          "date": "2026-12-04",
-          "filed": "2026-12-08T17:23:07-05:00",
-          "price": 37.7422,
-          "role": "Director",
-          "usd": 75484.4,
-          "who": "Kvitko Michael S"
-        },
-        {
           "accession": "0001104659-26-135857",
           "date": "2026-12-07",
           "filed": "2026-12-09T12:25:58-05:00",
@@ -4723,7 +4689,7 @@
         }
       ],
       "company": "Citi Trends Inc",
-      "score": 4.57,
+      "score": 2.91,
       "ticker": "CTRN"
     },
     "DEI": {
@@ -6647,22 +6613,6 @@
       "score": 0.5,
       "ticker": "WDC"
     },
-    "WHD": {
-      "buys": [
-        {
-          "accession": "0001628280-26-077956",
-          "date": "2026-12-08",
-          "filed": "2026-12-08T16:56:35-05:00",
-          "price": 61.78,
-          "role": "Director",
-          "usd": 821612.22,
-          "who": "Rosenthal Gary L"
-        }
-      ],
-      "company": "Cactus, Inc.",
-      "score": 1.91,
-      "ticker": "WHD"
-    },
     "WSBK": {
       "buys": [
         {
@@ -6721,22 +6671,6 @@
       "company": "WEYERHAEUSER CO",
       "score": 1.31,
       "ticker": "WY"
-    },
-    "XFLT": {
-      "buys": [
-        {
-          "accession": "0001718133-26-000007",
-          "date": "2026-12-07",
-          "filed": "2026-12-08T17:22:48-05:00",
-          "price": 15.8,
-          "role": "Vice President",
-          "usd": 15800.0,
-          "who": "Spence John Yogi"
-        }
-      ],
-      "company": "XAI Floating Rate & Alternative Income Trust",
-      "score": 0.7,
-      "ticker": "XFLT"
     }
   }
 }
