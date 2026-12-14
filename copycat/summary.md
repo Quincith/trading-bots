@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-14 19:26 UTC
+# Copycat strategy — 2026-12-14 19:56 UTC
 
 | | |
 |---|---|
-| Account value | $98.59 |
+| Account value | $98.73 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.41 (-1.41%) |
-| Time-weighted return (ignores when deposits happened) | -1.41% |
+| Strategy profit / loss | -$1.27 (-1.27%) |
+| Time-weighted return (ignores when deposits happened) | -1.27% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 49 new SEC filings this run. 82 stocks on the watchlist.
+Read 26 new SEC filings this run. 80 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 49 new SEC filings this run. 82 stocks on the watchlist.
 | UEC (URANIUM ENERGY CORP) | 3.4 | 3 insiders bought $252,255 at about $5.10: Adnani Amir (President and CEO, Director) $125,000; Melbye Scott (EXECUTIVE VICE PRESIDENT) $75,255; Man Josephine (Chief Financial Officer) $52,000. |
 
 ## Notes
-- Spotter read 49 new insider filings and found 5 purchases (4 by officers or directors). Watchlist: 82 stocks, 50 big enough to copy.
+- Spotter read 26 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 80 stocks, 50 big enough to copy.
 
 _Copycat uses no AI._

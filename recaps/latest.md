@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 40 times.
+- Scout scanned 0 coins, 41 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 40 times.
+- Scout scanned 0 coins, 41 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.84 (+1.90%)
+## Copycat: up $1.98 (+2.05%)
 
-Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.84 (+1.90%) at $98.59. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.98 (+2.05%) at $98.73. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $98.59 (+$1.84, +1.90%).
-- Profit / loss since start: -$1.41 on $100.00 money put in.
-- Spotter read 405 insider filings from the SEC and found 38 insider purchases. Watchlist at day end: 82 stocks.
+- Account value: $96.75 → $98.73 (+$1.98, +2.05%).
+- Profit / loss since start: -$1.27 on $100.00 money put in.
+- Spotter read 431 insider filings from the SEC and found 38 insider purchases. Watchlist at day end: 80 stocks.
 - Top pick: MTDR (Matador Resources Co). 3 insiders bought $1,000,340 at about $45.48: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Erman Bryan A (President) $23,720.
 - Sent for review: NONE (1x), CLF (1x), MTDR (1x), DEI (1x), UTI (1x), UEC (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The acco
 - Passed on MTDR (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $17.09 of CLF at 9.99. Reason: Copying CLEVELAND-CLIFFS INC. insiders. 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591.
 - Sold PRE for $16.95: the price fell to the safety exit, so the bots sold to keep the loss small. Loss: -$2.16.
-- Holding: CLF $17.60 (+$0.52 unrealized); GNL $17.80 (-$0.01 unrealized); GPRE $20.40 (+$0.68 unrealized); PAM $19.51 (+$0.28 unrealized); XRN $6.34 (+$0.44 unrealized).
+- Holding: CLF $17.58 (+$0.50 unrealized); GNL $17.85 (+$0.04 unrealized); GPRE $20.55 (+$0.83 unrealized); PAM $19.51 (+$0.28 unrealized); XRN $6.29 (+$0.39 unrealized).
 
 ## Forex: flat
 
