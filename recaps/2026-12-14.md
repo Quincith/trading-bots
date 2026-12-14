@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 35 times.
+- Scout scanned 0 coins, 36 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 35 times.
+- Scout scanned 0 coins, 36 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.92 (+1.98%)
+## Copycat: up $1.32 (+1.36%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.92 (+1.98%) at $98.67. Paper money only.
+Active day. The bots closed 1 trade (0 wins, 1 loss). The account ended up $1.32 (+1.36%) at $98.07. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $98.67 (+$1.92, +1.98%).
-- Profit / loss since start: -$1.33 on $100.00 money put in.
-- Spotter read 219 insider filings from the SEC and found 26 insider purchases. Watchlist at day end: 82 stocks.
+- Account value: $96.75 → $98.07 (+$1.32, +1.36%).
+- Profit / loss since start: -$1.93 on $100.00 money put in.
+- Spotter read 254 insider filings from the SEC and found 26 insider purchases. Watchlist at day end: 82 stocks.
 - Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 4 insiders bought $1,669,250 at about $28.11: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
-- No trades.
-- Holding: GNL $17.90 (+$0.09 unrealized); GPRE $20.38 (+$0.66 unrealized); PAM $19.61 (+$0.38 unrealized); PRE $17.33 (-$1.77 unrealized); XRN $6.36 (+$0.46 unrealized).
+- Sold PRE for $16.95: the price fell to the safety exit, so the bots sold to keep the loss small. Loss: -$2.16.
+- Holding: GNL $17.78 (-$0.03 unrealized); GPRE $20.41 (+$0.69 unrealized); PAM $19.48 (+$0.25 unrealized); PRE $16.95 (-$2.15 unrealized); XRN $6.35 (+$0.45 unrealized).
 
 ## Forex: flat
 
@@ -70,5 +70,6 @@ Quiet day. No new currency trade. The office ended flat at $99.20. Practice mone
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **stop-loss**: A safety exit. If the price falls to this level, the bots sell to keep the loss small.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
