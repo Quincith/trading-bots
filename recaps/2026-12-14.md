@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 34 times.
+- Scout scanned 0 coins, 35 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 34 times.
+- Scout scanned 0 coins, 35 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.94 (+2.01%)
+## Copycat: up $1.92 (+1.98%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.94 (+2.01%) at $98.69. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.92 (+1.98%) at $98.67. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $98.69 (+$1.94, +2.01%).
-- Profit / loss since start: -$1.31 on $100.00 money put in.
-- Spotter read 184 insider filings from the SEC and found 26 insider purchases. Watchlist at day end: 83 stocks.
+- Account value: $96.75 → $98.67 (+$1.92, +1.98%).
+- Profit / loss since start: -$1.33 on $100.00 money put in.
+- Spotter read 219 insider filings from the SEC and found 26 insider purchases. Watchlist at day end: 82 stocks.
 - Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 4 insiders bought $1,669,250 at about $28.11: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.93 (+$0.12 unrealized); GPRE $20.55 (+$0.83 unrealized); PAM $19.47 (+$0.24 unrealized); PRE $17.33 (-$1.77 unrealized); XRN $6.31 (+$0.41 unrealized).
+- Holding: GNL $17.90 (+$0.09 unrealized); GPRE $20.38 (+$0.66 unrealized); PAM $19.61 (+$0.38 unrealized); PRE $17.33 (-$1.77 unrealized); XRN $6.36 (+$0.46 unrealized).
 
 ## Forex: flat
 
