@@ -301,3 +301,9 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-07T14:43:04+00:00,LOMA,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-07T14:43:04+00:00,ABTC,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-07T14:43:04+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-14T17:56:20+00:00,NONE,SKIP,0.00,,0.00,Alpaca can't buy part of a share of this stock.
+2026-12-14T17:56:20+00:00,CLF,BUY,1.00,REDUCE,17.09,"Copying CLEVELAND-CLIFFS INC. insiders. 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591."
+2026-12-14T17:56:20+00:00,MTDR,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-14T17:56:20+00:00,DEI,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-14T17:56:20+00:00,UTI,SKIP,0.00,,0.00,Price already up 13% since the insiders bought (limit 10%). Too late to copy.
+2026-12-14T17:56:20+00:00,UEC,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
