@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-14 11:25 UTC
+# Copycat strategy — 2026-12-14 11:55 UTC
 
 | | |
 |---|---|
@@ -11,17 +11,17 @@
 
 ## Insider buys on the watchlist
 
-Read 4 new SEC filings this run. 86 stocks on the watchlist.
+Read 2 new SEC filings this run. 85 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
-| TSM (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD) | 21.79 | 28 insiders bought $109,629 at about $70.14: Wei Che-Chia (Chairman and CEO, Director) $10,942; Mii Yuh-Jier (EVP and Co-COO) $5,190; Chin Yung-Pei (EVP and Co-COO) $5,190 and 25 more. |
 | CLF (CLEVELAND-CLIFFS INC.) | 4.36 | 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591. |
 | NONE (Fundrise Real Estate Interval Fund, LLC) | 4.22 | 3 insiders bought $1,668,750 at about $28.12: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000. |
 | DEI (Douglas Emmett Inc) | 3.55 | 2 insiders bought $1,999,470 at about $9.13: Panzer Kenneth M (President and COO, Director) $999,735; Kaplan Jordan L (Chairman and CEO, Director) $999,735. |
 | MTDR (Matador Resources Co) | 3.55 | 3 insiders bought $358,700 at about $47.86: Ward Susan M (Director) $239,500; Foran Joseph Wm (Chairman and CEO, Director) $95,480; Erman Bryan A (President) $23,720. |
+| UTI (UNIVERSAL TECHNICAL INSTITUTE INC) | 3.51 | 1 insider bought $32,518,082 at about $21.01: Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital, Llc & Coliseum Capital Partners, L.P. & Gray Adam (Director) $32,518,082. |
 
 ## Notes
-- Spotter read 4 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 86 stocks, 56 big enough to copy.
+- Spotter read 2 new insider filings and found 1 purchases (0 by officers or directors). Watchlist: 85 stocks, 55 big enough to copy.
 
 _Copycat uses no AI._
