@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 45 times.
+- Scout scanned 0 coins, 46 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,28 +23,28 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 45 times.
+- Scout scanned 0 coins, 46 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.24 (+1.28%)
+## Copycat: up $1.09 (+1.13%)
 
-Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.24 (+1.28%) at $97.99. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.09 (+1.13%) at $97.84. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $97.99 (+$1.24, +1.28%).
-- Profit / loss since start: -$2.01 on $100.00 money put in.
-- Spotter read 943 insider filings from the SEC and found 93 insider purchases. Watchlist at day end: 86 stocks.
-- Top pick: MTDR (Matador Resources Co). 4 insiders bought $1,039,760 at about $45.41: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 1 more.
+- Account value: $96.75 → $97.84 (+$1.09, +1.13%).
+- Profit / loss since start: -$2.16 on $100.00 money put in.
+- Spotter read 1047 insider filings from the SEC and found 113 insider purchases. Watchlist at day end: 86 stocks.
+- Top pick: MTDR (Matador Resources Co). 3 insiders bought $1,016,040 at about $45.36: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Elsener William Thomas (EVP, Reservoir Engineering) $39,420.
 - Sent for review: NONE (1x), CLF (1x), MTDR (1x), DEI (1x), UTI (1x), UEC (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
 - Passed on NONE (SKIP, 0% confident): Alpaca can't buy part of a share of this stock.
 - Passed on MTDR (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $17.09 of CLF at 9.99. Reason: Copying CLEVELAND-CLIFFS INC. insiders. 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591.
 - Sold PRE for $16.95: the price fell to the safety exit, so the bots sold to keep the loss small. Loss: -$2.16.
-- Holding: CLF $17.70 (+$0.62 unrealized); GNL $17.58 (-$0.23 unrealized); GPRE $20.10 (+$0.38 unrealized); PAM $19.28 (+$0.05 unrealized); XRN $6.40 (+$0.50 unrealized).
+- Holding: CLF $17.55 (+$0.47 unrealized); GNL $17.58 (-$0.23 unrealized); GPRE $20.10 (+$0.38 unrealized); PAM $19.28 (+$0.05 unrealized); XRN $6.40 (+$0.50 unrealized).
 
 ## Forex: flat
 
