@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-14 00:54 UTC
+# Copycat strategy — 2026-12-14 01:24 UTC
 
 | | |
 |---|---|
-| Account value | $96.75 |
+| Account value | $96.92 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$3.25 (-3.25%) |
-| Time-weighted return (ignores when deposits happened) | -3.25% |
+| Strategy profit / loss | -$3.08 (-3.08%) |
+| Time-weighted return (ignores when deposits happened) | -3.08% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 88 stocks on the watchlist.
+Read 0 new SEC filings this run. 87 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 88 stocks on the watchlist.
 | MTDR (Matador Resources Co) | 3.55 | 3 insiders bought $358,700 at about $47.86: Ward Susan M (Director) $239,500; Foran Joseph Wm (Chairman and CEO, Director) $95,480; Erman Bryan A (President) $23,720. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 88 stocks, 57 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 87 stocks, 56 big enough to copy.
 
 _Copycat uses no AI._
