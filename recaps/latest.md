@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.55 (+0.57%)
+## Copycat: up $1.34 (+1.39%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.55 (+0.57%) at $97.30. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $1.34 (+1.39%) at $98.09. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $97.30 (+$0.55, +0.57%).
-- Profit / loss since start: -$2.70 on $100.00 money put in.
-- Spotter read 53 insider filings from the SEC and found 19 insider purchases. Watchlist at day end: 82 stocks.
-- Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 4 insiders bought $1,668,859 at about $28.12: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000 and 1 more.
+- Account value: $96.75 → $98.09 (+$1.34, +1.39%).
+- Profit / loss since start: -$1.91 on $100.00 money put in.
+- Spotter read 68 insider filings from the SEC and found 21 insider purchases. Watchlist at day end: 82 stocks.
+- Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 4 insiders bought $1,669,250 at about $28.11: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000 and 1 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.58 (-$0.23 unrealized); GPRE $20.00 (+$0.28 unrealized); PAM $18.97 (-$0.26 unrealized); PRE $17.64 (-$1.46 unrealized); XRN $6.02 (+$0.12 unrealized).
+- Holding: GNL $17.72 (-$0.09 unrealized); GPRE $20.56 (+$0.84 unrealized); PAM $19.06 (-$0.17 unrealized); PRE $17.52 (-$1.58 unrealized); XRN $6.14 (+$0.24 unrealized).
 
 ## Forex: flat
 
