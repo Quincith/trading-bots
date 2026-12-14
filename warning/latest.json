@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T18:56:26+00:00",
+  "checked": "2026-12-14T21:57:26+00:00",
   "close_day": "2026-12-11",
   "score": 2,
   "level": "CAUTION",
@@ -32,7 +32,7 @@
       "title": "Rate-hike bets",
       "on": false,
       "why": "The 2-year Treasury yield rose 0.5+ points in 3 months.",
-      "reading": "2-year yield 4.78%, +0.13 pts in 3 months"
+      "reading": "2-year yield 4.74%, +0.09 pts in 3 months"
     },
     "breadth": {
       "title": "Few stocks holding up",
