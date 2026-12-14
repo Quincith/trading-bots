@@ -223,3 +223,10 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-11T08:50:15+00:00,USD_CAD,SKIP,,,,"Range 1.43524 to 1.43754 (23.0 pips): too narrow, fees would be over 10% of the risk. Skipped today."
 2026-12-11T08:50:15+00:00,USD_CHF,SELL,,"99 units (controls $99.00), risking $0.36 (0.4% of the account) if the stop is hit; capped at 100% of the account",,
 2026-12-11T08:50:15+00:00,NZD_USD,SKIP,,,,"Range 0.53794 to 0.53896 (10.2 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,EUR_USD,SKIP,,,,"Range 1.07630 to 1.07740 (11.0 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,GBP_USD,SKIP,,,,"Range 1.28910 to 1.29050 (14.0 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,USD_JPY,SKIP,,,,"Range 161.641 to 161.728 (8.7 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,AUD_USD,SKIP,,,,"Range 0.64982 to 0.65062 (8.0 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,USD_CAD,SKIP,,,,"Range 1.43868 to 1.44009 (14.1 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,USD_CHF,SKIP,,,,"Range 0.86370 to 0.86474 (10.4 pips): too narrow, fees would be over 10% of the risk. Skipped today."
+2026-12-14T08:45:59+00:00,NZD_USD,SKIP,,,,"Range 0.53656 to 0.53718 (6.2 pips): too narrow, fees would be over 10% of the risk. Skipped today."
