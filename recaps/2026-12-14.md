@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,28 +23,28 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.39 (+1.44%)
+## Copycat: up $1.63 (+1.68%)
 
-Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.39 (+1.44%) at $98.14. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended up $1.63 (+1.68%) at $98.38. Paper money only.
 
 **Key takeaways**
 
-- Account value: $96.75 → $98.14 (+$1.39, +1.44%).
-- Profit / loss since start: -$1.86 on $100.00 money put in.
-- Spotter read 288 insider filings from the SEC and found 28 insider purchases. Watchlist at day end: 82 stocks.
-- Top pick: NONE (Fundrise Real Estate Interval Fund, LLC). 4 insiders bought $1,669,250 at about $28.11: Lewinsohn Jonathan (Director) $1,518,750; Carvalho Joseph Alexander (Co-Chief Executive Officer, Director) $75,000; Pasternack Benjamin David (Co-Chief Executive Officer) $75,000 and 1 more.
+- Account value: $96.75 → $98.38 (+$1.63, +1.68%).
+- Profit / loss since start: -$1.62 on $100.00 money put in.
+- Spotter read 315 insider filings from the SEC and found 30 insider purchases. Watchlist at day end: 80 stocks.
+- Top pick: MTDR (Matador Resources Co). 3 insiders bought $1,000,340 at about $45.48: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Erman Bryan A (President) $23,720.
 - Sent for review: NONE (1x), CLF (1x), MTDR (1x), DEI (1x), UTI (1x), UEC (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
 - Passed on NONE (SKIP, 0% confident): Alpaca can't buy part of a share of this stock.
 - Passed on MTDR (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $17.09 of CLF at 9.99. Reason: Copying CLEVELAND-CLIFFS INC. insiders. 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591.
 - Sold PRE for $16.95: the price fell to the safety exit, so the bots sold to keep the loss small. Loss: -$2.16.
-- Holding: GNL $17.80 (-$0.01 unrealized); GPRE $20.43 (+$0.71 unrealized); PAM $19.47 (+$0.24 unrealized); XRN $6.42 (+$0.52 unrealized).
+- Holding: CLF $17.13 (+$0.05 unrealized); GNL $17.85 (+$0.04 unrealized); GPRE $20.49 (+$0.77 unrealized); PAM $19.55 (+$0.32 unrealized); XRN $6.41 (+$0.51 unrealized).
 
 ## Forex: flat
 
