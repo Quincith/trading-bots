@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-14 12:55 UTC
+# Copycat strategy — 2026-12-14 13:25 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 10 new SEC filings this run. 84 stocks on the watchlist.
+Read 4 new SEC filings this run. 83 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 10 new SEC filings this run. 84 stocks on the watchlist.
 | UTI (UNIVERSAL TECHNICAL INSTITUTE INC) | 3.51 | 1 insider bought $32,518,082 at about $21.01: Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital, Llc & Coliseum Capital Partners, L.P. & Gray Adam (Director) $32,518,082. |
 
 ## Notes
-- Spotter read 10 new insider filings and found 2 purchases (2 by officers or directors). Watchlist: 84 stocks, 54 big enough to copy.
+- Spotter read 4 new insider filings and found 5 purchases (0 by officers or directors). Watchlist: 83 stocks, 53 big enough to copy.
 
 _Copycat uses no AI._
