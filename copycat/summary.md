@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-14 00:24 UTC
+# Copycat strategy — 2026-12-14 00:54 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 89 stocks on the watchlist.
+Read 0 new SEC filings this run. 88 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 89 stocks on the watchlist.
 | MTDR (Matador Resources Co) | 3.55 | 3 insiders bought $358,700 at about $47.86: Ward Susan M (Director) $239,500; Foran Joseph Wm (Chairman and CEO, Director) $95,480; Erman Bryan A (President) $23,720. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 89 stocks, 58 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 88 stocks, 57 big enough to copy.
 
 _Copycat uses no AI._
