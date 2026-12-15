@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 23 times.
+- Scout scanned 0 coins, 24 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 23 times.
+- Scout scanned 0 coins, 24 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $97.83 → $98.30 (+$0.47, +0.48%).
 - Profit / loss since start: -$1.70 on $100.00 money put in.
-- Spotter read 94 insider filings from the SEC and found 18 insider purchases. Watchlist at day end: 87 stocks.
+- Spotter read 105 insider filings from the SEC and found 20 insider purchases. Watchlist at day end: 87 stocks.
 - Top pick: MTDR (Matador Resources Co). 3 insiders bought $1,016,040 at about $45.36: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Elsener William Thomas (EVP, Reservoir Engineering) $39,420.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
