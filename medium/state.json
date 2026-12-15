@@ -3,10 +3,10 @@
   "day_start_equity": 80.48,
   "halted_reason": null,
   "hunt": {
-    "average": 685.27,
-    "checked": "2026-12-15T04:56:53+00:00",
-    "close": 640.57,
-    "close_day": "2026-12-11",
+    "average": 685.4,
+    "checked": "2026-12-15T05:26:55+00:00",
+    "close": 631.8,
+    "close_day": "2026-12-14",
     "hold": "QLD",
     "in_uptrend": false,
     "signal": "QQQ"
