@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-15 19:58 UTC
+# Copycat strategy — 2026-12-15 20:28 UTC
 
 | | |
 |---|---|
-| Account value | $98.69 |
+| Account value | $98.38 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.31 (-1.31%) |
-| Time-weighted return (ignores when deposits happened) | -1.31% |
+| Strategy profit / loss | -$1.62 (-1.62%) |
+| Time-weighted return (ignores when deposits happened) | -1.62% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 38 new SEC filings this run. 96 stocks on the watchlist.
+Read 38 new SEC filings this run. 97 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 38 new SEC filings this run. 96 stocks on the watchlist.
 | SKYD (Skydance Corp) | 3.4 | 1 insider bought $25,000,023 at about $6.56: Cardinale Gerald J. (Director) $25,000,023. |
 
 ## Notes
-- Spotter read 38 new insider filings and found 5 purchases (5 by officers or directors). Watchlist: 96 stocks, 62 big enough to copy.
+- Spotter read 38 new insider filings and found 6 purchases (2 by officers or directors). Watchlist: 97 stocks, 62 big enough to copy.
 
 _Copycat uses no AI._
