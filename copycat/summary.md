@@ -1,27 +1,27 @@
-# Copycat strategy — 2026-12-15 12:27 UTC
+# Copycat strategy — 2026-12-15 12:57 UTC
 
 | | |
 |---|---|
-| Account value | $98.10 |
+| Account value | $98.09 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.90 (-1.90%) |
-| Time-weighted return (ignores when deposits happened) | -1.90% |
+| Strategy profit / loss | -$1.91 (-1.91%) |
+| Time-weighted return (ignores when deposits happened) | -1.91% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 4 new SEC filings this run. 87 stocks on the watchlist.
+Read 6 new SEC filings this run. 87 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
-| MTDR (Matador Resources Co) | 4.01 | 3 insiders bought $1,016,040 at about $45.36: Foran Joseph Wm (Chairman and CEO, Director) $737,120; Ward Susan M (Director) $239,500; Elsener William Thomas (EVP, Reservoir Engineering) $39,420. |
+| MTDR (Matador Resources Co) | 4.73 | 4 insiders bought $952,975 at about $45.06: Foran Joseph Wm (Chairman and CEO, Director) $641,640; Ward Susan M (Director) $239,500; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 1 more. |
 | LOGC (ContextLogic Holdings Inc.) | 3.61 | 2 insiders bought $2,287,368 at about $14.69: Levy Paul S (Director) $2,025,626; Ward Mark Joseph (President, Director) $261,742. |
 | UTI (UNIVERSAL TECHNICAL INSTITUTE INC) | 3.51 | 1 insider bought $32,518,082 at about $21.01: Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital, Llc & Coliseum Capital Partners, L.P. & Gray Adam (Director) $32,518,082. |
 | SKYD (Skydance Corp) | 3.4 | 1 insider bought $25,000,023 at about $6.56: Cardinale Gerald J. (Director) $25,000,023. |
 | UEC (URANIUM ENERGY CORP) | 3.4 | 3 insiders bought $252,255 at about $5.10: Adnani Amir (President and CEO, Director) $125,000; Melbye Scott (EXECUTIVE VICE PRESIDENT) $75,255; Man Josephine (Chief Financial Officer) $52,000. |
 
 ## Notes
-- Spotter read 4 new insider filings and found 3 purchases (0 by officers or directors). Watchlist: 87 stocks, 55 big enough to copy.
+- Spotter read 6 new insider filings and found 3 purchases (1 by officers or directors). Watchlist: 87 stocks, 55 big enough to copy.
 
 _Copycat uses no AI._
