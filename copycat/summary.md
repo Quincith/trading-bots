@@ -1,27 +1,27 @@
-# Copycat strategy — 2026-12-16 18:29 UTC
+# Copycat strategy — 2026-12-16 21:14 UTC
 
 | | |
 |---|---|
-| Account value | $98.33 |
+| Account value | $98.87 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.67 (-1.67%) |
-| Time-weighted return (ignores when deposits happened) | -1.67% |
+| Strategy profit / loss | -$1.13 (-1.13%) |
+| Time-weighted return (ignores when deposits happened) | -1.13% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 41 new SEC filings this run. 107 stocks on the watchlist.
+Read 300 new SEC filings this run. 105 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
 | MTDR (Matador Resources Co) | 6.24 | 6 insiders bought $985,400 at about $43.71: Foran Joseph Wm (Chairman and CEO, Director) $832,115; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 3 more. |
 | EMYB (Embassy Bancorp, Inc.) | 4.27 | 5 insiders bought $59,564 at about $20.26: Lobach David M Jr (Chairman, President and CEO, Director) $33,226; Yurconic John T (Director) $10,130; Lesavoy Bernard M (Director) $10,130 and 2 more. |
 | RBCAA (REPUBLIC BANCORP INC /KY/) | 4.17 | 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351. |
-| CAPL (CrossAmerica Partners LP) | 3.84 | 4 insiders bought $387,716 at about $15.85: Topper Joseph V. Jr. (Director, 10% owner) $190,073; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
+| CAPL (CrossAmerica Partners LP) | 4.08 | 4 insiders bought $678,014 at about $15.80: Topper Joseph V. Jr. (Director, 10% owner) $480,371; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
 | FLG (FLAGSTAR BANK, NATIONAL ASSOCIATION) | 3.7 | 1 insider bought $50,081,935 at about $9.19: Liberty 77 Capital L.P. & Liberty Strategic Capital (Cen) Holdings, Llc & Liberty 77 Capital Partners L.P. & Liberty Capital L.L.C. & Stm Partners Llc & Mnuchin Steven T (Director, 10% owner) $50,081,935. |
 
 ## Notes
-- Spotter read 41 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 107 stocks, 66 big enough to copy.
+- Spotter read 300 new insider filings and found 39 purchases (20 by officers or directors). Watchlist: 105 stocks, 63 big enough to copy.
 
 _Copycat uses no AI._
