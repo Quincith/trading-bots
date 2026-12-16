@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 26 times.
+- Scout scanned 0 coins, 27 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 26 times.
+- Scout scanned 0 coins, 27 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.09 (+0.09%)
+## Copycat: up $0.67 (+0.68%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.09 (+0.09%) at $98.41. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.67 (+0.68%) at $98.99. Paper money only.
 
 **Key takeaways**
 
-- Account value: $98.32 → $98.41 (+$0.09, +0.09%).
-- Profit / loss since start: -$1.59 on $100.00 money put in.
-- Spotter read 162 insider filings from the SEC and found 26 insider purchases. Watchlist at day end: 108 stocks.
-- Top pick: MTDR (Matador Resources Co). 5 insiders bought $776,680 at about $44.08: Foran Joseph Wm (Chairman and CEO, Director) $641,640; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 2 more.
+- Account value: $98.32 → $98.99 (+$0.67, +0.68%).
+- Profit / loss since start: -$1.01 on $100.00 money put in.
+- Spotter read 175 insider filings from the SEC and found 29 insider purchases. Watchlist at day end: 107 stocks.
+- Top pick: MTDR (Matador Resources Co). 6 insiders bought $985,400 at about $43.71: Foran Joseph Wm (Chairman and CEO, Director) $832,115; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 3 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CLF $17.63 (+$0.55 unrealized); GNL $17.32 (-$0.49 unrealized); GPRE $20.16 (+$0.44 unrealized); PAM $19.82 (+$0.59 unrealized); XRN $6.56 (+$0.66 unrealized).
+- Holding: CLF $17.90 (+$0.82 unrealized); GNL $17.64 (-$0.17 unrealized); GPRE $20.16 (+$0.44 unrealized); PAM $19.82 (+$0.59 unrealized); XRN $6.56 (+$0.66 unrealized).
 
 ## Forex: flat
 
