@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-16 02:28 UTC
+# Copycat strategy — 2026-12-16 02:39 UTC
 
 | | |
 |---|---|
-| Account value | $98.27 |
+| Account value | $98.26 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | -$1.73 (-1.73%) |
-| Time-weighted return (ignores when deposits happened) | -1.73% |
+| Strategy profit / loss | -$1.74 (-1.74%) |
+| Time-weighted return (ignores when deposits happened) | -1.74% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 12 new SEC filings this run. 109 stocks on the watchlist.
+Read 0 new SEC filings this run. 108 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 12 new SEC filings this run. 109 stocks on the watchlist.
 | LOGC (ContextLogic Holdings Inc.) | 3.61 | 2 insiders bought $2,287,368 at about $14.69: Levy Paul S (Director) $2,025,626; Ward Mark Joseph (President, Director) $261,742. |
 
 ## Notes
-- Spotter read 12 new insider filings and found 5 purchases (1 by officers or directors). Watchlist: 109 stocks, 71 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 108 stocks, 70 big enough to copy.
 
 _Copycat uses no AI._

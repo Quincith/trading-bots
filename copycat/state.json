@@ -19,7 +19,7 @@
   "day": "2026-12-16",
   "day_start_equity": 98.32,
   "halted_reason": null,
-  "last_scan": "2026-12-16T02:28:32+00:00",
+  "last_scan": "2026-12-16T02:39:51+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -5246,31 +5246,6 @@
       "company": "Industrial Logistics Properties Trust",
       "score": 1.95,
       "ticker": "ILPT"
-    },
-    "LAB": {
-      "buys": [
-        {
-          "accession": "0000919574-26-008421",
-          "date": "2026-12-08",
-          "filed": "2026-12-10T21:30:16-05:00",
-          "price": 22.3364,
-          "role": "Director, 10% owner",
-          "usd": 558410.0,
-          "who": "Casdin Partners Master Fund, L.P. & Casdin Eli & Casdin Capital, LLC & Casdin Partners GP, LLC & Casdin Private Growth Equity Fund II, L.P. & Casdin Private Growth Equity Fund II GP, LLC & Casdin Private Growth Equity Fund, L.P. & CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC"
-        },
-        {
-          "accession": "0000919574-26-008421",
-          "date": "2026-12-09",
-          "filed": "2026-12-10T21:30:16-05:00",
-          "price": 27.1343,
-          "role": "Director, 10% owner",
-          "usd": 271343.0,
-          "who": "Casdin Partners Master Fund, L.P. & Casdin Eli & Casdin Capital, LLC & Casdin Partners GP, LLC & Casdin Private Growth Equity Fund II, L.P. & Casdin Private Growth Equity Fund II GP, LLC & Casdin Private Growth Equity Fund, L.P. & CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC"
-        }
-      ],
-      "company": "STANDARD BIOTOOLS INC.",
-      "score": 1.92,
-      "ticker": "LAB"
     },
     "LADR": {
       "buys": [
