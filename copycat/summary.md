@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-17 22:45 UTC
+# Copycat strategy — 2026-12-17 23:15 UTC
 
 | | |
 |---|---|
-| Account value | $102.81 |
+| Account value | $102.83 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $2.81 (+2.81%) |
-| Time-weighted return (ignores when deposits happened) | +2.81% |
+| Strategy profit / loss | $2.83 (+2.83%) |
+| Time-weighted return (ignores when deposits happened) | +2.83% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 85 new SEC filings this run. 128 stocks on the watchlist.
+Read 70 new SEC filings this run. 129 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 85 new SEC filings this run. 128 stocks on the watchlist.
 | FISI (FINANCIAL INSTITUTIONS INC) | 3.88 | 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more. |
 
 ## Notes
-- Spotter read 85 new insider filings and found 10 purchases (6 by officers or directors). Watchlist: 128 stocks, 80 big enough to copy.
+- Spotter read 70 new insider filings and found 10 purchases (1 by officers or directors). Watchlist: 129 stocks, 81 big enough to copy.
 
 _Copycat uses no AI._
