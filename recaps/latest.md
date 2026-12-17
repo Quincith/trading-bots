@@ -1,4 +1,4 @@
-# Daily recap: Wednesday, December 16, 2026
+# Daily recap: Thursday, December 17, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 46 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 46 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.62 (+0.63%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.62 (+0.63%) at $98.94. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $98.95. Paper money only.
 
 **Key takeaways**
 
-- Account value: $98.32 → $98.94 (+$0.62, +0.63%).
-- Profit / loss since start: -$1.06 on $100.00 money put in.
-- Spotter read 1321 insider filings from the SEC and found 151 insider purchases. Watchlist at day end: 111 stocks.
+- Account value: $98.95 → $98.95 (no change).
+- Profit / loss since start: -$1.05 on $100.00 money put in.
+- Spotter read 30 insider filings from the SEC and found 7 insider purchases. Watchlist at day end: 112 stocks.
 - Top pick: MTDR (Matador Resources Co). 6 insiders bought $985,400 at about $43.71: Foran Joseph Wm (Chairman and CEO, Director) $832,115; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 3 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CLF $18.43 (+$1.35 unrealized); GNL $17.29 (-$0.52 unrealized); GPRE $20.19 (+$0.47 unrealized); PAM $19.64 (+$0.41 unrealized); XRN $6.47 (+$0.57 unrealized).
+- Holding: CLF $18.45 (+$1.37 unrealized); GNL $17.29 (-$0.52 unrealized); GPRE $20.19 (+$0.47 unrealized); PAM $19.64 (+$0.41 unrealized); XRN $6.47 (+$0.57 unrealized).
 
 ## Forex: flat
 
@@ -50,12 +50,11 @@ Quiet day. No new currency trade. The office ended flat at $99.20. Practice mone
 
 - Account value: $99.20 → $99.20 (no change).
 - Profit / loss since start: -$0.80 on $100.00 money put in.
-- Marked the opening range on 7 currency pairs at the London open.
-- Signals: EUR/USD (skip), GBP/USD (skip), USD/JPY (skip), AUD/USD (skip), USD/CAD (skip), USD/CHF (skip), NZD/USD (skip).
+- No opening range marked today (a weekend, a holiday, or the check came too late).
 - No trades.
 - Open trades: none, all cash.
 
-## Fxcopy: no runs logged on 2026-12-16.
+## Fxcopy: no runs logged on 2026-12-17.
 
 ## Words to know
 
