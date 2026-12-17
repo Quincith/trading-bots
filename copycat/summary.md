@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-17 20:47 UTC
+# Copycat strategy — 2026-12-17 21:15 UTC
 
 | | |
 |---|---|
-| Account value | $102.03 |
+| Account value | $102.50 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $2.03 (+2.03%) |
-| Time-weighted return (ignores when deposits happened) | +2.03% |
+| Strategy profit / loss | $2.50 (+2.50%) |
+| Time-weighted return (ignores when deposits happened) | +2.50% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 4 new SEC filings this run. 121 stocks on the watchlist.
+Read 153 new SEC filings this run. 122 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -19,9 +19,9 @@ Read 4 new SEC filings this run. 121 stocks on the watchlist.
 | EMYB (Embassy Bancorp, Inc.) | 4.27 | 5 insiders bought $59,564 at about $20.26: Lobach David M Jr (Chairman, President and CEO, Director) $33,226; Yurconic John T (Director) $10,130; Lesavoy Bernard M (Director) $10,130 and 2 more. |
 | RBCAA (REPUBLIC BANCORP INC /KY/) | 4.17 | 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351. |
 | CAPL (CrossAmerica Partners LP) | 4.08 | 4 insiders bought $678,014 at about $15.80: Topper Joseph V. Jr. (Director, 10% owner) $480,371; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
-| LOGC (ContextLogic Holdings Inc.) | 3.76 | 2 insiders bought $3,255,177 at about $14.72: Levy Paul S (Director) $2,993,435; Ward Mark Joseph (President, Director) $261,742. |
+| FISI (FINANCIAL INSTITUTIONS INC) | 3.88 | 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more. |
 
 ## Notes
-- Spotter read 4 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 121 stocks, 75 big enough to copy.
+- Spotter read 153 new insider filings and found 16 purchases (7 by officers or directors). Watchlist: 122 stocks, 76 big enough to copy.
 
 _Copycat uses no AI._
