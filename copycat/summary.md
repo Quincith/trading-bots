@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-17 01:14 UTC
+# Copycat strategy — 2026-12-17 01:44 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 29 new SEC filings this run. 113 stocks on the watchlist.
+Read 22 new SEC filings this run. 113 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 29 new SEC filings this run. 113 stocks on the watchlist.
 | LOGC (ContextLogic Holdings Inc.) | 3.76 | 2 insiders bought $3,255,177 at about $14.72: Levy Paul S (Director) $2,993,435; Ward Mark Joseph (President, Director) $261,742. |
 
 ## Notes
-- Spotter read 29 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 113 stocks, 71 big enough to copy.
+- Spotter read 22 new insider filings and found 1 purchases (1 by officers or directors). Watchlist: 113 stocks, 72 big enough to copy.
 
 _Copycat uses no AI._
