@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-18 23:18 UTC
+# Copycat strategy — 2026-12-18 23:48 UTC
 
 | | |
 |---|---|
-| Account value | $103.12 |
+| Account value | $102.96 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $3.12 (+3.12%) |
-| Time-weighted return (ignores when deposits happened) | +3.12% |
+| Strategy profit / loss | $2.96 (+2.96%) |
+| Time-weighted return (ignores when deposits happened) | +2.96% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 34 new SEC filings this run. 139 stocks on the watchlist.
+Read 32 new SEC filings this run. 140 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 34 new SEC filings this run. 139 stocks on the watchlist.
 | CAPL (CrossAmerica Partners LP) | 4.08 | 4 insiders bought $678,014 at about $15.80: Topper Joseph V. Jr. (Director, 10% owner) $480,371; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
 
 ## Notes
-- Spotter read 34 new insider filings and found 6 purchases (0 by officers or directors). Watchlist: 139 stocks, 86 big enough to copy.
+- Spotter read 32 new insider filings and found 2 purchases (1 by officers or directors). Watchlist: 140 stocks, 86 big enough to copy.
 
 _Copycat uses no AI._
