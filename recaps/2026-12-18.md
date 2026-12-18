@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.60 (+0.58%)
+## Copycat: up $0.74 (+0.72%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.60 (+0.58%) at $103.43. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.74 (+0.72%) at $103.57. Paper money only.
 
 **Key takeaways**
 
-- Account value: $102.83 → $103.43 (+$0.60, +0.58%).
-- Profit / loss since start: +$3.43 on $100.00 money put in.
-- Spotter read 601 insider filings from the SEC and found 44 insider purchases. Watchlist at day end: 133 stocks.
+- Account value: $102.83 → $103.57 (+$0.74, +0.72%).
+- Profit / loss since start: +$3.57 on $100.00 money put in.
+- Spotter read 673 insider filings from the SEC and found 46 insider purchases. Watchlist at day end: 133 stocks.
 - Top pick: MTDR (Matador Resources Co). 6 insiders bought $985,400 at about $43.71: Foran Joseph Wm (Chairman and CEO, Director) $832,115; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 3 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CLF $19.76 (+$2.68 unrealized); GNL $17.82 (+$0.01 unrealized); GPRE $21.34 (+$1.62 unrealized); PAM $20.99 (+$1.76 unrealized); XRN $6.59 (+$0.69 unrealized).
+- Holding: CLF $20.17 (+$3.09 unrealized); GNL $17.72 (-$0.09 unrealized); GPRE $21.27 (+$1.55 unrealized); PAM $20.94 (+$1.71 unrealized); XRN $6.55 (+$0.65 unrealized).
 
 ## Forex: flat
 
