@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-17 23:45 UTC
+# Copycat strategy — 2026-12-18 00:16 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 41 new SEC filings this run. 129 stocks on the watchlist.
+Read 35 new SEC filings this run. 129 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 41 new SEC filings this run. 129 stocks on the watchlist.
 | FISI (FINANCIAL INSTITUTIONS INC) | 3.88 | 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more. |
 
 ## Notes
-- Spotter read 41 new insider filings and found 7 purchases (2 by officers or directors). Watchlist: 129 stocks, 81 big enough to copy.
+- Spotter read 35 new insider filings and found 8 purchases (0 by officers or directors). Watchlist: 129 stocks, 81 big enough to copy.
 
 _Copycat uses no AI._
