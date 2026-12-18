@@ -1,27 +1,27 @@
-# Copycat strategy — 2026-12-18 11:47 UTC
+# Copycat strategy — 2026-12-18 12:17 UTC
 
 | | |
 |---|---|
-| Account value | $102.24 |
+| Account value | $102.58 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $2.24 (+2.24%) |
-| Time-weighted return (ignores when deposits happened) | +2.24% |
+| Strategy profit / loss | $2.58 (+2.58%) |
+| Time-weighted return (ignores when deposits happened) | +2.58% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 14 new SEC filings this run. 130 stocks on the watchlist.
+Read 24 new SEC filings this run. 131 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
 | MTDR (Matador Resources Co) | 6.24 | 6 insiders bought $985,400 at about $43.71: Foran Joseph Wm (Chairman and CEO, Director) $832,115; Appel Shelley F (Director) $43,903; Elsener William Thomas (EVP, Reservoir Engineering) $39,420 and 3 more. |
 | EMYB (Embassy Bancorp, Inc.) | 4.27 | 5 insiders bought $59,564 at about $20.26: Lobach David M Jr (Chairman, President and CEO, Director) $33,226; Yurconic John T (Director) $10,130; Lesavoy Bernard M (Director) $10,130 and 2 more. |
 | RBCAA (REPUBLIC BANCORP INC /KY/) | 4.17 | 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351. |
+| SPTX (Seaport Therapeutics, Inc.) | 4.15 | 4 insiders bought $799,956 at about $18.00: Peterson Sandra E (Director) $299,988; Hombach Robert J. (Director) $249,984; Gladstein Lana (General Counsel) $199,998 and 1 more. |
 | CAPL (CrossAmerica Partners LP) | 4.08 | 4 insiders bought $678,014 at about $15.80: Topper Joseph V. Jr. (Director, 10% owner) $480,371; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
-| FISI (FINANCIAL INSTITUTIONS INC) | 3.88 | 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more. |
 
 ## Notes
-- Spotter read 14 new insider filings and found 2 purchases (0 by officers or directors). Watchlist: 130 stocks, 82 big enough to copy.
+- Spotter read 24 new insider filings and found 5 purchases (4 by officers or directors). Watchlist: 131 stocks, 83 big enough to copy.
 
 _Copycat uses no AI._
