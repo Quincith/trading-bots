@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T14:49:36+00:00",
+  "last_scan": "2026-12-19T15:19:49+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4281,22 +4281,6 @@
       "company": "Azenta, Inc.",
       "score": 0.93,
       "ticker": "AZTA"
-    },
-    "BBDC": {
-      "buys": [
-        {
-          "accession": "0001225208-26-009652",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T10:10:07-05:00",
-          "price": 7.85,
-          "role": "Director",
-          "usd": 248107.1,
-          "who": "Mulhern Mark F"
-        }
-      ],
-      "company": "Barings BDC, Inc.",
-      "score": 1.39,
-      "ticker": "BBDC"
     },
     "BBT": {
       "buys": [
