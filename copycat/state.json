@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T19:49:58+00:00",
+  "last_scan": "2026-12-19T20:20:00+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6518,42 +6518,6 @@
     "NWFL": {
       "buys": [
         {
-          "accession": "0001193125-26-495838",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T15:14:21-05:00",
-          "price": 31.9,
-          "role": "Director",
-          "usd": 80930.3,
-          "who": "Carroll Joseph W"
-        },
-        {
-          "accession": "0001193125-26-495838",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T15:14:21-05:00",
-          "price": 31.81,
-          "role": "Director",
-          "usd": 15905.0,
-          "who": "Carroll Joseph W"
-        },
-        {
-          "accession": "0001193125-26-495838",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T15:14:21-05:00",
-          "price": 31.71,
-          "role": "Director",
-          "usd": 14681.73,
-          "who": "Carroll Joseph W"
-        },
-        {
-          "accession": "0001193125-26-495838",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T15:14:21-05:00",
-          "price": 31.71,
-          "role": "Director",
-          "usd": 15855.0,
-          "who": "Carroll Joseph W"
-        },
-        {
           "accession": "0001193125-26-500974",
           "date": "2026-12-15",
           "filed": "2026-12-17T14:13:28-05:00",
@@ -6645,7 +6609,7 @@
         }
       ],
       "company": "NORWOOD FINANCIAL CORP",
-      "score": 1.94,
+      "score": 0.42,
       "ticker": "NWFL"
     },
     "NXGL": {
@@ -6821,19 +6785,10 @@
           "role": "President & CEO, Director",
           "usd": 14450.0,
           "who": "PANTILIONE VITO S"
-        },
-        {
-          "accession": "0001437749-26-039682",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T15:16:26-05:00",
-          "price": 29.05,
-          "role": "Chief Lending Officer",
-          "usd": 7262.5,
-          "who": "Pantilione Nicholas J"
         }
       ],
       "company": "PARKE BANCORP, INC.",
-      "score": 1.59,
+      "score": 0.66,
       "ticker": "PKBK"
     },
     "PPG": {
