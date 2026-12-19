@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T12:19:45+00:00",
+  "last_scan": "2026-12-19T12:49:34+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6289,24 +6289,6 @@
     "MTDR": {
       "buys": [
         {
-          "accession": "0001540655-26-000045",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T07:45:38-05:00",
-          "price": 47.28,
-          "role": "Chairman and CEO, Director",
-          "usd": 118200.0,
-          "who": "Foran Joseph Wm"
-        },
-        {
-          "accession": "0001540655-26-000045",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T07:45:38-05:00",
-          "price": 43.62,
-          "role": "Chairman and CEO, Director",
-          "usd": 523440.0,
-          "who": "Foran Joseph Wm"
-        },
-        {
           "accession": "0001934692-26-000010",
           "date": "2026-12-11",
           "filed": "2026-12-14T16:15:30-05:00",
@@ -6398,7 +6380,7 @@
         }
       ],
       "company": "Matador Resources Co",
-      "score": 6.24,
+      "score": 5.79,
       "ticker": "MTDR"
     },
     "MYE": {
