@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T17:55:18+00:00",
+  "last_scan": "2026-12-19T18:19:59+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4282,22 +4282,6 @@
       "score": 0.93,
       "ticker": "AZTA"
     },
-    "BBT": {
-      "buys": [
-        {
-          "accession": "0001628280-26-078814",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T13:06:06-05:00",
-          "price": 27.55,
-          "role": "Director",
-          "usd": 27550.0,
-          "who": "NOWAK BOGDAN"
-        }
-      ],
-      "company": "Beacon Financial Corp",
-      "score": 0.44,
-      "ticker": "BBT"
-    },
     "BG": {
       "buys": [
         {
@@ -7810,15 +7794,6 @@
     "USCB": {
       "buys": [
         {
-          "accession": "0001437749-26-039656",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T13:16:39-05:00",
-          "price": 17.87,
-          "role": "Director, 10% owner",
-          "usd": 17870.0,
-          "who": "Feinglass Howard & Priam Capital Fund II, L.P. & Priam Capital Associates II LLC"
-        },
-        {
           "accession": "0001437749-26-040019",
           "date": "2026-12-16",
           "filed": "2026-12-16T15:13:59-05:00",
@@ -7829,7 +7804,7 @@
         }
       ],
       "company": "USCB FINANCIAL HOLDINGS, INC.",
-      "score": 1.25,
+      "score": 0.14,
       "ticker": "USCB"
     },
     "VOGX": {
