@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T18:19:59+00:00",
+  "last_scan": "2026-12-19T18:49:55+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4869,15 +4869,6 @@
     "CWBC": {
       "buys": [
         {
-          "accession": "0001628280-26-078846",
-          "date": "2026-12-14",
-          "filed": "2026-12-14T13:49:01-05:00",
-          "price": 21.9,
-          "role": "Director",
-          "usd": 43800.0,
-          "who": "BARTLEIN ROBERT"
-        },
-        {
           "accession": "0001628280-26-079388",
           "date": "2026-12-15",
           "filed": "2026-12-15T18:13:28-05:00",
@@ -4888,7 +4879,7 @@
         }
       ],
       "company": "Community West Bancshares",
-      "score": 0.81,
+      "score": 0.33,
       "ticker": "CWBC"
     },
     "DAKT": {
@@ -7110,22 +7101,6 @@
       "company": "Seven Hills Realty Trust",
       "score": 1.7,
       "ticker": "SEVN"
-    },
-    "SKYD": {
-      "buys": [
-        {
-          "accession": "0000895345-26-000521",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T13:33:45-05:00",
-          "price": 6.9605,
-          "role": "Director",
-          "usd": 4161592.46,
-          "who": "Cardinale Gerald J."
-        }
-      ],
-      "company": "Skydance Corp",
-      "score": 2.62,
-      "ticker": "SKYD"
     },
     "SMBK": {
       "buys": [
