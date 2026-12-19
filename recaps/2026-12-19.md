@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 48 times.
+- Scout scanned 0 coins, 49 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $102.96 → $103.15 (+$0.19, +0.18%).
 - Profit / loss since start: +$3.15 on $100.00 money put in.
-- Spotter read 74 insider filings from the SEC and found 20 insider purchases. Watchlist at day end: 130 stocks.
+- Spotter read 74 insider filings from the SEC and found 20 insider purchases. Watchlist at day end: 127 stocks.
 - Top pick: MTDR (Matador Resources Co). 5 insiders bought $304,340 at about $42.59: Foran Joseph Wm (Chairman and CEO, Director) $190,475; Appel Shelley F (Director) $43,903; Stetson Glenn W (EVP and COO) $32,415 and 2 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
