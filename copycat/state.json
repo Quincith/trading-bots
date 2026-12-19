@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T20:20:00+00:00",
+  "last_scan": "2026-12-19T20:50:29+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6774,22 +6774,6 @@
       "company": "PhenixFIN Corp",
       "score": 1.79,
       "ticker": "PFX"
-    },
-    "PKBK": {
-      "buys": [
-        {
-          "accession": "0001437749-26-039685",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T15:22:50-05:00",
-          "price": 28.9,
-          "role": "President & CEO, Director",
-          "usd": 14450.0,
-          "who": "PANTILIONE VITO S"
-        }
-      ],
-      "company": "PARKE BANCORP, INC.",
-      "score": 0.66,
-      "ticker": "PKBK"
     },
     "PPG": {
       "buys": [
