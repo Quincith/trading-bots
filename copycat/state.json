@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T21:50:34+00:00",
+  "last_scan": "2026-12-19T22:20:32+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4355,31 +4355,6 @@
       "score": 2.6,
       "ticker": "BRSL"
     },
-    "BSM": {
-      "buys": [
-        {
-          "accession": "0001319960-26-000018",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T17:00:42-05:00",
-          "price": 13.4474,
-          "role": "Executive Chairman, Director",
-          "usd": 470659.0,
-          "who": "Carter Thomas L Jr"
-        },
-        {
-          "accession": "0001319960-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T17:00:42-05:00",
-          "price": 13.1159,
-          "role": "Executive Chairman, Director",
-          "usd": 275433.9,
-          "who": "Carter Thomas L Jr"
-        }
-      ],
-      "company": "Black Stone Minerals, L.P.",
-      "score": 2.37,
-      "ticker": "BSM"
-    },
     "BUSE": {
       "buys": [
         {
@@ -4610,31 +4585,6 @@
       "company": "Celanese Corp",
       "score": 2.49,
       "ticker": "CE"
-    },
-    "CECO": {
-      "buys": [
-        {
-          "accession": "0001193125-26-496191",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T17:07:54-05:00",
-          "price": 53.5488,
-          "role": "Director",
-          "usd": 53548.8,
-          "who": "Mannarino Claudio A"
-        },
-        {
-          "accession": "0001193125-26-496182",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T17:05:32-05:00",
-          "price": 54.6826,
-          "role": "Director",
-          "usd": 546826.0,
-          "who": "WALLMAN RICHARD F"
-        }
-      ],
-      "company": "CECO ENVIRONMENTAL CORP",
-      "score": 2.53,
-      "ticker": "CECO"
     },
     "CHMG": {
       "buys": [
@@ -5850,31 +5800,6 @@
       "score": 2.79,
       "ticker": "LOVE"
     },
-    "LRN": {
-      "buys": [
-        {
-          "accession": "0001567675-26-000009",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T17:14:26-05:00",
-          "price": 82.2,
-          "role": "Director",
-          "usd": 493200.0,
-          "who": "Shepherd Brian A."
-        },
-        {
-          "accession": "0001567675-26-000009",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T17:14:26-05:00",
-          "price": 80.9,
-          "role": "Director",
-          "usd": 121350.0,
-          "who": "Shepherd Brian A."
-        }
-      ],
-      "company": "Stride, Inc.",
-      "score": 1.79,
-      "ticker": "LRN"
-    },
     "LYCA": {
       "buys": [
         {
@@ -6130,24 +6055,6 @@
     "NBBK": {
       "buys": [
         {
-          "accession": "0001104659-26-137012",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T17:20:02-05:00",
-          "price": 20.41,
-          "role": "EVP, Dir Spec. Bank. Ctr.",
-          "usd": 14287.0,
-          "who": "EVANGELISTA PAUL A"
-        },
-        {
-          "accession": "0001104659-26-137012",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T17:20:02-05:00",
-          "price": 20.12,
-          "role": "EVP, Dir Spec. Bank. Ctr.",
-          "usd": 10060.0,
-          "who": "EVANGELISTA PAUL A"
-        },
-        {
           "accession": "0001104659-26-137955",
           "date": "2026-12-16",
           "filed": "2026-12-16T17:58:50-05:00",
@@ -6167,7 +6074,7 @@
         }
       ],
       "company": "NB Bancorp, Inc.",
-      "score": 2.69,
+      "score": 1.65,
       "ticker": "NBBK"
     },
     "NKSH": {
