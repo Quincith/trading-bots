@@ -19,7 +19,7 @@
   "day": "2026-12-19",
   "day_start_equity": 102.96,
   "halted_reason": null,
-  "last_scan": "2026-12-19T21:15:05+00:00",
+  "last_scan": "2026-12-19T21:20:39+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4636,22 +4636,6 @@
       "score": 2.53,
       "ticker": "CECO"
     },
-    "CELC": {
-      "buys": [
-        {
-          "accession": "0001202335-26-000009",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T16:16:25-05:00",
-          "price": 66.9302,
-          "role": "Director",
-          "usd": 84999.97,
-          "who": "GRYSKA DAVID W"
-        }
-      ],
-      "company": "Celcuity Inc.",
-      "score": 0.93,
-      "ticker": "CELC"
-    },
     "CHMG": {
       "buys": [
         {
@@ -5725,67 +5709,6 @@
       "score": 0.62,
       "ticker": "LEE"
     },
-    "LFT": {
-      "buys": [
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.21,
-          "role": "Director",
-          "usd": 1321.0,
-          "who": "Keenan Walter C"
-        },
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.2,
-          "role": "Director",
-          "usd": 1333.2,
-          "who": "Keenan Walter C"
-        },
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.17,
-          "role": "Director",
-          "usd": 13170.0,
-          "who": "Keenan Walter C"
-        },
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.21,
-          "role": "Director",
-          "usd": 1307.79,
-          "who": "Keenan Walter C"
-        },
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.24,
-          "role": "Director",
-          "usd": 5825.6,
-          "who": "Keenan Walter C"
-        },
-        {
-          "accession": "0001640309-26-000018",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:13-05:00",
-          "price": 13.09,
-          "role": "Director",
-          "usd": 261.8,
-          "who": "Keenan Walter C"
-        }
-      ],
-      "company": "Lument Finance Trust, Inc.",
-      "score": 0.37,
-      "ticker": "LFT"
-    },
     "LIF": {
       "buys": [
         {
@@ -6164,15 +6087,6 @@
     "MTDR": {
       "buys": [
         {
-          "accession": "0001934692-26-000010",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T16:15:30-05:00",
-          "price": 43.8,
-          "role": "EVP, Reservoir Engineering",
-          "usd": 39420.0,
-          "who": "Elsener William Thomas"
-        },
-        {
           "accession": "0002020289-26-000011",
           "date": "2026-12-11",
           "filed": "2026-12-15T07:35:57-05:00",
@@ -6255,7 +6169,7 @@
         }
       ],
       "company": "Matador Resources Co",
-      "score": 5.79,
+      "score": 4.98,
       "ticker": "MTDR"
     },
     "MYE": {
