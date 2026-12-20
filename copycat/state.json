@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T01:50:39+00:00",
+  "last_scan": "2026-12-20T02:21:02+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6071,15 +6071,6 @@
     "NMM": {
       "buys": [
         {
-          "accession": "0001193125-26-496528",
-          "date": "2026-12-10",
-          "filed": "2026-12-14T21:15:03-05:00",
-          "price": 86.7162,
-          "role": "See Remarks, Director, 10% owner",
-          "usd": 1481286.13,
-          "who": "Frangou Angeliki"
-        },
-        {
           "accession": "0001193125-26-498098",
           "date": "2026-12-11",
           "filed": "2026-12-15T21:15:04-05:00",
@@ -6108,7 +6099,7 @@
         }
       ],
       "company": "Navios Maritime Partners L.P.",
-      "score": 2.7,
+      "score": 2.55,
       "ticker": "NMM"
     },
     "NPB": {
