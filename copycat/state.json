@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T17:22:15+00:00",
+  "last_scan": "2026-12-20T17:52:21+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4650,31 +4650,6 @@
       "score": 0.0,
       "ticker": "CMDB"
     },
-    "COFS": {
-      "buys": [
-        {
-          "accession": "0001140361-26-048128",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T12:24:06-05:00",
-          "price": 32.12,
-          "role": "Director",
-          "usd": 74357.8,
-          "who": "Burrough Eric E"
-        },
-        {
-          "accession": "0001140361-26-048128",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T12:24:06-05:00",
-          "price": 32.14,
-          "role": "Director",
-          "usd": 86295.9,
-          "who": "Burrough Eric E"
-        }
-      ],
-      "company": "CHOICEONE FINANCIAL SERVICES INC",
-      "score": 1.21,
-      "ticker": "COFS"
-    },
     "CRGY": {
       "buys": [
         {
@@ -5960,15 +5935,6 @@
     "NTB": {
       "buys": [
         {
-          "accession": "0001653242-26-000189",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T12:22:57-05:00",
-          "price": 51.0,
-          "role": "Director",
-          "usd": 102000.0,
-          "who": "Lynch Mark T"
-        },
-        {
           "accession": "0001653242-26-000190",
           "date": "2026-12-15",
           "filed": "2026-12-17T10:46:25-05:00",
@@ -5979,7 +5945,7 @@
         }
       ],
       "company": "Bank of N.T. Butterfield & Son Ltd",
-      "score": 1.21,
+      "score": 0.77,
       "ticker": "NTB"
     },
     "NTRS": {
