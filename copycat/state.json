@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T19:52:32+00:00",
+  "last_scan": "2026-12-20T20:05:15+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4526,22 +4526,6 @@
       "company": "Celanese Corp",
       "score": 2.49,
       "ticker": "CE"
-    },
-    "CHMG": {
-      "buys": [
-        {
-          "accession": "0001732485-26-000006",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T15:02:52-05:00",
-          "price": 69.9952,
-          "role": "Director",
-          "usd": 63975.61,
-          "who": "STREETER JEFFREY B"
-        }
-      ],
-      "company": "CHEMUNG FINANCIAL CORP",
-      "score": 0.81,
-      "ticker": "CHMG"
     },
     "CIEN": {
       "buys": [

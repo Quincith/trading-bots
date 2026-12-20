@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-20 19:52 UTC
+# Copycat strategy — 2026-12-20 20:05 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 111 stocks on the watchlist.
+Read 0 new SEC filings this run. 110 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 111 stocks on the watchlist.
 | FLG (FLAGSTAR BANK, NATIONAL ASSOCIATION) | 3.7 | 1 insider bought $50,081,935 at about $9.19: Liberty 77 Capital L.P. & Liberty Strategic Capital (Cen) Holdings, Llc & Liberty 77 Capital Partners L.P. & Liberty Capital L.L.C. & Stm Partners Llc & Mnuchin Steven T (Director, 10% owner) $50,081,935. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 111 stocks, 67 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 110 stocks, 66 big enough to copy.
 
 _Copycat uses no AI._
