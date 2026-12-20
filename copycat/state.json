@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T23:32:12+00:00",
+  "last_scan": "2026-12-20T23:52:43+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4903,31 +4903,6 @@
       "score": 0.3,
       "ticker": "GBCI"
     },
-    "HBCP": {
-      "buys": [
-        {
-          "accession": "0001436425-26-000084",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:46:31-05:00",
-          "price": 54.0258,
-          "role": "President",
-          "usd": 27012.9,
-          "who": "GUIDRY DARREN E."
-        },
-        {
-          "accession": "0001436425-26-000082",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:36:12-05:00",
-          "price": 54.06,
-          "role": "Director",
-          "usd": 27030.0,
-          "who": "RADER CHRIS P"
-        }
-      ],
-      "company": "HOME BANCORP, INC.",
-      "score": 1.98,
-      "ticker": "HBCP"
-    },
     "IE": {
       "buys": [
         {
@@ -5663,58 +5638,6 @@
       "company": "PhenixFIN Corp",
       "score": 1.79,
       "ticker": "PFX"
-    },
-    "PRPO": {
-      "buys": [
-        {
-          "accession": "0001104659-26-137453",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T18:41:56-05:00",
-          "price": 22.5,
-          "role": "Director",
-          "usd": 2700.0,
-          "who": "Cohen David Seth"
-        },
-        {
-          "accession": "0001104659-26-137453",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T18:41:56-05:00",
-          "price": 21.54,
-          "role": "Director",
-          "usd": 53850.0,
-          "who": "Cohen David Seth"
-        },
-        {
-          "accession": "0001104659-26-137453",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T18:41:56-05:00",
-          "price": 21.24,
-          "role": "Director",
-          "usd": 53100.0,
-          "who": "Cohen David Seth"
-        },
-        {
-          "accession": "0001104659-26-137453",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:41:56-05:00",
-          "price": 24.0,
-          "role": "Director",
-          "usd": 11184.0,
-          "who": "Cohen David Seth"
-        },
-        {
-          "accession": "0001104659-26-137453",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:41:56-05:00",
-          "price": 23.51,
-          "role": "Director",
-          "usd": 58775.0,
-          "who": "Cohen David Seth"
-        }
-      ],
-      "company": "Precipio, Inc.",
-      "score": 1.25,
-      "ticker": "PRPO"
     },
     "PW": {
       "buys": [
