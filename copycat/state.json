@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T01:20:47+00:00",
+  "last_scan": "2026-12-20T01:50:39+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6820,60 +6820,6 @@
     "TEAM": {
       "buys": [
         {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 123.698,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 111204.5,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 127.0434,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 599390.76,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 125.2187,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 414849.55,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 126.2453,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 412695.89,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 128.027,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 76816.2,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
-          "accession": "0001666120-26-000054",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T20:31:02-05:00",
-          "price": 122.5238,
-          "role": "CEO, Co-Founder, Director, 10% owner",
-          "usd": 73636.8,
-          "who": "Cannon-Brookes Michael"
-        },
-        {
           "accession": "0001666120-26-000055",
           "date": "2026-12-14",
           "filed": "2026-12-15T16:09:31-05:00",
@@ -7055,7 +7001,7 @@
         }
       ],
       "company": "Atlassian Corp",
-      "score": 3.42,
+      "score": 3.33,
       "ticker": "TEAM"
     },
     "TEN": {
