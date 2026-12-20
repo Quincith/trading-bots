@@ -8,20 +8,20 @@
 | Forex | +0.0% | -0.8% | -$0.80 |
 
 ## Leveraged Nasdaq trend (TQQQ 3x)
-- **This week:** +0.0% ($0.00). Holding Bitcoin did -1.3%, so it **beat Bitcoin by 1.3 points**.
+- **This week:** +0.0% ($0.00). Holding Bitcoin did -2.5%, so it **beat Bitcoin by 2.5 points**.
 - **Trades:** 0 buys, 0 sells.
-- **Since the start (Oct 25):** account is worth $71.35 from $100.00 put in, -$28.65 profit (-28.7%). The same money in Bitcoin would be worth $58.46.
+- **Since the start (Oct 25):** account is worth $71.35 from $100.00 put in, -$28.65 profit (-28.7%). The same money in Bitcoin would be worth $57.91.
 
 ## Leveraged Nasdaq trend (QLD 2x)
-- **This week:** +0.0% ($0.00). Holding Bitcoin did -1.3%, so it **beat Bitcoin by 1.3 points**.
+- **This week:** +0.0% ($0.00). Holding Bitcoin did -2.5%, so it **beat Bitcoin by 2.5 points**.
 - **Trades:** 0 buys, 0 sells.
-- **Since the start (Oct 25):** account is worth $80.48 from $100.00 put in, -$19.52 profit (-19.5%). The same money in Bitcoin would be worth $58.46.
+- **Since the start (Oct 25):** account is worth $80.48 from $100.00 put in, -$19.52 profit (-19.5%). The same money in Bitcoin would be worth $57.91.
 
 ## Copycat
-- **This week:** +6.6% ($6.40). Holding Bitcoin did -1.3%, so it **beat Bitcoin by 8.0 points**.
+- **This week:** +6.6% ($6.40). Holding Bitcoin did -2.5%, so it **beat Bitcoin by 9.1 points**.
 - **Vs. the stock market:** the S&P 500 did +3.1%, so it **beat the S&P 500 by 3.5 points**. The same money in the S&P 500 would be worth $95.72.
 - **Trades:** 1 buys, 1 sells.
-- **Since the start (Oct 25):** account is worth $103.15 from $100.00 put in, $3.15 profit (+3.1%). The same money in Bitcoin would be worth $58.91.
+- **Since the start (Oct 25):** account is worth $103.15 from $100.00 put in, $3.15 profit (+3.1%). The same money in Bitcoin would be worth $58.35.
 
 ## Forex
 - **This week:** +0.0% ($0.00). Doing nothing would have made 0%, so it did about the same as doing nothing.
