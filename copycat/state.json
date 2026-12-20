@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T15:22:24+00:00",
+  "last_scan": "2026-12-20T15:52:07+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4209,22 +4209,6 @@
       "score": 2.06,
       "ticker": "APA"
     },
-    "ASB": {
-      "buys": [
-        {
-          "accession": "0000007789-26-000273",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T10:44:29-05:00",
-          "price": 26.285,
-          "role": "Director",
-          "usd": 91997.5,
-          "who": "Jones-Tyson Rodney"
-        }
-      ],
-      "company": "ASSOCIATED BANC-CORP",
-      "score": 0.96,
-      "ticker": "ASB"
-    },
     "ASYS": {
       "buys": [
         {
@@ -4731,49 +4715,6 @@
       "company": "Community West Bancshares",
       "score": 0.33,
       "ticker": "CWBC"
-    },
-    "DAKT": {
-      "buys": [
-        {
-          "accession": "0001628280-26-079098",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T10:25:29-05:00",
-          "price": 14.605,
-          "role": "President and CEO",
-          "usd": 14605.0,
-          "who": "Jayaraman Ramesh"
-        },
-        {
-          "accession": "0001628280-26-079098",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T10:25:29-05:00",
-          "price": 14.61,
-          "role": "President and CEO",
-          "usd": 21915.0,
-          "who": "Jayaraman Ramesh"
-        },
-        {
-          "accession": "0001628280-26-079098",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T10:25:29-05:00",
-          "price": 14.68,
-          "role": "President and CEO",
-          "usd": 14680.0,
-          "who": "Jayaraman Ramesh"
-        },
-        {
-          "accession": "0001628280-26-079097",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T10:24:35-05:00",
-          "price": 14.55,
-          "role": "Chief Financial Officer",
-          "usd": 20370.0,
-          "who": "Sriram Vandana"
-        }
-      ],
-      "company": "DAKTRONICS INC /SD/",
-      "score": 2.1,
-      "ticker": "DAKT"
     },
     "DFH": {
       "buys": [
