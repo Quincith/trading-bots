@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T21:52:34+00:00",
+  "last_scan": "2026-12-20T22:22:38+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4305,31 +4305,6 @@
       "score": 1.08,
       "ticker": "BUSE"
     },
-    "BV": {
-      "buys": [
-        {
-          "accession": "0001193125-26-497674",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T17:00:03-05:00",
-          "price": 9.19,
-          "role": "Director",
-          "usd": 55140.0,
-          "who": "Cornog William L"
-        },
-        {
-          "accession": "0001193125-26-497674",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T17:00:03-05:00",
-          "price": 9.2,
-          "role": "Director",
-          "usd": 27600.0,
-          "who": "Cornog William L"
-        }
-      ],
-      "company": "BrightView Holdings, Inc.",
-      "score": 0.92,
-      "ticker": "BV"
-    },
     "CAPL": {
       "buys": [
         {
@@ -5124,31 +5099,6 @@
       "score": 1.25,
       "ticker": "KWY"
     },
-    "LADR": {
-      "buys": [
-        {
-          "accession": "0001104659-26-137398",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T17:00:17-05:00",
-          "price": 8.65,
-          "role": "Director",
-          "usd": 86500.0,
-          "who": "Durst Douglas"
-        },
-        {
-          "accession": "0001104659-26-137398",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T17:00:17-05:00",
-          "price": 8.86,
-          "role": "Director",
-          "usd": 797400.0,
-          "who": "Durst Douglas"
-        }
-      ],
-      "company": "Ladder Capital Corp",
-      "score": 1.95,
-      "ticker": "LADR"
-    },
     "LEE": {
       "buys": [
         {
@@ -5296,49 +5246,6 @@
       "company": "Lycia Therapeutics, Inc.",
       "score": 1.7,
       "ticker": "LYCA"
-    },
-    "MBBC": {
-      "buys": [
-        {
-          "accession": "0001437749-26-039931",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T16:56:59-05:00",
-          "price": 14.8843,
-          "role": "President and CEO, Director",
-          "usd": 26449.4,
-          "who": "Zillges Nicholas W"
-        },
-        {
-          "accession": "0001437749-26-039931",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T16:56:59-05:00",
-          "price": 14.675,
-          "role": "President and CEO, Director",
-          "usd": 8805.0,
-          "who": "Zillges Nicholas W"
-        },
-        {
-          "accession": "0001437749-26-039930",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T16:56:29-05:00",
-          "price": 14.8843,
-          "role": "SVP and CCO",
-          "usd": 9972.48,
-          "who": "Cornish Terry"
-        },
-        {
-          "accession": "0001437749-26-039929",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T16:55:58-05:00",
-          "price": 14.8843,
-          "role": "EVP and COO",
-          "usd": 9972.48,
-          "who": "Knopf Michelle"
-        }
-      ],
-      "company": "Marathon Bancorp, Inc. /MD/",
-      "score": 2.74,
-      "ticker": "MBBC"
     },
     "MLP": {
       "buys": [

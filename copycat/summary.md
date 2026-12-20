@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-20 21:52 UTC
+# Copycat strategy — 2026-12-20 22:22 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 98 stocks on the watchlist.
+Read 0 new SEC filings this run. 95 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 98 stocks on the watchlist.
 | EML (EASTERN CO) | 3.33 | 4 insiders bought $119,604 at about $32.51: Mitarotonda James A (Director, 10% owner) $35,956; Galbato Chan (Director) $32,608; Everets John (Director) $25,878 and 1 more. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 98 stocks, 61 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 95 stocks, 58 big enough to copy.
 
 _Copycat uses no AI._
