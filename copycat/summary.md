@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-20 18:22 UTC
+# Copycat strategy — 2026-12-20 18:52 UTC
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ Read 0 new SEC filings this run. 113 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
-| EMYB (Embassy Bancorp, Inc.) | 4.27 | 5 insiders bought $59,564 at about $20.26: Lobach David M Jr (Chairman, President and CEO, Director) $33,226; Yurconic John T (Director) $10,130; Lesavoy Bernard M (Director) $10,130 and 2 more. |
 | MTDR (Matador Resources Co) | 4.18 | 4 insiders bought $271,925 at about $42.51: Foran Joseph Wm (Chairman and CEO, Director) $190,475; Appel Shelley F (Director) $43,903; Colodney Benjamin T (SVP & Chief Accounting Officer) $19,302 and 1 more. |
 | RBCAA (REPUBLIC BANCORP INC /KY/) | 4.17 | 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351. |
 | SPTX (Seaport Therapeutics, Inc.) | 4.15 | 4 insiders bought $799,956 at about $18.00: Peterson Sandra E (Director) $299,988; Hombach Robert J. (Director) $249,984; Gladstein Lana (General Counsel) $199,998 and 1 more. |
 | CAPL (CrossAmerica Partners LP) | 4.08 | 4 insiders bought $678,014 at about $15.80: Topper Joseph V. Jr. (Director, 10% owner) $480,371; Valosky Kenneth G (Director) $97,400; Kim Mickey (Director) $95,250 and 1 more. |
+| FISI (FINANCIAL INSTITUTIONS INC) | 3.88 | 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 113 stocks, 68 big enough to copy.
+- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 113 stocks, 67 big enough to copy.
 
 _Copycat uses no AI._
