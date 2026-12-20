@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T02:21:02+00:00",
+  "last_scan": "2026-12-20T02:51:12+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6766,31 +6766,6 @@
       "company": "Columbia Seligman Premium Technology Growth Fund, Inc.",
       "score": 0.5,
       "ticker": "STK"
-    },
-    "SYM": {
-      "buys": [
-        {
-          "accession": "0001628280-26-079062",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T21:23:29-05:00",
-          "price": 31.7579,
-          "role": "Director",
-          "usd": 2167540.19,
-          "who": "PAGLIUCA STEPHEN G"
-        },
-        {
-          "accession": "0001628280-26-079062",
-          "date": "2026-12-11",
-          "filed": "2026-12-14T21:23:29-05:00",
-          "price": 32.4087,
-          "role": "Director",
-          "usd": 1028911.41,
-          "who": "PAGLIUCA STEPHEN G"
-        }
-      ],
-      "company": "Symbotic Inc.",
-      "score": 2.5,
-      "ticker": "SYM"
     },
     "TCBX": {
       "buys": [
