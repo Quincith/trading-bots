@@ -1,4 +1,4 @@
-# Daily recap: Saturday, December 19, 2026
+# Daily recap: Sunday, December 20, 2026
 
 _Times are UTC. Paper money only._
 
@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 53 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,49 +23,35 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 53 times.
+- Scout scanned 0 coins, 1 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.19 (+0.18%)
+## Copycat: flat
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.19 (+0.18%) at $103.15. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended flat at $103.15. Paper money only.
 
 **Key takeaways**
 
-- Account value: $102.96 → $103.15 (+$0.19, +0.18%).
+- Account value: $103.15 → $103.15 (no change).
 - Profit / loss since start: +$3.15 on $100.00 money put in.
-- Spotter read 74 insider filings from the SEC and found 20 insider purchases. Watchlist at day end: 124 stocks.
+- Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 124 stocks.
 - Top pick: MTDR (Matador Resources Co). 5 insiders bought $304,340 at about $42.59: Foran Joseph Wm (Chairman and CEO, Director) $190,475; Appel Shelley F (Director) $43,903; Stetson Glenn W (EVP and COO) $32,415 and 2 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
 - Holding: CLF $20.37 (+$3.29 unrealized); GNL $17.72 (-$0.09 unrealized); GPRE $20.68 (+$0.96 unrealized); PAM $20.84 (+$1.61 unrealized); XRN $6.61 (+$0.71 unrealized).
 
-## Forex: flat
+## Forex: no runs logged on 2026-12-20.
 
-Quiet day. No new currency trade. The office ended flat at $99.20. Practice money only.
-
-**Key takeaways**
-
-- Account value: $99.20 → $99.20 (no change).
-- Profit / loss since start: -$0.80 on $100.00 money put in.
-- No opening range marked today (a weekend, a holiday, or the check came too late).
-- No trades.
-- Open trades: none, all cash.
-
-## Fxcopy: no runs logged on 2026-12-19.
+## Fxcopy: no runs logged on 2026-12-20.
 
 ## Words to know
 
 - **account value**: What everything in the account is worth right now: cash plus coins, at today's prices.
-- **breakout**: When a price moves past its highest (or lowest) point of recent weeks. Trend followers trade in that direction.
-- **currency pair**: Two currencies priced against each other. EUR/USD at 1.10 means 1 euro costs 1.10 US dollars.
-- **forex**: Trading one country's money for another's, like euros for dollars. The biggest market in the world.
 - **Form 4**: The form insiders must send the SEC within 2 business days of trading their company's stock. It's public.
 - **insider**: A company's own bosses (CEO, CFO and so on) and board members. They know the company best.
 - **money put in**: The money you added (deposits) minus any you took out. Profit is measured against this.
-- **opening range**: A pair's highest and lowest price in the first 30 minutes after a big market opens. The Forex office buys if the price breaks above it and sells if it breaks below.
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
