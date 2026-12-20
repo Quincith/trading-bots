@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T23:22:39+00:00",
+  "last_scan": "2026-12-20T23:32:12+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -6150,33 +6150,6 @@
     "TRIN": {
       "buys": [
         {
-          "accession": "0001193125-26-497927",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T18:30:04-05:00",
-          "price": 16.63,
-          "role": "Director",
-          "usd": 16630.0,
-          "who": "Estes Ronald E."
-        },
-        {
-          "accession": "0001193125-26-497926",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T18:30:03-05:00",
-          "price": 16.24,
-          "role": "Director",
-          "usd": 67899.93,
-          "who": "Lockridge Irma"
-        },
-        {
-          "accession": "0001193125-26-497926",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T18:30:03-05:00",
-          "price": 16.26,
-          "role": "Director",
-          "usd": 32064.72,
-          "who": "Lockridge Irma"
-        },
-        {
           "accession": "0001193125-26-501656",
           "date": "2026-12-15",
           "filed": "2026-12-17T18:30:06-05:00",
@@ -6187,7 +6160,7 @@
         }
       ],
       "company": "Trinity Capital Inc.",
-      "score": 3.23,
+      "score": 1.24,
       "ticker": "TRIN"
     },
     "TY": {
