@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T15:52:07+00:00",
+  "last_scan": "2026-12-20T16:07:59+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4921,24 +4921,6 @@
     "EQBK": {
       "buys": [
         {
-          "accession": "0002133572-26-000005",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T11:00:10-05:00",
-          "price": 44.0,
-          "role": "Director",
-          "usd": 191400.0,
-          "who": "Schlehuber Lisa Ann"
-        },
-        {
-          "accession": "0002133572-26-000005",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T11:00:10-05:00",
-          "price": 43.98,
-          "role": "Director",
-          "usd": 8796.0,
-          "who": "Schlehuber Lisa Ann"
-        },
-        {
           "accession": "0002133000-26-000009",
           "date": "2026-12-16",
           "filed": "2026-12-17T15:16:44-05:00",
@@ -4949,7 +4931,7 @@
         }
       ],
       "company": "EQUITY BANCSHARES INC",
-      "score": 2.17,
+      "score": 0.79,
       "ticker": "EQBK"
     },
     "FBNC": {
@@ -7094,24 +7076,6 @@
     "WSBK": {
       "buys": [
         {
-          "accession": "0001193125-26-496949",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T10:57:44-05:00",
-          "price": 14.22,
-          "role": "Director",
-          "usd": 13366.8,
-          "who": "Snow John Ingalls III"
-        },
-        {
-          "accession": "0001193125-26-496949",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T10:57:44-05:00",
-          "price": 14.19,
-          "role": "Director",
-          "usd": 13338.6,
-          "who": "Snow John Ingalls III"
-        },
-        {
           "accession": "0001193125-26-499270",
           "date": "2026-12-15",
           "filed": "2026-12-16T15:20:11-05:00",
@@ -7122,7 +7086,7 @@
         }
       ],
       "company": "Winchester Bancorp, Inc./MD/",
-      "score": 0.6,
+      "score": 0.11,
       "ticker": "WSBK"
     },
     "XPRO": {
