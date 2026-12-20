@@ -19,7 +19,7 @@
   "day": "2026-12-20",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T12:21:51+00:00",
+  "last_scan": "2026-12-20T12:52:16+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -5926,15 +5926,6 @@
     "MTDR": {
       "buys": [
         {
-          "accession": "0002020289-26-000011",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T07:35:57-05:00",
-          "price": 43.22,
-          "role": "EVP and COO",
-          "usd": 32415.0,
-          "who": "Stetson Glenn W"
-        },
-        {
           "accession": "0002074755-26-000010",
           "date": "2026-12-11",
           "filed": "2026-12-15T16:38:05-05:00",
@@ -6008,7 +5999,7 @@
         }
       ],
       "company": "Matador Resources Co",
-      "score": 4.98,
+      "score": 4.18,
       "ticker": "MTDR"
     },
     "MYE": {
