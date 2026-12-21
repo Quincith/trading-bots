@@ -307,3 +307,9 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-14T17:56:20+00:00,DEI,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-14T17:56:20+00:00,UTI,SKIP,0.00,,0.00,Price already up 13% since the insiders bought (limit 10%). Too late to copy.
 2026-12-14T17:56:20+00:00,UEC,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-21T15:24:20+00:00,RBCAA,BUY,1.00,REDUCE,16.92,"Copying REPUBLIC BANCORP INC /KY/ insiders. 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351."
+2026-12-21T15:24:20+00:00,SPTX,SKIP,0.00,,0.00,Alpaca can't buy part of a share of this stock.
+2026-12-21T15:24:20+00:00,FISI,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-21T15:24:20+00:00,EML,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-21T15:24:20+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-21T15:24:20+00:00,LIS,SKIP,0.00,,0.00,Alpaca can't buy part of a share of this stock.

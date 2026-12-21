@@ -25,3 +25,4 @@ time,symbol,side,usd,price,reason
 2026-12-14T17:26:19+00:00,PRE,sell,16.95,8.85,stop hit (8.85 <= 9.009)
 2026-12-14T17:56:20+00:00,CLF,buy,17.09,9.99,"Copying CLEVELAND-CLIFFS INC. insiders. 3 insiders bought $2,316,501 at about $11.09: Goncalves Lourenco (Chairman and CEO, Director) $1,112,870; Goncalves Celso L Jr (President and CFO, Director) $1,104,040; Koci Keith (EVP & President, CC Services) $99,591."
 2026-12-21T14:54:17+00:00,CLF,sell,20.67,12.085,target hit (12.085 >= 11.988)
+2026-12-21T15:24:20+00:00,RBCAA,buy,16.92,74.235,"Copying REPUBLIC BANCORP INC /KY/ insiders. 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351."
