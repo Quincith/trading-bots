@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-18T19:48:02+00:00",
-  "close_day": "2026-12-17",
+  "checked": "2026-12-21T20:55:10+00:00",
+  "close_day": "2026-12-18",
   "score": 1,
   "level": "CALM",
   "lights": {
@@ -8,50 +8,50 @@
       "title": "Fear index high",
       "on": false,
       "why": "The VIX fear index is above 25 (calm is 12-18).",
-      "reading": "VIX 20.4"
+      "reading": "VIX 17.4"
     },
     "fear_flip": {
       "title": "Fear is about now",
       "on": false,
       "why": "Traders fear the next month more than the next three (VIX above VIX3M).",
-      "reading": "VIX 20.4 vs VIX3M 22.0"
+      "reading": "VIX 17.4 vs VIX3M 20.3"
     },
     "credit": {
       "title": "Lenders nervous",
       "on": false,
       "why": "Junk bonds fell 2%+ against safe bonds in 20 trading days.",
-      "reading": "junk vs safe bonds -0.9% in 20 days"
+      "reading": "junk vs safe bonds -0.4% in 20 days"
     },
     "oil": {
       "title": "Oil shock",
       "on": false,
       "why": "Oil rose 20%+ in 20 trading days.",
-      "reading": "oil $78, -10.5% in 20 days"
+      "reading": "oil $78, -10.4% in 20 days"
     },
     "rates": {
       "title": "Rate-hike bets",
       "on": false,
       "why": "The 2-year Treasury yield rose 0.5+ points in 3 months.",
-      "reading": "2-year yield 4.71%, -0.05 pts in 3 months"
+      "reading": "2-year yield 4.81%, +0.05 pts in 3 months"
     },
     "breadth": {
       "title": "Few stocks holding up",
       "on": false,
       "why": "The average stock fell 2%+ against the big-company index in 20 trading days.",
-      "reading": "average stock vs big caps +0.2% in 20 days"
+      "reading": "average stock vs big caps -0.3% in 20 days"
     },
     "crack": {
       "title": "Nasdaq trend cracking",
       "on": true,
       "why": "The Nasdaq 100 (QQQ) closed below its 50-day average.",
-      "reading": "QQQ -1.8% vs its 50-day average"
+      "reading": "QQQ -0.0% vs its 50-day average"
     }
   },
-  "fear_index": 20.38,
+  "fear_index": 17.39,
   "headlines": {
     "on": false,
     "last_5_days": 0,
-    "usual_5_days": 12.8
+    "usual_5_days": 12.7
   },
   "last_alert": "2026-12-11T17:21:09+00:00"
 }
