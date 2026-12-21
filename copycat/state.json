@@ -16,10 +16,10 @@
     "TTMI": "2026-11-02T18:07:33+00:00",
     "XRN": "2026-12-07T14:43:04+00:00"
   },
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "day_start_equity": 103.15,
   "halted_reason": null,
-  "last_scan": "2026-12-20T23:52:43+00:00",
+  "last_scan": "2026-12-21T00:23:08+00:00",
   "plans": {
     "CLF": {
       "asset_class": "stocks",
@@ -4257,22 +4257,6 @@
       "score": 0.85,
       "ticker": "BG"
     },
-    "BH": {
-      "buys": [
-        {
-          "accession": "0000921895-26-003344",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:59:29-05:00",
-          "price": 1991.0,
-          "role": "Chairman and CEO, Director, 10% owner",
-          "usd": 3982000.0,
-          "who": "BIGLARI, SARDAR & BIGLARI CAPITAL CORP. & LION FUND, L.P."
-        }
-      ],
-      "company": "Biglari Holdings Inc.",
-      "score": 3.1,
-      "ticker": "BH"
-    },
     "BRSL": {
       "buys": [
         {
@@ -4737,56 +4721,6 @@
       "score": 3.88,
       "ticker": "FISI"
     },
-    "FLG": {
-      "buys": [
-        {
-          "accession": "0000950142-26-003295",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T19:18:28-05:00",
-          "price": 9.1523,
-          "role": "Director, 10% owner",
-          "usd": 9152300.0,
-          "who": "Liberty 77 Capital L.P. & Liberty Strategic Capital (CEN) Holdings, LLC & Liberty 77 Capital Partners L.P. & Liberty Capital L.L.C. & STM Partners LLC & MNUCHIN STEVEN T"
-        },
-        {
-          "accession": "0000950142-26-003295",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T19:18:28-05:00",
-          "price": 9.1541,
-          "role": "Director, 10% owner",
-          "usd": 9154100.0,
-          "who": "Liberty 77 Capital L.P. & Liberty Strategic Capital (CEN) Holdings, LLC & Liberty 77 Capital Partners L.P. & Liberty Capital L.L.C. & STM Partners LLC & MNUCHIN STEVEN T"
-        },
-        {
-          "accession": "0000950142-26-003295",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T19:18:28-05:00",
-          "price": 9.2103,
-          "role": "Director, 10% owner",
-          "usd": 31775535.0,
-          "who": "Liberty 77 Capital L.P. & Liberty Strategic Capital (CEN) Holdings, LLC & Liberty 77 Capital Partners L.P. & Liberty Capital L.L.C. & STM Partners LLC & MNUCHIN STEVEN T"
-        }
-      ],
-      "company": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
-      "score": 3.7,
-      "ticker": "FLG"
-    },
-    "FLNC": {
-      "buys": [
-        {
-          "accession": "0001104659-26-137460",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T19:00:10-05:00",
-          "price": 5.0987,
-          "role": "Director",
-          "usd": 49992.75,
-          "who": "Falu Ricardo Manuel"
-        }
-      ],
-      "company": "Fluence Energy, Inc.",
-      "score": 0.7,
-      "ticker": "FLNC"
-    },
     "FMAO": {
       "buys": [
         {
@@ -4934,40 +4868,6 @@
       "company": "IES Holdings, Inc.",
       "score": 1.65,
       "ticker": "IESC"
-    },
-    "ILPT": {
-      "buys": [
-        {
-          "accession": "0001104659-26-137464",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T19:17:23-05:00",
-          "price": 5.518,
-          "role": "Director",
-          "usd": 154746.79,
-          "who": "PORTNOY ADAM D."
-        },
-        {
-          "accession": "0001104659-26-137464",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T19:17:23-05:00",
-          "price": 5.955,
-          "role": "Director",
-          "usd": 561062.23,
-          "who": "PORTNOY ADAM D."
-        },
-        {
-          "accession": "0001104659-26-137464",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T19:17:23-05:00",
-          "price": 6.172,
-          "role": "Director",
-          "usd": 171205.11,
-          "who": "PORTNOY ADAM D."
-        }
-      ],
-      "company": "Industrial Logistics Properties Trust",
-      "score": 1.95,
-      "ticker": "ILPT"
     },
     "INFU": {
       "buys": [
@@ -5674,24 +5574,6 @@
     "SCM": {
       "buys": [
         {
-          "accession": "0001104659-26-137456",
-          "date": "2026-12-11",
-          "filed": "2026-12-15T18:57:33-05:00",
-          "price": 5.79,
-          "role": "President and CEO, Director",
-          "usd": 47669.07,
-          "who": "Ladd Robert T."
-        },
-        {
-          "accession": "0001104659-26-137456",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T18:57:33-05:00",
-          "price": 5.75,
-          "role": "President and CEO, Director",
-          "usd": 40917.0,
-          "who": "Ladd Robert T."
-        },
-        {
           "accession": "0001104659-26-139139",
           "date": "2026-12-16",
           "filed": "2026-12-18T16:15:16-05:00",
@@ -5702,33 +5584,8 @@
         }
       ],
       "company": "Stellus Capital Investment Corp",
-      "score": 1.66,
+      "score": 1.25,
       "ticker": "SCM"
-    },
-    "SEVN": {
-      "buys": [
-        {
-          "accession": "0001104659-26-137462",
-          "date": "2026-12-14",
-          "filed": "2026-12-15T19:10:21-05:00",
-          "price": 6.826,
-          "role": "Director, 10% owner",
-          "usd": 238746.18,
-          "who": "PORTNOY ADAM D."
-        },
-        {
-          "accession": "0001104659-26-137462",
-          "date": "2026-12-15",
-          "filed": "2026-12-15T19:10:21-05:00",
-          "price": 6.647,
-          "role": "Director, 10% owner",
-          "usd": 266039.53,
-          "who": "PORTNOY ADAM D."
-        }
-      ],
-      "company": "Seven Hills Realty Trust",
-      "score": 1.7,
-      "ticker": "SEVN"
     },
     "SMBK": {
       "buys": [
