@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 50 times.
+- Scout scanned 0 coins, 51 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 50 times.
+- Scout scanned 0 coins, 51 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $1.37 (+1.33%)
+## Copycat: up $1.43 (+1.39%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $1.37 (+1.33%) at $104.52. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $1.43 (+1.39%) at $104.58. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.15 → $104.52 (+$1.37, +1.33%).
-- Profit / loss since start: +$4.52 on $100.00 money put in.
-- Spotter read 1406 insider filings from the SEC and found 109 insider purchases. Watchlist at day end: 61 stocks.
+- Account value: $103.15 → $104.58 (+$1.43, +1.39%).
+- Profit / loss since start: +$4.58 on $100.00 money put in.
+- Spotter read 1446 insider filings from the SEC and found 113 insider purchases. Watchlist at day end: 57 stocks.
 - Top pick: NNI (NELNET INC). 1 insider bought $124,196,836 at about $108.12: Dunlap Michael S (Executive Chairman of Board, Director, 10% owner) $124,196,836.
 - Sent for review: RBCAA (1x), SPTX (1x), FISI (1x), EML (1x), TEAM (1x), LIS (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 - Passed on FISI (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $16.92 of RBCAA at 74.235. Reason: Copying REPUBLIC BANCORP INC /KY/ insiders. 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351.
 - Sold CLF for $20.67: the price reached the profit goal, so the bots sold and kept the gain. Gain: $3.58.
-- Holding: GNL $17.98 (+$0.17 unrealized); GPRE $20.78 (+$1.06 unrealized); PAM $21.46 (+$2.23 unrealized); RBCAA $17.13 (+$0.22 unrealized); XRN $6.50 (+$0.60 unrealized).
+- Holding: GNL $17.98 (+$0.17 unrealized); GPRE $20.78 (+$1.06 unrealized); PAM $21.51 (+$2.28 unrealized); RBCAA $17.13 (+$0.22 unrealized); XRN $6.50 (+$0.60 unrealized).
 
 ## Forex: no runs logged on 2026-12-21.
 
