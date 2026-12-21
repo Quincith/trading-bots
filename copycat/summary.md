@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-21 21:54 UTC
+# Copycat strategy — 2026-12-21 22:25 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 154 new SEC filings this run. 66 stocks on the watchlist.
+Read 154 new SEC filings this run. 67 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 154 new SEC filings this run. 66 stocks on the watchlist.
 | MCHP (MICROCHIP TECHNOLOGY INC) | 2.8 | 1 insider bought $1,977,600 at about $63.79: Sanghi Steve (President, CEO and Chair of Bd, Director) $1,977,600. |
 
 ## Notes
-- Spotter read 154 new insider filings and found 19 purchases (15 by officers or directors). Watchlist: 66 stocks, 41 big enough to copy.
+- Spotter read 154 new insider filings and found 12 purchases (3 by officers or directors). Watchlist: 67 stocks, 41 big enough to copy.
 
 _Copycat uses no AI._

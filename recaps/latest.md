@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 
 - Account value: $103.15 → $104.52 (+$1.37, +1.33%).
 - Profit / loss since start: +$4.52 on $100.00 money put in.
-- Spotter read 1176 insider filings from the SEC and found 56 insider purchases. Watchlist at day end: 66 stocks.
+- Spotter read 1330 insider filings from the SEC and found 68 insider purchases. Watchlist at day end: 67 stocks.
 - Top pick: KNOP (KNOT Offshore Partners LP). 1 insider bought $50,455,300 at about $12.50: Seglem Trygve (Director) $50,455,300.
 - Sent for review: RBCAA (1x), SPTX (1x), FISI (1x), EML (1x), TEAM (1x), LIS (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
