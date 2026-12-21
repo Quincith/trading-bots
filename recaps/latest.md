@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 13 times.
+- Scout scanned 0 coins, 14 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 13 times.
+- Scout scanned 0 coins, 14 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.10 (-0.10%)
+## Copycat: up $0.43 (+0.42%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.10 (-0.10%) at $103.05. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.43 (+0.42%) at $103.58. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.15 → $103.05 (-$0.10, -0.10%).
-- Profit / loss since start: +$3.05 on $100.00 money put in.
+- Account value: $103.15 → $103.58 (+$0.43, +0.42%).
+- Profit / loss since start: +$3.58 on $100.00 money put in.
 - Spotter read 0 insider filings from the SEC and found 0 insider purchases. Watchlist at day end: 82 stocks.
 - Top pick: RBCAA (REPUBLIC BANCORP INC /KY/). 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CLF $20.44 (+$3.36 unrealized); GNL $17.72 (-$0.09 unrealized); GPRE $20.52 (+$0.80 unrealized); PAM $20.84 (+$1.61 unrealized); XRN $6.61 (+$0.71 unrealized).
+- Holding: CLF $20.47 (+$3.39 unrealized); GNL $17.69 (-$0.12 unrealized); GPRE $21.04 (+$1.32 unrealized); PAM $20.84 (+$1.61 unrealized); XRN $6.61 (+$0.71 unrealized).
 
 ## Forex: no runs logged on 2026-12-21.
 
