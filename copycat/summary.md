@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-21 17:24 UTC
+# Copycat strategy — 2026-12-21 17:54 UTC
 
 | | |
 |---|---|
-| Account value | $103.59 |
+| Account value | $104.26 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $3.59 (+3.59%) |
-| Time-weighted return (ignores when deposits happened) | +3.59% |
+| Strategy profit / loss | $4.26 (+4.26%) |
+| Time-weighted return (ignores when deposits happened) | +4.26% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 68 new SEC filings this run. 75 stocks on the watchlist.
+Read 53 new SEC filings this run. 75 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 68 new SEC filings this run. 75 stocks on the watchlist.
 | OXM (OXFORD INDUSTRIES INC) | 2.77 | 2 insiders bought $327,896 at about $24.94: Ruperto Frank A (EVP) $267,471; Chubb Thomas Caldecot Iii (CEO and President, Director) $60,425. |
 
 ## Notes
-- Spotter read 68 new insider filings and found 1 purchases (1 by officers or directors). Watchlist: 75 stocks, 43 big enough to copy.
+- Spotter read 53 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 75 stocks, 43 big enough to copy.
 
 _Copycat uses no AI._
