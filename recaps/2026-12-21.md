@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 28 times.
+- Scout scanned 0 coins, 29 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 28 times.
+- Scout scanned 0 coins, 29 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.07 (-0.07%)
+## Copycat: up $0.13 (+0.13%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.07 (-0.07%) at $103.08. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.13 (+0.13%) at $103.28. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.15 → $103.08 (-$0.07, -0.07%).
-- Profit / loss since start: +$3.08 on $100.00 money put in.
-- Spotter read 113 insider filings from the SEC and found 7 insider purchases. Watchlist at day end: 80 stocks.
+- Account value: $103.15 → $103.28 (+$0.13, +0.13%).
+- Profit / loss since start: +$3.28 on $100.00 money put in.
+- Spotter read 165 insider filings from the SEC and found 9 insider purchases. Watchlist at day end: 80 stocks.
 - Top pick: RBCAA (REPUBLIC BANCORP INC /KY/). 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: CLF $20.32 (+$3.24 unrealized); GNL $17.69 (-$0.12 unrealized); GPRE $20.70 (+$0.98 unrealized); PAM $20.84 (+$1.61 unrealized); XRN $6.61 (+$0.71 unrealized).
+- Holding: CLF $20.38 (+$3.30 unrealized); GNL $17.69 (-$0.12 unrealized); GPRE $20.83 (+$1.11 unrealized); PAM $20.84 (+$1.61 unrealized); XRN $6.61 (+$0.71 unrealized).
 
 ## Forex: no runs logged on 2026-12-21.
 
