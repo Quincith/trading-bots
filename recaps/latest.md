@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 49 times.
+- Scout scanned 0 coins, 50 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 49 times.
+- Scout scanned 0 coins, 50 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,8 +36,8 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 
 - Account value: $103.15 → $104.52 (+$1.37, +1.33%).
 - Profit / loss since start: +$4.52 on $100.00 money put in.
-- Spotter read 1369 insider filings from the SEC and found 76 insider purchases. Watchlist at day end: 61 stocks.
-- Top pick: KNOP (KNOT Offshore Partners LP). 1 insider bought $50,455,300 at about $12.50: Seglem Trygve (Director) $50,455,300.
+- Spotter read 1406 insider filings from the SEC and found 109 insider purchases. Watchlist at day end: 61 stocks.
+- Top pick: NNI (NELNET INC). 1 insider bought $124,196,836 at about $108.12: Dunlap Michael S (Executive Chairman of Board, Director, 10% owner) $124,196,836.
 - Sent for review: RBCAA (1x), SPTX (1x), FISI (1x), EML (1x), TEAM (1x), LIS (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
 - Passed on SPTX (SKIP, 0% confident): Alpaca can't buy part of a share of this stock.
