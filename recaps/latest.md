@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 36 times.
+- Scout scanned 0 coins, 37 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 36 times.
+- Scout scanned 0 coins, 37 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.98 (+0.95%)
+## Copycat: up $0.44 (+0.43%)
 
-Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $0.98 (+0.95%) at $104.13. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The account ended up $0.44 (+0.43%) at $103.59. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.15 → $104.13 (+$0.98, +0.95%).
-- Profit / loss since start: +$4.13 on $100.00 money put in.
-- Spotter read 406 insider filings from the SEC and found 21 insider purchases. Watchlist at day end: 74 stocks.
+- Account value: $103.15 → $103.59 (+$0.44, +0.43%).
+- Profit / loss since start: +$3.59 on $100.00 money put in.
+- Spotter read 474 insider filings from the SEC and found 22 insider purchases. Watchlist at day end: 75 stocks.
 - Top pick: FISI (FINANCIAL INSTITUTIONS INC). 4 insiders bought $134,556 at about $34.50: Schrader Robert L. (Director) $51,412; Dorn Andrew W Jr (Director) $34,940; Birmingham Martin Kearney (President & CEO) $34,240 and 1 more.
 - Sent for review: RBCAA (1x), SPTX (1x), FISI (1x), EML (1x), TEAM (1x), LIS (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (1 win, 0 losses). The acc
 - Passed on FISI (SKIP, 0% confident): Risk said no: Already at 5 open positions.
 - Bought $16.92 of RBCAA at 74.235. Reason: Copying REPUBLIC BANCORP INC /KY/ insiders. 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351.
 - Sold CLF for $20.67: the price reached the profit goal, so the bots sold and kept the gain. Gain: $3.58.
-- Holding: GNL $17.91 (+$0.10 unrealized); GPRE $20.80 (+$1.08 unrealized); PAM $21.20 (+$1.97 unrealized); RBCAA $17.02 (+$0.11 unrealized); XRN $6.54 (+$0.64 unrealized).
+- Holding: GNL $17.88 (+$0.07 unrealized); GPRE $20.49 (+$0.77 unrealized); PAM $21.00 (+$1.77 unrealized); RBCAA $17.04 (+$0.13 unrealized); XRN $6.51 (+$0.61 unrealized).
 
 ## Forex: no runs logged on 2026-12-21.
 
