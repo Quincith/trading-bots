@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.56 (+0.54%)
+## Copycat: up $0.57 (+0.55%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.56 (+0.54%) at $103.71. Paper money only.
+Active day. The bots closed 1 trade (1 win, 0 losses). The account ended up $0.57 (+0.55%) at $103.72. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.15 → $103.71 (+$0.56, +0.54%).
-- Profit / loss since start: +$3.71 on $100.00 money put in.
-- Spotter read 206 insider filings from the SEC and found 18 insider purchases. Watchlist at day end: 80 stocks.
+- Account value: $103.15 → $103.72 (+$0.57, +0.55%).
+- Profit / loss since start: +$3.72 on $100.00 money put in.
+- Spotter read 229 insider filings from the SEC and found 18 insider purchases. Watchlist at day end: 79 stocks.
 - Top pick: RBCAA (REPUBLIC BANCORP INC /KY/). 1 insider bought $46,345,351 at about $77.78: Trager Steve (EXECUTIVE CHAIR & CEO, Director, 10% owner) $46,345,351.
 - Nothing was ready to copy, so no trade was considered.
-- No trades.
-- Holding: CLF $20.38 (+$3.30 unrealized); GNL $17.69 (-$0.12 unrealized); GPRE $20.93 (+$1.21 unrealized); PAM $21.17 (+$1.94 unrealized); XRN $6.61 (+$0.71 unrealized).
+- Sold CLF for $20.67: the price reached the profit goal, so the bots sold and kept the gain. Gain: $3.58.
+- Holding: CLF $20.67 (+$3.59 unrealized); GNL $17.80 (-$0.01 unrealized); GPRE $20.54 (+$0.82 unrealized); PAM $21.19 (+$1.96 unrealized); XRN $6.60 (+$0.70 unrealized).
 
 ## Forex: no runs logged on 2026-12-21.
 
@@ -55,5 +55,6 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 - **paper trading**: Practice trading with pretend money. Prices are real, the money isn't.
 - **position**: A coin the account currently owns.
 - **profit / loss**: Account value minus money put in. Adding money never counts as profit.
+- **target**: The profit goal. If the price rises to this level, the bots sell and keep the gain.
 - **unrealized**: A gain or loss on a coin we still own. It only becomes real when we sell.
 - **volume**: How much of a coin is being bought and sold. A jump in volume means lots of people suddenly care.
