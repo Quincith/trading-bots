@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-21 23:55 UTC
+# Copycat strategy — 2026-12-22 00:25 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 40 new SEC filings this run. 57 stocks on the watchlist.
+Read 43 new SEC filings this run. 56 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 40 new SEC filings this run. 57 stocks on the watchlist.
 | XPRO (Expro Ltd) | 2.81 | 2 insiders bought $359,714 at about $10.28: Jardon Michael (President & CEO, Director) $257,625; Drummond Robert Wayne Jr (Director) $102,089. |
 
 ## Notes
-- Spotter read 40 new insider filings and found 4 purchases (0 by officers or directors). Watchlist: 57 stocks, 33 big enough to copy.
+- Spotter read 43 new insider filings and found 9 purchases (0 by officers or directors). Watchlist: 56 stocks, 32 big enough to copy.
 
 _Copycat uses no AI._
