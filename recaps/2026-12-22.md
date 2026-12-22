@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 31 times.
+- Scout scanned 0 coins, 32 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: up $0.17 (+0.16%)
+## Copycat: down $0.05 (-0.05%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended up $0.17 (+0.16%) at $104.75. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.05 (-0.05%) at $104.53. Paper money only.
 
 **Key takeaways**
 
-- Account value: $104.58 → $104.75 (+$0.17, +0.16%).
-- Profit / loss since start: +$4.75 on $100.00 money put in.
-- Spotter read 207 insider filings from the SEC and found 28 insider purchases. Watchlist at day end: 55 stocks.
+- Account value: $104.58 → $104.53 (-$0.05, -0.05%).
+- Profit / loss since start: +$4.53 on $100.00 money put in.
+- Spotter read 240 insider filings from the SEC and found 29 insider purchases. Watchlist at day end: 54 stocks.
 - Top pick: UBCP (UNITED BANCORP INC /OH/). 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GNL $17.98 (+$0.17 unrealized); GPRE $20.91 (+$1.19 unrealized); PAM $21.57 (+$2.34 unrealized); RBCAA $17.13 (+$0.22 unrealized); XRN $6.50 (+$0.60 unrealized).
+- Holding: GNL $17.88 (+$0.07 unrealized); GPRE $20.59 (+$0.87 unrealized); PAM $21.75 (+$2.52 unrealized); RBCAA $17.19 (+$0.28 unrealized); XRN $6.46 (+$0.56 unrealized).
 
 ## Forex: no runs logged on 2026-12-22.
 
