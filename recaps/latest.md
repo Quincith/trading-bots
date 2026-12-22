@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 30 times.
+- Scout scanned 0 coins, 31 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,8 +36,8 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $104.58 → $104.75 (+$0.17, +0.16%).
 - Profit / loss since start: +$4.75 on $100.00 money put in.
-- Spotter read 179 insider filings from the SEC and found 18 insider purchases. Watchlist at day end: 54 stocks.
-- Top pick: NNI (NELNET INC). 1 insider bought $124,196,836 at about $108.12: Dunlap Michael S (Executive Chairman of Board, Director, 10% owner) $124,196,836.
+- Spotter read 207 insider filings from the SEC and found 28 insider purchases. Watchlist at day end: 55 stocks.
+- Top pick: UBCP (UNITED BANCORP INC /OH/). 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
 - Holding: GNL $17.98 (+$0.17 unrealized); GPRE $20.91 (+$1.19 unrealized); PAM $21.57 (+$2.34 unrealized); RBCAA $17.13 (+$0.22 unrealized); XRN $6.50 (+$0.60 unrealized).
