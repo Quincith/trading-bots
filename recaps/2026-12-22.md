@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,7 +23,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 47 times.
+- Scout scanned 0 coins, 48 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -36,7 +36,7 @@ Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The
 
 - Account value: $104.58 → $104.45 (-$0.13, -0.12%).
 - Profit / loss since start: +$4.45 on $100.00 money put in.
-- Spotter read 1187 insider filings from the SEC and found 68 insider purchases. Watchlist at day end: 53 stocks.
+- Spotter read 1191 insider filings from the SEC and found 68 insider purchases. Watchlist at day end: 53 stocks.
 - Top pick: UBCP (UNITED BANCORP INC /OH/). 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
