@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-22 13:26 UTC
+# Copycat strategy — 2026-12-22 13:56 UTC
 
 | | |
 |---|---|
-| Account value | $104.68 |
+| Account value | $104.75 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $4.68 (+4.68%) |
-| Time-weighted return (ignores when deposits happened) | +4.68% |
+| Strategy profit / loss | $4.75 (+4.75%) |
+| Time-weighted return (ignores when deposits happened) | +4.75% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 14 new SEC filings this run. 55 stocks on the watchlist.
+Read 10 new SEC filings this run. 54 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 14 new SEC filings this run. 55 stocks on the watchlist.
 | XPRO (Expro Ltd) | 2.81 | 2 insiders bought $359,714 at about $10.28: Jardon Michael (President & CEO, Director) $257,625; Drummond Robert Wayne Jr (Director) $102,089. |
 
 ## Notes
-- Spotter read 14 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 55 stocks, 31 big enough to copy.
+- Spotter read 10 new insider filings and found 2 purchases (2 by officers or directors). Watchlist: 54 stocks, 31 big enough to copy.
 
 _Copycat uses no AI._
