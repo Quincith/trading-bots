@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-22 21:58 UTC
+# Copycat strategy — 2026-12-22 22:27 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 4 new SEC filings this run. 53 stocks on the watchlist.
+Read 127 new SEC filings this run. 52 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 4 new SEC filings this run. 53 stocks on the watchlist.
 | XZO (Exzeo Group, Inc.) | 3.66 | 3 insiders bought $453,747 at about $13.94: Mitchell Kevin Andrew (President, Director) $174,389; Baker Brook Armstrong (General Counsel) $139,679; Bulku Suela (Chief Financial Officer) $139,679. |
 
 ## Notes
-- Spotter read 4 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 53 stocks, 28 big enough to copy.
+- Spotter read 127 new insider filings and found 7 purchases (5 by officers or directors). Watchlist: 52 stocks, 27 big enough to copy.
 
 _Copycat uses no AI._
