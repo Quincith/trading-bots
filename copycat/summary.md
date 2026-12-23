@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-23 20:29 UTC
+# Copycat strategy — 2026-12-23 20:59 UTC
 
 | | |
 |---|---|
-| Account value | $103.77 |
+| Account value | $103.64 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $3.77 (+3.77%) |
-| Time-weighted return (ignores when deposits happened) | +3.77% |
+| Strategy profit / loss | $3.64 (+3.64%) |
+| Time-weighted return (ignores when deposits happened) | +3.64% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 25 new SEC filings this run. 46 stocks on the watchlist.
+Read 32 new SEC filings this run. 46 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 25 new SEC filings this run. 46 stocks on the watchlist.
 | XZO (Exzeo Group, Inc.) | 3.66 | 3 insiders bought $453,747 at about $13.94: Mitchell Kevin Andrew (President, Director) $174,389; Baker Brook Armstrong (General Counsel) $139,679; Bulku Suela (Chief Financial Officer) $139,679. |
 
 ## Notes
-- Spotter read 25 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 46 stocks, 27 big enough to copy.
+- Spotter read 32 new insider filings and found 1 purchases (1 by officers or directors). Watchlist: 46 stocks, 27 big enough to copy.
 
 _Copycat uses no AI._

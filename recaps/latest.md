@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 44 times.
+- Scout scanned 0 coins, 45 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 44 times.
+- Scout scanned 0 coins, 45 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.76 (-0.73%)
+## Copycat: down $0.89 (-0.85%)
 
-Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended down $0.76 (-0.73%) at $103.77. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended down $0.89 (-0.85%) at $103.64. Paper money only.
 
 **Key takeaways**
 
-- Account value: $104.53 → $103.77 (-$0.76, -0.73%).
-- Profit / loss since start: +$3.77 on $100.00 money put in.
-- Spotter read 772 insider filings from the SEC and found 42 insider purchases. Watchlist at day end: 46 stocks.
+- Account value: $104.53 → $103.64 (-$0.89, -0.85%).
+- Profit / loss since start: +$3.64 on $100.00 money put in.
+- Spotter read 804 insider filings from the SEC and found 43 insider purchases. Watchlist at day end: 46 stocks.
 - Top pick: NNI (NELNET INC). 1 insider bought $124,196,836 at about $108.12: Dunlap Michael S (Executive Chairman of Board, Director, 10% owner) $124,196,836.
 - Sent for review: UBCP (1x), NNI (1x), CMCT (1x), KOD (1x), KNOP (1x), XZO (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The acco
 - Passed on CMCT (SKIP, 0% confident): Alpaca can't buy part of a share of this stock.
 - Bought $20.65 of UBCP at 14.845. Reason: Copying UNITED BANCORP INC /OH/ insiders. 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more.
 - Sold GNL for $17.50: it was held as long as this strategy allows, so the bots sold it. Loss: -$0.32.
-- Holding: GPRE $20.05 (+$0.33 unrealized); PAM $21.63 (+$2.40 unrealized); RBCAA $17.14 (+$0.23 unrealized); UBCP $20.98 (+$0.34 unrealized); XRN $6.48 (+$0.58 unrealized).
+- Holding: GPRE $20.01 (+$0.29 unrealized); PAM $21.56 (+$2.33 unrealized); RBCAA $17.13 (+$0.22 unrealized); UBCP $20.96 (+$0.32 unrealized); XRN $6.49 (+$0.59 unrealized).
 
 ## Forex: no runs logged on 2026-12-23.
 
