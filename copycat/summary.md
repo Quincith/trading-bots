@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-23 10:58 UTC
+# Copycat strategy — 2026-12-23 11:28 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 0 new SEC filings this run. 48 stocks on the watchlist.
+Read 27 new SEC filings this run. 50 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 0 new SEC filings this run. 48 stocks on the watchlist.
 | KNOP (KNOT Offshore Partners LP) | 3.7 | 1 insider bought $50,455,300 at about $12.50: Seglem Trygve (Director) $50,455,300. |
 
 ## Notes
-- Spotter read 0 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 48 stocks, 26 big enough to copy.
+- Spotter read 27 new insider filings and found 8 purchases (4 by officers or directors). Watchlist: 50 stocks, 28 big enough to copy.
 
 _Copycat uses no AI._
