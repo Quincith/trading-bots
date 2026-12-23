@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-23 12:28 UTC
+# Copycat strategy — 2026-12-23 12:58 UTC
 
 | | |
 |---|---|
-| Account value | $104.62 |
+| Account value | $104.83 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $4.62 (+4.62%) |
-| Time-weighted return (ignores when deposits happened) | +4.62% |
+| Strategy profit / loss | $4.83 (+4.83%) |
+| Time-weighted return (ignores when deposits happened) | +4.83% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 37 new SEC filings this run. 50 stocks on the watchlist.
+Read 5 new SEC filings this run. 50 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 37 new SEC filings this run. 50 stocks on the watchlist.
 | KNOP (KNOT Offshore Partners LP) | 3.7 | 1 insider bought $50,455,300 at about $12.50: Seglem Trygve (Director) $50,455,300. |
 
 ## Notes
-- Spotter read 37 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 50 stocks, 28 big enough to copy.
+- Spotter read 5 new insider filings and found 0 purchases (0 by officers or directors). Watchlist: 50 stocks, 28 big enough to copy.
 
 _Copycat uses no AI._
