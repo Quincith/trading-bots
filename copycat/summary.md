@@ -1,17 +1,17 @@
-# Copycat strategy — 2026-12-23 22:59 UTC
+# Copycat strategy — 2026-12-23 23:29 UTC
 
 | | |
 |---|---|
-| Account value | $103.81 |
+| Account value | $103.74 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $3.81 (+3.81%) |
-| Time-weighted return (ignores when deposits happened) | +3.81% |
+| Strategy profit / loss | $3.74 (+3.74%) |
+| Time-weighted return (ignores when deposits happened) | +3.74% |
 
 **Risk:** Max open positions reached; only managing exits.
 
 ## Insider buys on the watchlist
 
-Read 27 new SEC filings this run. 47 stocks on the watchlist.
+Read 15 new SEC filings this run. 47 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 27 new SEC filings this run. 47 stocks on the watchlist.
 | GLNG (GOLAR LNG LTD) | 3.97 | 2 insiders bought $5,197,000 at about $45.19: Troim Tor Olav (Director) $4,522,000; Staubo Karl Fredrik (Chief Executive Officer) $675,000. |
 
 ## Notes
-- Spotter read 27 new insider filings and found 7 purchases (3 by officers or directors). Watchlist: 47 stocks, 28 big enough to copy.
+- Spotter read 15 new insider filings and found 2 purchases (0 by officers or directors). Watchlist: 47 stocks, 28 big enough to copy.
 
 _Copycat uses no AI._

@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 50 times.
+- Scout scanned 0 coins, 51 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,20 +23,20 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 50 times.
+- Scout scanned 0 coins, 51 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.72 (-0.69%)
+## Copycat: down $0.79 (-0.76%)
 
-Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended down $0.72 (-0.69%) at $103.81. Paper money only.
+Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The account ended down $0.79 (-0.76%) at $103.74. Paper money only.
 
 **Key takeaways**
 
-- Account value: $104.53 → $103.81 (-$0.72, -0.69%).
-- Profit / loss since start: +$3.81 on $100.00 money put in.
-- Spotter read 1279 insider filings from the SEC and found 123 insider purchases. Watchlist at day end: 47 stocks.
+- Account value: $104.53 → $103.74 (-$0.79, -0.76%).
+- Profit / loss since start: +$3.74 on $100.00 money put in.
+- Spotter read 1294 insider filings from the SEC and found 125 insider purchases. Watchlist at day end: 47 stocks.
 - Top pick: NONE (Fundrise Income Real Estate Fund, LLC). 6 insiders bought $71,956,164 at about $28.79: Waxman Alan (Vice President) $71,727,262; Tanemura Ronald (Director) $75,977; Higginbotham Richard A (Director) $50,642 and 3 more.
 - Sent for review: UBCP (1x), NNI (1x), CMCT (1x), KOD (1x), KNOP (1x), XZO (1x).
 - Decisions: 1 buy, 0 wait, 5 skip.
@@ -44,7 +44,7 @@ Active day. The bots bought 1 time and closed 1 trade (0 wins, 1 loss). The acco
 - Passed on CMCT (SKIP, 0% confident): Alpaca can't buy part of a share of this stock.
 - Bought $20.65 of UBCP at 14.845. Reason: Copying UNITED BANCORP INC /OH/ insiders. 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more.
 - Sold GNL for $17.50: it was held as long as this strategy allows, so the bots sold it. Loss: -$0.32.
-- Holding: GPRE $19.98 (+$0.26 unrealized); PAM $21.56 (+$2.33 unrealized); RBCAA $17.14 (+$0.23 unrealized); UBCP $21.12 (+$0.48 unrealized); XRN $6.51 (+$0.61 unrealized).
+- Holding: GPRE $19.92 (+$0.20 unrealized); PAM $21.56 (+$2.33 unrealized); RBCAA $17.14 (+$0.23 unrealized); UBCP $21.12 (+$0.48 unrealized); XRN $6.51 (+$0.61 unrealized).
 
 ## Forex: no runs logged on 2026-12-23.
 
