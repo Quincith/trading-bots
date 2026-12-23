@@ -313,3 +313,9 @@ time,symbol,decision,confidence,risk,size_usd,note
 2026-12-21T15:24:20+00:00,EML,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-21T15:24:20+00:00,TEAM,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
 2026-12-21T15:24:20+00:00,LIS,SKIP,0.00,,0.00,Alpaca can't buy part of a share of this stock.
+2026-12-23T15:28:52+00:00,UBCP,BUY,1.00,REDUCE,20.65,"Copying UNITED BANCORP INC /OH/ insiders. 7 insiders bought $155,376 at about $14.75: Glessner Gary W (Director) $58,307; Clark Jonathan Chase (Director) $32,022; Everson Scott A (Chairman, President and CEO) $24,470 and 4 more."
+2026-12-23T15:28:52+00:00,NNI,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-23T15:28:52+00:00,CMCT,SKIP,0.00,,0.00,Alpaca can't buy part of a share of this stock.
+2026-12-23T15:28:52+00:00,KOD,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-23T15:28:52+00:00,KNOP,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
+2026-12-23T15:28:52+00:00,XZO,SKIP,0.00,REJECT,0.00,Risk said no: Already at 5 open positions.
