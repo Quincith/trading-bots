@@ -1,4 +1,4 @@
-# Copycat strategy — 2026-12-23 22:29 UTC
+# Copycat strategy — 2026-12-23 22:59 UTC
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Insider buys on the watchlist
 
-Read 128 new SEC filings this run. 49 stocks on the watchlist.
+Read 27 new SEC filings this run. 47 stocks on the watchlist.
 
 | Stock | Score | Who bought |
 |---|---|---|
@@ -22,6 +22,6 @@ Read 128 new SEC filings this run. 49 stocks on the watchlist.
 | GLNG (GOLAR LNG LTD) | 3.97 | 2 insiders bought $5,197,000 at about $45.19: Troim Tor Olav (Director) $4,522,000; Staubo Karl Fredrik (Chief Executive Officer) $675,000. |
 
 ## Notes
-- Spotter read 128 new insider filings and found 5 purchases (0 by officers or directors). Watchlist: 49 stocks, 28 big enough to copy.
+- Spotter read 27 new insider filings and found 7 purchases (3 by officers or directors). Watchlist: 47 stocks, 28 big enough to copy.
 
 _Copycat uses no AI._
