@@ -21,7 +21,7 @@
   "day": "2026-12-23",
   "day_start_equity": 104.53,
   "halted_reason": null,
-  "last_scan": "2026-12-23T21:29:18+00:00",
+  "last_scan": "2026-12-23T21:36:10+00:00",
   "plans": {
     "GPRE": {
       "asset_class": "stocks",
@@ -70,48 +70,6 @@
     }
   },
   "seen_filings": [
-    "0001213900-26-131028",
-    "0001193125-26-503471",
-    "0001746673-26-000009",
-    "0001193125-26-503467",
-    "0001648690-26-000003",
-    "0002119130-26-000011",
-    "0001493152-26-057517",
-    "0001493152-26-057516",
-    "0001493152-26-057515",
-    "0001493152-26-057514",
-    "0001193125-26-503465",
-    "0001193125-26-503464",
-    "0001193125-26-503463",
-    "0001193125-26-503462",
-    "0001193125-26-503461",
-    "0001193125-26-503457",
-    "0001193125-26-503460",
-    "0001193125-26-503459",
-    "0001193125-26-503456",
-    "0001193125-26-503455",
-    "0001193125-26-503458",
-    "0000950103-26-019546",
-    "0001225208-26-009812",
-    "0001225208-26-009811",
-    "0001225208-26-009810",
-    "0001225208-26-009809",
-    "0001104659-26-139213",
-    "0002119033-26-000013",
-    "0001398344-26-022034",
-    "0002156034-26-000009",
-    "0000894189-26-032851",
-    "0002121825-26-000015",
-    "0002119764-26-000065",
-    "0001452667-26-000017",
-    "0002039454-26-000009",
-    "0001628280-26-080489",
-    "0002153756-26-000004",
-    "0001493152-26-057503",
-    "0001918704-26-039656",
-    "0000894189-26-032847",
-    "0001104659-26-139206",
-    "0001993556-26-000015",
     "0001992808-26-000032",
     "0001696737-26-000024",
     "0001517413-26-000406",
@@ -4069,9 +4027,67 @@
     "0001104659-26-140571",
     "0001846069-26-000201",
     "0001140536-26-000275",
-    "0001193125-26-508518"
+    "0001193125-26-508518",
+    "0001918704-26-040178",
+    "0001061983-26-000132",
+    "0000921895-26-003390",
+    "0001104659-26-140636",
+    "0000921895-26-003389",
+    "0001061983-26-000130",
+    "0001609284-26-000006",
+    "0001580642-26-008648",
+    "0001193125-26-508669",
+    "0001299130-26-000152",
+    "0001918704-26-040177",
+    "0001433642-26-000060",
+    "0001692747-26-000006",
+    "0001213900-26-132534",
+    "0001193125-26-508659",
+    "0001061983-26-000128",
+    "0001193125-26-508658",
+    "0001174947-26-001065",
+    "0001628280-26-081153",
+    "0001213900-26-132531",
+    "0001829126-26-013783",
+    "0001918704-26-040176",
+    "0001104659-26-140632",
+    "0000950142-26-003355",
+    "0001628280-26-081152",
+    "0001829126-26-013782",
+    "0001493152-26-058163",
+    "0001580642-26-008647",
+    "0001104659-26-140628",
+    "0001829126-26-013780",
+    "0001213900-26-132524",
+    "0001213900-26-132517",
+    "0001213900-26-132518",
+    "0001213900-26-132519",
+    "0001213900-26-132521",
+    "0001213900-26-132522",
+    "0001213900-26-132515",
+    "0001628280-26-081151",
+    "0001918704-26-040175",
+    "0001493152-26-058162",
+    "0001947475-26-000002",
+    "0002169531-26-000002"
   ],
   "watchlist": {
+    "ADI": {
+      "buys": [
+        {
+          "accession": "0002169531-26-000002",
+          "date": "2026-12-21",
+          "filed": "2026-12-23T16:29:03-05:00",
+          "price": 364.096,
+          "role": "Chief of Software Digital & AI",
+          "usd": 5773.11,
+          "who": "Oshana Robert"
+        }
+      ],
+      "company": "ANALOG DEVICES INC",
+      "score": 0.5,
+      "ticker": "ADI"
+    },
     "AOUT": {
       "buys": [
         {
@@ -4087,6 +4103,85 @@
       "company": "American Outdoor Brands, Inc.",
       "score": 1.22,
       "ticker": "AOUT"
+    },
+    "APEI": {
+      "buys": [
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-17",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 40.88,
+          "role": "See Footnotes, Director",
+          "usd": 1952551.44,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-17",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 40.88,
+          "role": "See Footnotes, Director",
+          "usd": 369800.48,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-18",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 42.41,
+          "role": "See Footnotes, Director",
+          "usd": 307557.32,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-18",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 42.41,
+          "role": "See Footnotes, Director",
+          "usd": 58271.34,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-19",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 41.2,
+          "role": "See Footnotes, Director",
+          "usd": 473511.6,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-19",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 41.2,
+          "role": "See Footnotes, Director",
+          "usd": 89692.4,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-20",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 40.52,
+          "role": "See Footnotes, Director",
+          "usd": 2712287.24,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        },
+        {
+          "accession": "0000921895-26-003389",
+          "date": "2026-11-20",
+          "filed": "2026-12-23T16:33:41-05:00",
+          "price": 40.52,
+          "role": "See Footnotes, Director",
+          "usd": 513712.56,
+          "who": "325 CAPITAL LLC & 325 Capital Master Fund LP & 325 Capital GP, LLC & FRIEDBERG DANIEL M. & Shrivastava Anil K & Braner Michael David"
+        }
+      ],
+      "company": "AMERICAN PUBLIC EDUCATION INC",
+      "score": 2.81,
+      "ticker": "APEI"
     },
     "AROW": {
       "buys": [
@@ -4260,6 +4355,22 @@
       "company": "CRH PUBLIC LTD CO",
       "score": 2.73,
       "ticker": "CRH"
+    },
+    "CTRN": {
+      "buys": [
+        {
+          "accession": "0001104659-26-140632",
+          "date": "2026-12-22",
+          "filed": "2026-12-23T16:30:42-05:00",
+          "price": 36.3,
+          "role": "Director",
+          "usd": 36300.0,
+          "who": "JENKINS MARGARET L"
+        }
+      ],
+      "company": "Citi Trends Inc",
+      "score": 0.56,
+      "ticker": "CTRN"
     },
     "DFH": {
       "buys": [
@@ -4642,6 +4753,22 @@
       "company": "Kodiak Sciences Inc.",
       "score": 4.21,
       "ticker": "KOD"
+    },
+    "LOVE": {
+      "buys": [
+        {
+          "accession": "0001628280-26-081151",
+          "date": "2026-12-23",
+          "filed": "2026-12-23T16:29:24-05:00",
+          "price": 6.16,
+          "role": "Director",
+          "usd": 24640.0,
+          "who": "Boehme Alan"
+        }
+      ],
+      "company": "Lovesac Co",
+      "score": 0.39,
+      "ticker": "LOVE"
     },
     "LXU": {
       "buys": [
