@@ -10,7 +10,7 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $71.35 → $71.35 (no change).
 - Profit / loss since start: -$28.65 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
@@ -23,24 +23,24 @@ Quiet day. The market showed no setup strong enough to look at, so the bots stay
 
 - Account value: $80.48 → $80.48 (no change).
 - Profit / loss since start: -$19.52 on $100.00 money put in.
-- Scout scanned 0 coins, 37 times.
+- Scout scanned 0 coins, 38 times.
 - Nothing passed Scout's filter, so no trade was considered.
 - No trades.
 - Holding: nothing, all cash.
 
-## Copycat: down $0.41 (-0.39%)
+## Copycat: down $0.27 (-0.26%)
 
-Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.41 (-0.39%) at $103.41. Paper money only.
+Quiet day. No insider buy was big enough to copy, so Copycat stayed in cash. The account ended down $0.27 (-0.26%) at $103.55. Paper money only.
 
 **Key takeaways**
 
-- Account value: $103.82 → $103.41 (-$0.41, -0.39%).
-- Profit / loss since start: +$3.41 on $100.00 money put in.
+- Account value: $103.82 → $103.55 (-$0.27, -0.26%).
+- Profit / loss since start: +$3.55 on $100.00 money put in.
 - Spotter read 72 insider filings from the SEC and found 4 insider purchases. Watchlist at day end: 45 stocks.
 - Top pick: NONE (Fundrise Income Real Estate Fund, LLC). 6 insiders bought $71,956,164 at about $28.79: Waxman Alan (Vice President) $71,727,262; Tanemura Ronald (Director) $75,977; Higginbotham Richard A (Director) $50,642 and 3 more.
 - Nothing was ready to copy, so no trade was considered.
 - No trades.
-- Holding: GPRE $20.19 (+$0.47 unrealized); PAM $21.59 (+$2.36 unrealized); RBCAA $17.18 (+$0.27 unrealized); UBCP $20.41 (-$0.23 unrealized); XRN $6.57 (+$0.67 unrealized).
+- Holding: GPRE $20.31 (+$0.59 unrealized); PAM $21.60 (+$2.37 unrealized); RBCAA $17.20 (+$0.29 unrealized); UBCP $20.41 (-$0.23 unrealized); XRN $6.55 (+$0.65 unrealized).
 
 ## Forex: no runs logged on 2026-12-24.
 
