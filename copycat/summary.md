@@ -1,11 +1,11 @@
-# Copycat strategy — 2026-12-24 13:30 UTC
+# Copycat strategy — 2026-12-24 14:00 UTC
 
 | | |
 |---|---|
-| Account value | $103.49 |
+| Account value | $103.77 |
 | Money put in (deposits minus withdrawals) | $100.00 |
-| Strategy profit / loss | $3.49 (+3.49%) |
-| Time-weighted return (ignores when deposits happened) | +3.49% |
+| Strategy profit / loss | $3.77 (+3.77%) |
+| Time-weighted return (ignores when deposits happened) | +3.77% |
 
 **Risk:** Max open positions reached; only managing exits.
 
